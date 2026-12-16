@@ -67,6 +67,9 @@ export const metadata: Metadata = {
   },
   verification: {
     google: 'Y1Y9xa6X8Walh1vc5yA6nwjA0nh7k1l1Yzpl3rMkDi4',
+    other: {
+      'msvalidate.01': '000F2005F7BC26EF6FEF83C9524F4B9F',
+    },
   },
   robots: {
     index: true,
