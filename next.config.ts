@@ -2,6 +2,8 @@ import type {NextConfig} from 'next';
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  // Match sitemap + buildCanonical() trailing-slash URLs so Google gets 200, not 308.
+  trailingSlash: true,
   eslint: {
     ignoreDuringBuilds: true,
   },
