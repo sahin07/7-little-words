@@ -1,0 +1,6 @@
+{
+  "name": "7LittleWord",
+  "description": "Find 7 Little Words answers today, search tricky clues, explore previous puzzle solutions and discover helpful guides to solve word puzzles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,182 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-forest: #176B4D;
+  --color-forest-deep: #103F2E;
+  --color-forest-dark: #0D3326;
+  --color-mint: #E6F4EC;
+  --color-mint-deep: #CFE7DA;
+  --color-paper: #F6F5F0;
+  --color-paper-warm: #EDEBE2;
+  --color-canvas: #F6F5F0;
+  --color-surface: #FFFFFF;
+  --color-ink: #14201A;
+  --color-muted: #515F57;
+  --color-border: #D7D9CF;
+  --color-accent: #F4C44E;
+  --color-accent-deep: #D9A426;
+  --color-accent-soft: #FCF3D4;
+
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #F6F5F0;
+  color: #14201A;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #F6F5F0;
+  color: #14201A;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+h1, h2, h3, .font-editorial {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+:focus-visible {
+  outline: 2px solid #176B4D;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Signature subtle crossword graph grid for hero & feature canvas */
+.puzzle-grid-forest {
+  background-color: #103F2E;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.puzzle-grid-paper {
+  background-color: #F6F5F0;
+  background-image:
+    linear-gradient(to right, rgba(20, 32, 26, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 32, 26, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Tactile physical letter tiles with bottom thickness lip */
+.tile-ivory {
+  background-color: #FFFDF7;
+  color: #14201A;
+  border: 1.5px solid #D4D1C4;
+  box-shadow: 0 3px 0 0 #C5C1B1;
+}
+
+.tile-ivory:hover:not(:disabled) {
+  border-color: #176B4D;
+  background-color: #FFFFFF;
+}
+
+.tile-ivory:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 0 #C5C1B1;
+}
+
+.tile-amber {
+  background-color: #F4C44E;
+  color: #14201A;
+  border: 1.5px solid #D9A426;
+  box-shadow: 0 3px 0 0 #B98818;
+}
+
+.tile-amber:hover:not(:disabled) {
+  background-color: #F7CE66;
+}
+
+.tile-amber:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 0 #B98818;
+}
+
+.tile-forest {
+  background-color: #176B4D;
+  color: #FFFFFF;
+  border: 1.5px solid #0E4A34;
+  box-shadow: 0 3px 0 0 #0B3828;
+}
+
+.tile-forest:hover:not(:disabled) {
+  background-color: #1B7A58;
+}
+
+.tile-forest:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 0 #0B3828;
+}
+
+.tile-chunk {
+  background-color: #E6F4EC;
+  color: #103F2E;
+  border: 1px solid #BBDAC8;
+  box-shadow: 0 2px 0 0 #B0D3BF;
+}
+
+.tile-hidden {
+  background-color: #EFECE3;
+  color: #7D7A6E;
+  border: 1px solid #D6D2C5;
+  box-shadow: 0 2px 0 0 #CAC6B7;
+}
+
+.tile-hidden:hover {
+  background-color: #E6F4EC;
+  border-color: #176B4D;
+  color: #103F2E;
+  box-shadow: 0 2px 0 0 #9BC5AE;
+}
+
+.sheet-shadow {
+  box-shadow: 0 4px 0 0 #DEDCD2, 0 14px 30px -16px rgba(16, 63, 46, 0.16);
+}
+
+/* Warm airy cream-to-mint paper hero canvas matching the Daily Word Hub mockup */
+.puzzle-hero-warm {
+  background-color: #FAF6EC;
+  background-image:
+    radial-gradient(ellipse 60% 80% at 88% 42%, rgba(203, 232, 214, 0.65), transparent 68%),
+    radial-gradient(ellipse 50% 60% at 10% 10%, rgba(252, 243, 212, 0.5), transparent 65%),
+    linear-gradient(to right, rgba(20, 32, 26, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 32, 26, 0.035) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 34px 34px, 34px 34px;
+}
+
+/* Tactile warm wooden letter tiles for hero & SOLVE banners */
+.tile-wood {
+  background: linear-gradient(160deg, #F5DFAD 0%, #EAC67C 60%, #E0B663 100%);
+  color: #241C0E;
+  border: 1.5px solid #C89B45;
+  box-shadow:
+    0 5px 0 0 #B68732,
+    0 12px 24px -10px rgba(36, 28, 14, 0.38),
+    inset 0 1px 0 rgba(255, 252, 240, 0.65);
+}
+
+.amber-underline {
+  text-decoration: none;
+  background-image: linear-gradient(120deg, #F4C44E 0%, #F4C44E 100%);
+  background-repeat: no-repeat;
+  background-size: 100% 6px;
+  background-position: 0 92%;
+  padding-bottom: 2px;
+}
+

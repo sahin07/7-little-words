@@ -1,0 +1,3563 @@
+[
+  {
+    "id": "clue-001",
+    "slug": "untruthful",
+    "clue": "Untruthful",
+    "answer": "DISHONEST",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Describes someone or something that withholds the truth, deceives, or lacks sincerity. Formed from the negative prefix 'dis-' attached to 'honest'.",
+    "tileGroups": [
+      "DIS",
+      "HON",
+      "EST"
+    ],
+    "synonyms": [
+      "deceitful",
+      "insincere",
+      "deceptive",
+      "false"
+    ],
+    "wordOriginNote": "From Old French deshoneste, meaning dishonorable or lacking integrity.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "orator",
+      "malodorous",
+      "very-scanty",
+      "blase"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-12",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "DECEITFUL",
+        "letterCount": 9,
+        "note": "Common synonym emphasizing intent to mislead."
+      },
+      {
+        "answer": "LYING",
+        "letterCount": 5,
+        "note": "Shorter participle meaning telling falsehoods."
+      }
+    ]
+  },
+  {
+    "id": "clue-002",
+    "slug": "swiss-cheese-plant",
+    "clue": "Swiss cheese plant",
+    "answer": "MONSTERA",
+    "category": "plants-nature",
+    "categoryLabel": "Plants & Nature",
+    "explanation": "Monstera deliciosa is a tropical vine widely nicknamed the Swiss cheese plant because its large glossy leaves develop natural splits and perforations as they mature.",
+    "tileGroups": [
+      "MON",
+      "STE",
+      "RA"
+    ],
+    "synonyms": [
+      "split-leaf vine",
+      "tropical aroid"
+    ],
+    "wordOriginNote": "From Latin monstrum ('remarkable' or 'unusual'), referring to the striking leaf perforations.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "plant-with-low-water-needs",
+      "seed-leaf",
+      "thorn-apple"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-12",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-003",
+    "slug": "turkish-strait",
+    "clue": "Turkish strait",
+    "answer": "BOSPORUS",
+    "category": "geography",
+    "categoryLabel": "Geography & Places",
+    "explanation": "A narrow natural strait in northwestern Turkey connecting the Black Sea to the Sea of Marmara and separating European and Asian Istanbul.",
+    "tileGroups": [
+      "BOS",
+      "PO",
+      "RUS"
+    ],
+    "synonyms": [
+      "strait of Istanbul",
+      "sea passage",
+      "channel"
+    ],
+    "wordOriginNote": "From Greek Bousporos, traditionally translated as 'ox ford' or 'cattle passage'.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "asmaras-country",
+      "northernmost-canary-island",
+      "scottish-mountain-range"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-11",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "DARDANELLES",
+        "letterCount": 11,
+        "note": "Turkey's southwestern strait linking the Aegean Sea to the Sea of Marmara."
+      }
+    ]
+  },
+  {
+    "id": "clue-004",
+    "slug": "chicken-sized-rail",
+    "clue": "Chicken-sized rail",
+    "answer": "MOORHEN",
+    "category": "animals-wildlife",
+    "categoryLabel": "Animals & Wildlife",
+    "explanation": "A common waterbird in the rail family (Rallidae) roughly the size of a small chicken, recognized by its dark plumage, red frontal shield, and lobeless toes.",
+    "tileGroups": [
+      "MOO",
+      "RH",
+      "EN"
+    ],
+    "synonyms": [
+      "marsh hen",
+      "waterhen",
+      "gallinule"
+    ],
+    "wordOriginNote": "Named in Middle English for its habitat near moors, marshes, and slow waterways.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "large-eyed-primate",
+      "large-wading-bird",
+      "migratory-songbird"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-11",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "GALLINULE",
+        "letterCount": 9,
+        "note": "Close relative within the rail family (Rallidae)."
+      }
+    ]
+  },
+  {
+    "id": "clue-005",
+    "slug": "sudden-change-in-life",
+    "clue": "Sudden change in life",
+    "answer": "UPHEAVAL",
+    "category": "expressions",
+    "categoryLabel": "Expressions & Phrases",
+    "explanation": "A dramatic, often disruptive shift in personal circumstances, routine, or society. Literally evokes ground being heaved upward.",
+    "tileGroups": [
+      "UP",
+      "HEA",
+      "VAL"
+    ],
+    "synonyms": [
+      "disruption",
+      "shakeup",
+      "turmoil",
+      "shift"
+    ],
+    "wordOriginNote": "Coined in the 19th century originally in geology to describe rising strata.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "pass-the-summer",
+      "like-a-picnic",
+      "the-peach-but-not-the-pit"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-10",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-006",
+    "slug": "helmet-plume",
+    "clue": "Helmet plume",
+    "answer": "PANACHE",
+    "category": "objects",
+    "categoryLabel": "Objects & Equipment",
+    "explanation": "Historically a sweeping tuft of feathers mounted on a knight's or officer's helmet. In modern usage it also describes effortless flair or confident style.",
+    "tileGroups": [
+      "PAN",
+      "AC",
+      "HE"
+    ],
+    "synonyms": [
+      "plume",
+      "crest",
+      "flair",
+      "verve"
+    ],
+    "wordOriginNote": "Entered English via French from Italian pennacchio, derived from Latin penna ('feather').",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "bike-gear-changer",
+      "digging-tools",
+      "wax-document-stamp"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-10",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-007",
+    "slug": "plant-with-low-water-needs",
+    "clue": "Plant with low water needs",
+    "answer": "SUCCULENT",
+    "category": "plants-nature",
+    "categoryLabel": "Plants & Nature",
+    "explanation": "A plant adapted to arid climates by retaining moisture inside thick, fleshy leaves or stems. Common examples include aloe, jade, echeveria, and sedum.",
+    "tileGroups": [
+      "SUC",
+      "CUL",
+      "ENT"
+    ],
+    "synonyms": [
+      "drought-tolerant plant",
+      "xerophyte",
+      "aloe"
+    ],
+    "wordOriginNote": "From Latin succulentus, meaning 'juicy' or 'full of sap'.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "swiss-cheese-plant",
+      "seed-leaf",
+      "thorn-apple"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-09",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-008",
+    "slug": "little-mermaid-author",
+    "clue": "Little Mermaid author",
+    "answer": "ANDERSEN",
+    "category": "literature",
+    "categoryLabel": "Literature & Language",
+    "explanation": "Hans Christian Andersen (1805–1875), the Danish writer celebrated for fairy tales including 'The Little Mermaid', 'The Ugly Duckling', and 'Thumbelina'.",
+    "tileGroups": [
+      "AND",
+      "ERS",
+      "EN"
+    ],
+    "synonyms": [
+      "fairy-tale writer",
+      "Danish author"
+    ],
+    "wordOriginNote": "A patronymic Danish surname meaning 'son of Anders'.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "dickens-jilted-spinster",
+      "wonderful-in-jabberwocky",
+      "ludlum-and-le-carre-forte"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-09",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-009",
+    "slug": "aromatic-purple-herb",
+    "clue": "Aromatic purple herb",
+    "answer": "LAVENDER",
+    "category": "plants-nature",
+    "categoryLabel": "Plants & Nature",
+    "explanation": "A Mediterranean flowering shrub prized for its violet spikes, calming fragrance, and frequent use in teas, culinary blends, and dried sachets.",
+    "tileGroups": [
+      "LAV",
+      "END",
+      "ER"
+    ],
+    "synonyms": [
+      "lavandula",
+      "scented shrub",
+      "violet herb"
+    ],
+    "wordOriginNote": "Linked to Latin lavare ('to wash'), reflecting its historical use in bathwater.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "swiss-cheese-plant",
+      "plant-with-low-water-needs",
+      "seed-leaf"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-08",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-010",
+    "slug": "deciduous-pine-relative",
+    "clue": "Deciduous pine relative",
+    "answer": "LARCH",
+    "category": "plants-nature",
+    "categoryLabel": "Plants & Nature",
+    "explanation": "Unlike most conifers, larches shed their soft needles each autumn after turning golden yellow, then sprout fresh green growth in spring.",
+    "tileGroups": [
+      "LAR",
+      "CH"
+    ],
+    "synonyms": [
+      "tamarack",
+      "conifer",
+      "softwood tree"
+    ],
+    "wordOriginNote": "From Latin larix, referring to cold-climate timber trees of alpine regions.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "swiss-cheese-plant",
+      "seed-leaf",
+      "thorn-apple"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-07",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-011",
+    "slug": "narrow-ocean-inlet",
+    "clue": "Narrow ocean inlet",
+    "answer": "FJORD",
+    "category": "geography",
+    "categoryLabel": "Geography & Places",
+    "explanation": "A deep, steep-sided coastal inlet carved by glacial movement and later flooded by rising sea levels, iconic along the coasts of Norway and New Zealand.",
+    "tileGroups": [
+      "FJ",
+      "ORD"
+    ],
+    "synonyms": [
+      "inlet",
+      "sea arm",
+      "sound"
+    ],
+    "wordOriginNote": "Borrowed from Norwegian fjord, related to the English word 'ford'.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "turkish-strait",
+      "high-flat-landform",
+      "island-chain"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-07",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-012",
+    "slug": "high-flat-landform",
+    "clue": "High flat landform",
+    "answer": "PLATEAU",
+    "category": "geography",
+    "categoryLabel": "Geography & Places",
+    "explanation": "An elevated stretch of relatively level ground rising noticeably above surrounding lowlands, often bordered by cliffs or steep slopes on one or more sides.",
+    "tileGroups": [
+      "PLA",
+      "TE",
+      "AU"
+    ],
+    "synonyms": [
+      "tableland",
+      "mesa",
+      "highland"
+    ],
+    "wordOriginNote": "From French plateau ('flat plate'), originally describing a wooden tray or platter.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "narrow-ocean-inlet",
+      "scottish-mountain-range",
+      "island-chain"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-06",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-013",
+    "slug": "island-chain",
+    "clue": "Island chain",
+    "answer": "ARCHIPELAGO",
+    "category": "geography",
+    "categoryLabel": "Geography & Places",
+    "explanation": "A group, cluster, or chain of islands scattered across a body of water, such as the Aegean islands, Hawaii, or Indonesia.",
+    "tileGroups": [
+      "ARCH",
+      "IPEL",
+      "AGO"
+    ],
+    "synonyms": [
+      "island group",
+      "atoll chain",
+      "isles"
+    ],
+    "wordOriginNote": "From Greek archi- ('chief') and pelagos ('sea'), originally naming the Aegean Sea.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "northernmost-canary-island",
+      "turkish-strait",
+      "narrow-ocean-inlet"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-06",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-014",
+    "slug": "nocturnal-masked-mammal",
+    "clue": "Nocturnal masked mammal",
+    "answer": "RACCOON",
+    "category": "animals-wildlife",
+    "categoryLabel": "Animals & Wildlife",
+    "explanation": "A North American omnivore known for the dark fur bands around its eyes, ringed tail, and remarkably dexterous front paws used to manipulate food.",
+    "tileGroups": [
+      "RAC",
+      "CO",
+      "ON"
+    ],
+    "synonyms": [
+      "ringtail",
+      "procyonid"
+    ],
+    "wordOriginNote": "Adapted from Powhatan aroughcun, meaning 'animal that scratches with its hands'.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "large-eyed-primate",
+      "chicken-sized-rail",
+      "large-wading-bird"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-05",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-015",
+    "slug": "large-wading-bird",
+    "clue": "Large wading bird",
+    "answer": "HERON",
+    "category": "animals-wildlife",
+    "categoryLabel": "Animals & Wildlife",
+    "explanation": "A tall freshwater and coastal bird with long legs, a pointed bill, and an S-shaped neck that tucks neatly back in flight.",
+    "tileGroups": [
+      "HE",
+      "RON"
+    ],
+    "synonyms": [
+      "egret",
+      "bittern",
+      "wader"
+    ],
+    "wordOriginNote": "From Old French hairon, tracing back to Germanic roots describing its harsh call.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "chicken-sized-rail",
+      "migratory-songbird",
+      "nocturnal-masked-mammal"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-05",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-016",
+    "slug": "migratory-songbird",
+    "clue": "Migratory songbird",
+    "answer": "SWALLOW",
+    "category": "animals-wildlife",
+    "categoryLabel": "Animals & Wildlife",
+    "explanation": "An agile, forked-tail bird famous for catching insects mid-air and undertaking long seasonal migrations between breeding and wintering grounds.",
+    "tileGroups": [
+      "SWA",
+      "LL",
+      "OW"
+    ],
+    "synonyms": [
+      "martin",
+      "passerine"
+    ],
+    "wordOriginNote": "From Old English swealwe, an ancient Germanic name for forked-tail flyers.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "large-wading-bird",
+      "chicken-sized-rail",
+      "nocturnal-masked-mammal"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-04",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-017",
+    "slug": "handheld-star-instrument",
+    "clue": "Handheld star instrument",
+    "answer": "ASTROLABE",
+    "category": "objects",
+    "categoryLabel": "Objects & Equipment",
+    "explanation": "An engraved brass disc instrument used by medieval astronomers and navigators to measure star altitudes, tell time, and estimate latitude.",
+    "tileGroups": [
+      "AST",
+      "ROL",
+      "ABE"
+    ],
+    "synonyms": [
+      "celestial calculator",
+      "star dial",
+      "sextant precursor"
+    ],
+    "wordOriginNote": "From Greek astrolabos, combining 'star' and 'taker'.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "helmet-plume",
+      "ancient-writing-material",
+      "atmospheric-pressure-gauge"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-04",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-018",
+    "slug": "ancient-writing-material",
+    "clue": "Ancient writing material",
+    "answer": "PAPYRUS",
+    "category": "objects",
+    "categoryLabel": "Objects & Equipment",
+    "explanation": "A sheet material crafted in ancient Egypt by pressing together crisscrossed strips of pith from the tall aquatic papyrus sedge.",
+    "tileGroups": [
+      "PAP",
+      "YR",
+      "US"
+    ],
+    "synonyms": [
+      "reed scroll",
+      "ancient sheet",
+      "parchment precursor"
+    ],
+    "wordOriginNote": "The direct ancestor of the English word 'paper'.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "wax-document-stamp",
+      "helmet-plume",
+      "handheld-star-instrument"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-03",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-019",
+    "slug": "wax-document-stamp",
+    "clue": "Wax document stamp",
+    "answer": "SIGNET",
+    "category": "objects",
+    "categoryLabel": "Objects & Equipment",
+    "explanation": "A small engraved seal, often set into a ring, pressed into soft sealing wax to authenticate letters, charters, and official decrees.",
+    "tileGroups": [
+      "SIG",
+      "NET"
+    ],
+    "synonyms": [
+      "seal",
+      "stamp",
+      "emblem ring"
+    ],
+    "wordOriginNote": "From Old French signet, diminutive of signe ('mark' or 'seal').",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "ancient-writing-material",
+      "helmet-plume",
+      "bike-gear-changer"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-03",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-020",
+    "slug": "words-with-opposite-meanings",
+    "clue": "Word with opposite meaning",
+    "answer": "ANTONYM",
+    "category": "literature",
+    "categoryLabel": "Literature & Language",
+    "explanation": "A vocabulary term whose sense is directly contrasted with another word, such as 'bright' and 'dim' or 'expand' and 'contract'.",
+    "tileGroups": [
+      "ANT",
+      "ON",
+      "YM"
+    ],
+    "synonyms": [
+      "opposite",
+      "counterterm",
+      "contrasting word"
+    ],
+    "wordOriginNote": "Formed from Greek anti- ('against') and onoma ('name').",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "little-mermaid-author",
+      "brief-moral-story",
+      "humorous-five-line-poem"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-02",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-021",
+    "slug": "humorous-five-line-poem",
+    "clue": "Humorous five-line poem",
+    "answer": "LIMERICK",
+    "category": "literature",
+    "categoryLabel": "Literature & Language",
+    "explanation": "A playful light-verse stanza following an AABBA rhyme scheme with a brisk bouncy meter, popularized in English by Edward Lear.",
+    "tileGroups": [
+      "LIM",
+      "ERI",
+      "CK"
+    ],
+    "synonyms": [
+      "light verse",
+      "rhyme",
+      "ditty"
+    ],
+    "wordOriginNote": "Named after the Irish city of Limerick, linked to a 19th-century parlor chorus.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "brief-moral-story",
+      "wonderful-in-jabberwocky",
+      "little-mermaid-author"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-02",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-022",
+    "slug": "brief-moral-story",
+    "clue": "Brief moral story",
+    "answer": "PARABLE",
+    "category": "literature",
+    "categoryLabel": "Literature & Language",
+    "explanation": "A short narrative told with everyday human characters to illustrate an ethical principle, proverb, or reflective truth.",
+    "tileGroups": [
+      "PAR",
+      "AB",
+      "LE"
+    ],
+    "synonyms": [
+      "allegory",
+      "fable",
+      "lesson"
+    ],
+    "wordOriginNote": "From Greek parabole, literally 'a placing side by side' for comparison.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "little-mermaid-author",
+      "humorous-five-line-poem",
+      "dickens-jilted-spinster"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-01",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-023",
+    "slug": "bending-of-light-rays",
+    "clue": "Bending of light rays",
+    "answer": "REFRACTION",
+    "category": "science-knowledge",
+    "categoryLabel": "Science & Knowledge",
+    "explanation": "The change in direction of a light wave when it passes diagonally from one transparent medium (such as air) into another (such as water or glass).",
+    "tileGroups": [
+      "REF",
+      "RAC",
+      "TION"
+    ],
+    "synonyms": [
+      "optical bending",
+      "deflection"
+    ],
+    "wordOriginNote": "From Latin refringere, meaning 'to break back'.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "suns-outer-atmosphere",
+      "atmospheric-pressure-gauge",
+      "chemical-speed-booster"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-01",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-024",
+    "slug": "atmospheric-pressure-gauge",
+    "clue": "Atmospheric pressure gauge",
+    "answer": "BAROMETER",
+    "category": "science-knowledge",
+    "categoryLabel": "Science & Knowledge",
+    "explanation": "An instrument used in meteorology to track rising or falling air pressure, helping forecasters anticipate clear skies or approaching storms.",
+    "tileGroups": [
+      "BAR",
+      "OME",
+      "TER"
+    ],
+    "synonyms": [
+      "pressure dial",
+      "weather glass"
+    ],
+    "wordOriginNote": "From Greek baros ('weight') and metron ('measure').",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "bending-of-light-rays",
+      "chemical-speed-booster",
+      "handheld-star-instrument"
+    ],
+    "featured": false,
+    "addedDate": "2026-11-30",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-025",
+    "slug": "chemical-speed-booster",
+    "clue": "Chemical speed booster",
+    "answer": "CATALYST",
+    "category": "science-knowledge",
+    "categoryLabel": "Science & Knowledge",
+    "explanation": "A substance that increases the rate of a chemical reaction without being permanently consumed itself. Figuratively, a spark that accelerates change.",
+    "tileGroups": [
+      "CAT",
+      "ALY",
+      "ST"
+    ],
+    "synonyms": [
+      "accelerator",
+      "trigger",
+      "spark"
+    ],
+    "wordOriginNote": "From Greek katalyein, meaning 'to dissolve' or 'loosen'.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "bending-of-light-rays",
+      "atmospheric-pressure-gauge",
+      "suns-outer-atmosphere"
+    ],
+    "featured": false,
+    "addedDate": "2026-11-30",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-026",
+    "slug": "suns-outer-atmosphere",
+    "clue": "Sun's outer atmosphere",
+    "answer": "CORONA",
+    "category": "science-knowledge",
+    "categoryLabel": "Science & Knowledge",
+    "explanation": "The tenuous outermost layer of the Sun's plasma atmosphere, extending millions of kilometers into space and clearly visible during a total solar eclipse.",
+    "tileGroups": [
+      "COR",
+      "ONA"
+    ],
+    "synonyms": [
+      "solar halo",
+      "outer envelope"
+    ],
+    "wordOriginNote": "From Latin corona, meaning 'crown' or 'wreath'.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "bending-of-light-rays",
+      "atmospheric-pressure-gauge",
+      "chemical-speed-booster"
+    ],
+    "featured": false,
+    "addedDate": "2026-11-29",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-027",
+    "slug": "bright-yellow-spice",
+    "clue": "Bright yellow spice",
+    "answer": "TURMERIC",
+    "category": "food-cooking",
+    "categoryLabel": "Food & Cooking",
+    "explanation": "A ground golden rhizome in the ginger family valued for its earthy aroma and vivid color in curries, rice dishes, and golden broths.",
+    "tileGroups": [
+      "TUR",
+      "MER",
+      "IC"
+    ],
+    "synonyms": [
+      "curcuma",
+      "golden root",
+      "spice"
+    ],
+    "wordOriginNote": "Derived in early modern English from French terre-mérite ('deserving earth').",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "onions-and-garlic",
+      "seasoned-italian-pork",
+      "slow-simmered-broth"
+    ],
+    "featured": false,
+    "addedDate": "2026-11-29",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-028",
+    "slug": "slow-simmered-broth",
+    "clue": "Clarified clear broth",
+    "answer": "CONSOMME",
+    "category": "food-cooking",
+    "categoryLabel": "Food & Cooking",
+    "explanation": "A rich, crystal-clear soup in classical French cuisine made by simmering meat stock and clarifying it slowly with egg whites.",
+    "tileGroups": [
+      "CON",
+      "SOM",
+      "ME"
+    ],
+    "synonyms": [
+      "clear soup",
+      "bouillon",
+      "refined stock"
+    ],
+    "wordOriginNote": "From French consommé, meaning 'completed' or 'concentrated'.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "bright-yellow-spice",
+      "tube-shaped-italian-pastry",
+      "savory-citrus-rind"
+    ],
+    "featured": false,
+    "addedDate": "2026-11-28",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-029",
+    "slug": "tube-shaped-italian-pastry",
+    "clue": "Tube-shaped Italian pastry",
+    "answer": "CANNOLI",
+    "category": "food-cooking",
+    "categoryLabel": "Food & Cooking",
+    "explanation": "A crisp fried pastry shell originating in Sicily, rolled into a cylinder and filled just before serving with sweetened ricotta cream.",
+    "tileGroups": [
+      "CAN",
+      "NOL",
+      "I"
+    ],
+    "synonyms": [
+      "Sicilian pastry",
+      "ricotta roll"
+    ],
+    "wordOriginNote": "Plural of Italian cannolo, meaning 'little tube' from Latin canna ('reed').",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "seasoned-italian-pork",
+      "slow-simmered-broth",
+      "savory-citrus-rind"
+    ],
+    "featured": false,
+    "addedDate": "2026-11-28",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-030",
+    "slug": "savory-citrus-rind",
+    "clue": "Grated citrus peel",
+    "answer": "ZEST",
+    "category": "food-cooking",
+    "categoryLabel": "Food & Cooking",
+    "explanation": "The fragrant outermost colored skin of lemons, limes, or oranges, scraped finely to brighten sauces, baked goods, and dressings.",
+    "tileGroups": [
+      "ZE",
+      "ST"
+    ],
+    "synonyms": [
+      "citrus rind",
+      "peel",
+      "tang"
+    ],
+    "wordOriginNote": "From French zeste, referring to the aromatic oil-rich outer layer of citrus fruit.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "bright-yellow-spice",
+      "onions-and-garlic",
+      "slow-simmered-broth"
+    ],
+    "featured": false,
+    "addedDate": "2026-11-27",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-031",
+    "slug": "calm-and-peaceful",
+    "clue": "Calm and peaceful",
+    "answer": "TRANQUIL",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Free from turbulence, noise, or restless worry. Often applied to still water, quiet morning streets, or composed speech.",
+    "tileGroups": [
+      "TRA",
+      "NQU",
+      "IL"
+    ],
+    "synonyms": [
+      "serene",
+      "placid",
+      "peaceful",
+      "still"
+    ],
+    "wordOriginNote": "From Latin tranquillus, meaning 'quiet, calm, or untroubled'.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "fretful",
+      "blase",
+      "lasting-only-briefly"
+    ],
+    "featured": false,
+    "addedDate": "2026-11-27",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-032",
+    "slug": "lasting-only-briefly",
+    "clue": "Lasting only briefly",
+    "answer": "EPHEMERAL",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Short-lived, fleeting, or existing only for a brief window of time—such as morning dew, blossoms, or passing seasonal light.",
+    "tileGroups": [
+      "EPH",
+      "EME",
+      "RAL"
+    ],
+    "synonyms": [
+      "fleeting",
+      "transient",
+      "brief",
+      "momentary"
+    ],
+    "wordOriginNote": "From Greek ephemeros, meaning 'lasting only a single day'.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "very-scanty",
+      "calm-and-peaceful",
+      "untruthful"
+    ],
+    "featured": false,
+    "addedDate": "2026-11-26",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-033",
+    "slug": "asmaras-country",
+    "clue": "Asmara's country",
+    "answer": "ERITREA",
+    "category": "geography",
+    "categoryLabel": "Geography & Places",
+    "explanation": "A country in the Horn of Africa along the Red Sea coast. Asmara has been its high-altitude capital city since independence in 1993.",
+    "tileGroups": [
+      "ER",
+      "ITR",
+      "EA"
+    ],
+    "synonyms": [
+      "Red Sea nation",
+      "Horn of Africa country"
+    ],
+    "wordOriginNote": "Derived from Latin Mare Erythraeum ('Red Sea'), itself from Greek erythros ('red').",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "turkish-strait",
+      "northernmost-canary-island",
+      "island-chain"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-034",
+    "slug": "northernmost-canary-island",
+    "clue": "Northernmost Canary Island",
+    "answer": "LANZAROTE",
+    "category": "geography",
+    "categoryLabel": "Geography & Places",
+    "explanation": "The easternmost and northernmost major island of Spain's Canary Islands in the Atlantic, known for volcanic landscapes. (The tiny islet of La Graciosa sits just off its northern coast.)",
+    "tileGroups": [
+      "LAN",
+      "ZAR",
+      "OTE"
+    ],
+    "synonyms": [
+      "Canary Island",
+      "volcanic island"
+    ],
+    "wordOriginNote": "Named after the 14th-century Genoese navigator Lancelotto Malocello.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "island-chain",
+      "asmaras-country",
+      "scottish-mountain-range"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-035",
+    "slug": "scottish-mountain-range",
+    "clue": "Scottish mountain range",
+    "answer": "GRAMPIANS",
+    "category": "geography",
+    "categoryLabel": "Geography & Places",
+    "explanation": "One of the three major mountain ranges of Scotland, spanning the Scottish Highlands from southwest to northeast and containing Ben Nevis.",
+    "tileGroups": [
+      "GRA",
+      "MPI",
+      "ANS"
+    ],
+    "synonyms": [
+      "Highland range",
+      "Scottish peaks"
+    ],
+    "wordOriginNote": "Linked to Tacitus's Mons Graupius, later spelled 'Grampius' in early printed editions.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "high-flat-landform",
+      "narrow-ocean-inlet",
+      "turkish-strait"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "CAIRNGORMS",
+        "letterCount": 10,
+        "note": "Eastern Scottish Highlands mountain range."
+      },
+      {
+        "answer": "CHEVIOTS",
+        "letterCount": 8,
+        "note": "Range straddling the Scotland–England border."
+      }
+    ]
+  },
+  {
+    "id": "clue-036",
+    "slug": "seed-leaf",
+    "clue": "Seed leaf",
+    "answer": "COTYLEDON",
+    "category": "plants-nature",
+    "categoryLabel": "Plants & Nature",
+    "explanation": "The first embryonic leaf—or pair of leaves—produced inside a seed that nourishes a germinating seedling as it emerges from soil.",
+    "tileGroups": [
+      "COT",
+      "YLE",
+      "DON"
+    ],
+    "synonyms": [
+      "embryonic leaf",
+      "first leaf"
+    ],
+    "wordOriginNote": "From Greek kotyledon ('cup-shaped hollow'), referring to the rounded cavity of early leaves.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "thorn-apple",
+      "swiss-cheese-plant",
+      "plant-with-low-water-needs"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-037",
+    "slug": "thorn-apple",
+    "clue": "Thorn apple",
+    "answer": "DATURA",
+    "category": "plants-nature",
+    "categoryLabel": "Plants & Nature",
+    "explanation": "A genus of trumpet-flowered flowering plants in the nightshade family famous for spiky seed capsules—hence the common name 'thorn apple'.",
+    "tileGroups": [
+      "DAT",
+      "URA"
+    ],
+    "synonyms": [
+      "jimsonweed",
+      "angel's trumpet",
+      "moonflower"
+    ],
+    "wordOriginNote": "From Hindi dhatura, tracing back to Sanskrit dhattura.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "seed-leaf",
+      "swiss-cheese-plant",
+      "aromatic-purple-herb"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "JIMSONWEED",
+        "letterCount": 10,
+        "note": "Common North American name for Datura stramonium."
+      },
+      {
+        "answer": "HAWTHORN",
+        "letterCount": 8,
+        "note": "Thorny shrub whose berries are occasionally called thorn apples regionally."
+      }
+    ]
+  },
+  {
+    "id": "clue-038",
+    "slug": "large-eyed-primate",
+    "clue": "Large-eyed primate",
+    "answer": "TARSIER",
+    "category": "animals-wildlife",
+    "categoryLabel": "Animals & Wildlife",
+    "explanation": "A tiny nocturnal primate native to Southeast Asian islands whose enormous eyes are each roughly as large as its brain, helping it spot insects in the dark.",
+    "tileGroups": [
+      "TAR",
+      "SI",
+      "ER"
+    ],
+    "synonyms": [
+      "nocturnal primate",
+      "prosimian"
+    ],
+    "wordOriginNote": "Named for its elongated tarsus (ankle) bones used for powerful tree-to-tree leaps.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "nocturnal-masked-mammal",
+      "chicken-sized-rail",
+      "large-wading-bird"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "LORIS",
+        "letterCount": 5,
+        "note": "Slow-moving nocturnal primate with large forward-facing eyes."
+      },
+      {
+        "answer": "GALAGO",
+        "letterCount": 6,
+        "note": "African bushbaby noted for oversized eyes and ears."
+      }
+    ]
+  },
+  {
+    "id": "clue-039",
+    "slug": "bike-gear-changer",
+    "clue": "Bike gear changer",
+    "answer": "DERAILLEUR",
+    "category": "objects",
+    "categoryLabel": "Objects & Equipment",
+    "explanation": "A bicycle mechanism mounted near the gears that shifts the chain smoothly between sprockets when the rider adjusts the shifter.",
+    "tileGroups": [
+      "DER",
+      "AIL",
+      "LEUR"
+    ],
+    "synonyms": [
+      "gear shifter",
+      "chain guide"
+    ],
+    "wordOriginNote": "Borrowed directly from French dérailleur ('one that derails'), describing moving the chain off one ring onto another.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "digging-tools",
+      "helmet-plume",
+      "handheld-star-instrument"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-040",
+    "slug": "digging-tools",
+    "clue": "Digging tools",
+    "answer": "SHOVELS",
+    "category": "objects",
+    "categoryLabel": "Objects & Equipment",
+    "explanation": "Broad-bladed handheld implements designed for lifting, scooping, and moving soil, snow, gravel, or sand.",
+    "tileGroups": [
+      "SHO",
+      "VE",
+      "LS"
+    ],
+    "synonyms": [
+      "spades",
+      "trowels",
+      "scoops"
+    ],
+    "wordOriginNote": "From Old English scofl, related to the verb 'shove'.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "bike-gear-changer",
+      "helmet-plume",
+      "wax-document-stamp"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "SPADES",
+        "letterCount": 6,
+        "note": "Flat, straight-edged digging tools suited for edging and cutting turf."
+      },
+      {
+        "answer": "TROWELS",
+        "letterCount": 7,
+        "note": "Small one-handed digging scoops used in gardening."
+      }
+    ]
+  },
+  {
+    "id": "clue-041",
+    "slug": "dickens-jilted-spinster",
+    "clue": "Dickens' jilted spinster",
+    "answer": "HAVISHAM",
+    "category": "literature",
+    "categoryLabel": "Literature & Language",
+    "explanation": "Miss Havisham is the eccentric wealthy recluse in Charles Dickens' 1861 novel 'Great Expectations' who wears her yellowed wedding dress for decades after being left at the altar.",
+    "tileGroups": [
+      "HAV",
+      "ISH",
+      "AM"
+    ],
+    "synonyms": [
+      "Great Expectations character"
+    ],
+    "wordOriginNote": "A fictional surname coined by Dickens, evoking 'have' and 'sham'.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "little-mermaid-author",
+      "wonderful-in-jabberwocky",
+      "ludlum-and-le-carre-forte"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-042",
+    "slug": "wonderful-in-jabberwocky",
+    "clue": "Wonderful, in Jabberwocky",
+    "answer": "FRABJOUS",
+    "category": "literature",
+    "categoryLabel": "Literature & Language",
+    "explanation": "A joyful nonsense adjective coined by Lewis Carroll in the 1871 poem 'Jabberwocky' ('O frabjous day! Callooh! Callay!').",
+    "tileGroups": [
+      "FRA",
+      "BJO",
+      "US"
+    ],
+    "synonyms": [
+      "fabulous",
+      "joyous",
+      "splendid"
+    ],
+    "wordOriginNote": "Likely a portmanteau blending 'fair', 'fabulous', and 'joyous'.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "dickens-jilted-spinster",
+      "little-mermaid-author",
+      "humorous-five-line-poem"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-043",
+    "slug": "ludlum-and-le-carre-forte",
+    "clue": "Ludlum and Le Carré's forte",
+    "answer": "ESPIONAGE",
+    "category": "literature",
+    "categoryLabel": "Literature & Language",
+    "explanation": "Spycraft and covert intelligence—the signature fiction genre of both Robert Ludlum (Jason Bourne series) and John le Carré (George Smiley novels).",
+    "tileGroups": [
+      "ESP",
+      "ION",
+      "AGE"
+    ],
+    "synonyms": [
+      "spying",
+      "intelligence fiction",
+      "intrigue"
+    ],
+    "wordOriginNote": "From French espionnage, ultimately derived from the same root as 'spy'.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "dickens-jilted-spinster",
+      "brief-moral-story",
+      "little-mermaid-author"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-044",
+    "slug": "peanuts-theme-composer",
+    "clue": "Peanuts theme composer",
+    "answer": "GUARALDI",
+    "category": "culture-entertainment",
+    "categoryLabel": "Culture & Entertainment",
+    "explanation": "Vince Guaraldi (1928–1976), the American jazz pianist who composed 'Linus and Lucy' and the iconic score for 'A Charlie Brown Christmas'.",
+    "tileGroups": [
+      "GUA",
+      "RAL",
+      "DI"
+    ],
+    "synonyms": [
+      "jazz composer",
+      "Vince Guaraldi"
+    ],
+    "wordOriginNote": "An Italian surname borne by the San Francisco jazz musician.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "music-of-old-video-games",
+      "kirks-academy",
+      "wreck-it-ralph-racer"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-045",
+    "slug": "kirks-academy",
+    "clue": "Kirk's academy",
+    "answer": "STARFLEET",
+    "category": "culture-entertainment",
+    "categoryLabel": "Culture & Entertainment",
+    "explanation": "In the 'Star Trek' universe, Captain James T. Kirk trained at Starfleet Academy in San Francisco before commanding the USS Enterprise.",
+    "tileGroups": [
+      "STA",
+      "RFL",
+      "EET"
+    ],
+    "synonyms": [
+      "Star Trek academy",
+      "space fleet"
+    ],
+    "wordOriginNote": "Compound proper noun introduced in Gene Roddenberry's 1966 television series.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "wreck-it-ralph-racer",
+      "music-of-old-video-games",
+      "peanuts-theme-composer"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-046",
+    "slug": "music-of-old-video-games",
+    "clue": "Music of old video games",
+    "answer": "CHIPTUNE",
+    "category": "culture-entertainment",
+    "categoryLabel": "Culture & Entertainment",
+    "explanation": "Synthesized electronic music created for—or styled after—vintage arcade cabinets, 8-bit consoles, and early home computer sound chips.",
+    "tileGroups": [
+      "CHI",
+      "PTU",
+      "NE"
+    ],
+    "synonyms": [
+      "8-bit music",
+      "retro game audio"
+    ],
+    "wordOriginNote": "Blend of 'microchip' and 'tune', coined in the late 1980s demoscene.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "peanuts-theme-composer",
+      "wreck-it-ralph-racer",
+      "kirks-academy"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "CHIPTUNES",
+        "letterCount": 9,
+        "note": "Common plural form referring to multiple retro synthesized tracks."
+      }
+    ]
+  },
+  {
+    "id": "clue-047",
+    "slug": "wreck-it-ralph-racer",
+    "clue": "Wreck-It Ralph racer",
+    "answer": "VANELLOPE",
+    "category": "culture-entertainment",
+    "categoryLabel": "Culture & Entertainment",
+    "explanation": "Vanellope von Schweetz, the glitching young kart racer from the Sugar Rush arcade game in Disney's 2012 animated film 'Wreck-It Ralph'.",
+    "tileGroups": [
+      "VAN",
+      "ELL",
+      "OPE"
+    ],
+    "synonyms": [
+      "Sugar Rush racer",
+      "Vanellope von Schweetz"
+    ],
+    "wordOriginNote": "A playful blend evoking 'vanilla' and 'Penelope'.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "kirks-academy",
+      "peanuts-theme-composer",
+      "music-of-old-video-games"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-048",
+    "slug": "onions-and-garlic",
+    "clue": "Onions and garlic",
+    "answer": "ALLIUMS",
+    "category": "food-cooking",
+    "categoryLabel": "Food & Cooking",
+    "explanation": "Flowering bulbous plants in the genus Allium—including onions, garlic, shallots, leeks, chives, and scallions—that form the savory aromatic base of countless cuisines.",
+    "tileGroups": [
+      "ALL",
+      "IU",
+      "MS"
+    ],
+    "synonyms": [
+      "bulb vegetables",
+      "pungent aromatics"
+    ],
+    "wordOriginNote": "From Latin allium, the classical Roman word for garlic.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "bright-yellow-spice",
+      "seasoned-italian-pork",
+      "savory-citrus-rind"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-049",
+    "slug": "seasoned-italian-pork",
+    "clue": "Seasoned Italian pork",
+    "answer": "PANCETTA",
+    "category": "food-cooking",
+    "categoryLabel": "Food & Cooking",
+    "explanation": "Salt-cured pork belly seasoned with black pepper, herbs, and spices, commonly diced to enrich pasta sauces, soups, and risotto.",
+    "tileGroups": [
+      "PAN",
+      "CET",
+      "TA"
+    ],
+    "synonyms": [
+      "Italian bacon",
+      "cured pork"
+    ],
+    "wordOriginNote": "From Italian pancetta, diminutive of pancia ('belly').",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "tube-shaped-italian-pastry",
+      "onions-and-garlic",
+      "slow-simmered-broth"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "PORCHETTA",
+        "letterCount": 9,
+        "note": "Boneless herb-stuffed roasted Italian pork roll."
+      },
+      {
+        "answer": "PROSCIUTTO",
+        "letterCount": 10,
+        "note": "Thinly sliced dry-cured Italian ham."
+      },
+      {
+        "answer": "SALAMI",
+        "letterCount": 6,
+        "note": "Cured and seasoned fermented pork sausage."
+      }
+    ]
+  },
+  {
+    "id": "clue-050",
+    "slug": "malodorous",
+    "clue": "Malodorous",
+    "answer": "FETID",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Having a strongly unpleasant, stale, or foul odor—often used for stagnant water, decaying plants, or damp air.",
+    "tileGroups": [
+      "FE",
+      "TID"
+    ],
+    "synonyms": [
+      "foul-smelling",
+      "stinky",
+      "rank",
+      "putrid"
+    ],
+    "wordOriginNote": "From Latin fetidus, related to fetere ('to stink').",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "very-scanty",
+      "orator",
+      "untruthful"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "STINKY",
+        "letterCount": 6,
+        "note": "Everyday informal synonym."
+      },
+      {
+        "answer": "NOISOME",
+        "letterCount": 7,
+        "note": "Literary adjective meaning offensive to smell."
+      },
+      {
+        "answer": "PUNGENT",
+        "letterCount": 7,
+        "note": "Describes a sharply strong odor."
+      }
+    ]
+  },
+  {
+    "id": "clue-051",
+    "slug": "very-scanty",
+    "clue": "Very scanty",
+    "answer": "MEAGER",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Lacking in quantity, richness, or fullness—barely enough to get by, as in a meager meal or meager evidence.",
+    "tileGroups": [
+      "MEA",
+      "GER"
+    ],
+    "synonyms": [
+      "sparse",
+      "scant",
+      "paltry",
+      "skimpy"
+    ],
+    "wordOriginNote": "From Old French maigre ('lean' or 'thin'), tracing to Latin macer.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "malodorous",
+      "lasting-only-briefly",
+      "blase"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "SPARSE",
+        "letterCount": 6,
+        "note": "Thinly scattered or small in supply."
+      },
+      {
+        "answer": "EXIGUOUS",
+        "letterCount": 8,
+        "note": "Formal literary word for extremely small in amount."
+      }
+    ]
+  },
+  {
+    "id": "clue-052",
+    "slug": "orator",
+    "clue": "Orator",
+    "answer": "SPEAKER",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Someone skilled at delivering formal, persuasive, or inspiring speeches to a live audience.",
+    "tileGroups": [
+      "SPE",
+      "AK",
+      "ER"
+    ],
+    "synonyms": [
+      "rhetorician",
+      "lecturer",
+      "declamer"
+    ],
+    "wordOriginNote": "From Old English sprecan ('to speak'), paired with the Latin-derived clue 'orator'.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "untruthful",
+      "blase",
+      "fretful"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "RHETORICIAN",
+        "letterCount": 11,
+        "note": "Formal term for an expert in persuasive speaking."
+      },
+      {
+        "answer": "LECTURER",
+        "letterCount": 8,
+        "note": "Public speaker delivering educational talks."
+      }
+    ]
+  },
+  {
+    "id": "clue-053",
+    "slug": "blase",
+    "clue": "Blasé",
+    "answer": "NONCHALANT",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Unimpressed, casually indifferent, or unexcited—often because something familiar no longer feels surprising or novel.",
+    "tileGroups": [
+      "NON",
+      "CHA",
+      "LANT"
+    ],
+    "synonyms": [
+      "indifferent",
+      "unimpressed",
+      "jaded",
+      "apathetic"
+    ],
+    "wordOriginNote": "Both 'blasé' and 'nonchalant' entered English from French.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "fretful",
+      "calm-and-peaceful",
+      "untruthful"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "INDIFFERENT",
+        "letterCount": 11,
+        "note": "Showing little interest or emotional reaction."
+      },
+      {
+        "answer": "JADED",
+        "letterCount": 5,
+        "note": "Weary or dull after too much familiarity."
+      }
+    ]
+  },
+  {
+    "id": "clue-054",
+    "slug": "fretful",
+    "clue": "Fretful",
+    "answer": "ANXIOUS",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Restless, irritable, or visibly uneasy—unable to settle calmly because of worry or discomfort.",
+    "tileGroups": [
+      "ANX",
+      "IO",
+      "US"
+    ],
+    "synonyms": [
+      "peevish",
+      "restless",
+      "irritable",
+      "querulous"
+    ],
+    "wordOriginNote": "From Latin anxius, meaning 'troubled in mind or uneasy'.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "calm-and-peaceful",
+      "blase",
+      "very-scanty"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "PEEVISH",
+        "letterCount": 7,
+        "note": "Easily annoyed or short-tempered."
+      },
+      {
+        "answer": "RESTLESS",
+        "letterCount": 8,
+        "note": "Fidgety and unable to relax."
+      }
+    ]
+  },
+  {
+    "id": "clue-055",
+    "slug": "pass-the-summer",
+    "clue": "Pass the summer",
+    "answer": "ESTIVATE",
+    "category": "expressions",
+    "categoryLabel": "Expressions & Phrases",
+    "explanation": "In zoology, to spend hot, dry summer months in a dormant state—the warm-weather counterpart to winter hibernation. Also used loosely for spending summer calmly.",
+    "tileGroups": [
+      "EST",
+      "IVA",
+      "TE"
+    ],
+    "synonyms": [
+      "summer",
+      "rest dormant"
+    ],
+    "wordOriginNote": "From Latin aestivare ('to spend the summer'), from aestas ('summer').",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "like-a-picnic",
+      "sudden-change-in-life",
+      "the-peach-but-not-the-pit"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "SUMMER",
+        "letterCount": 6,
+        "note": "Common verb meaning to stay somewhere during the summer."
+      }
+    ]
+  },
+  {
+    "id": "clue-056",
+    "slug": "like-a-picnic",
+    "clue": "Like a picnic",
+    "answer": "ALFRESCO",
+    "category": "expressions",
+    "categoryLabel": "Expressions & Phrases",
+    "explanation": "Eaten or enjoyed outdoors in the open air—commonly describing casual dining on a lawn, patio, or park blanket.",
+    "tileGroups": [
+      "ALF",
+      "RES",
+      "CO"
+    ],
+    "synonyms": [
+      "outdoor",
+      "open-air"
+    ],
+    "wordOriginNote": "From Italian al fresco ('in the cool' or 'in the fresh air').",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "pass-the-summer",
+      "like-jack-sprat",
+      "sudden-change-in-life"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "OUTDOOR",
+        "letterCount": 7,
+        "note": "Plain English synonym for open-air activity."
+      }
+    ]
+  },
+  {
+    "id": "clue-057",
+    "slug": "the-peach-but-not-the-pit",
+    "clue": "The peach but not the pit",
+    "answer": "FLESH",
+    "category": "expressions",
+    "categoryLabel": "Expressions & Phrases",
+    "explanation": "The soft, juicy, edible part of a stone fruit surrounding its hard inner seed or pit.",
+    "tileGroups": [
+      "FLE",
+      "SH"
+    ],
+    "synonyms": [
+      "pulp",
+      "mesocarp"
+    ],
+    "wordOriginNote": "From Old English flæsc, used figuratively since the Middle Ages for soft fruit interiors.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "like-a-picnic",
+      "like-jack-sprat",
+      "pass-the-summer"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "PULP",
+        "letterCount": 4,
+        "note": "Short synonym for soft fruit tissue."
+      },
+      {
+        "answer": "MESOCARP",
+        "letterCount": 8,
+        "note": "Botanical name for the middle fleshy layer of a drupe."
+      }
+    ]
+  },
+  {
+    "id": "clue-058",
+    "slug": "like-jack-sprat",
+    "clue": "Like Jack Sprat",
+    "answer": "LEAN",
+    "category": "expressions",
+    "categoryLabel": "Expressions & Phrases",
+    "explanation": "Low in fat or slim—a playful nod to the classic nursery rhyme: 'Jack Sprat could eat no fat; his wife could eat no lean.'",
+    "tileGroups": [
+      "LE",
+      "AN"
+    ],
+    "synonyms": [
+      "fat-free",
+      "slender",
+      "trim"
+    ],
+    "wordOriginNote": "From Old English hlæne ('thin' or 'meager').",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "the-peach-but-not-the-pit",
+      "like-a-picnic",
+      "very-scanty"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-059",
+    "slug": "italian-luxury-brand",
+    "clue": "Italian luxury brand",
+    "answer": "VERSACE",
+    "category": "culture-entertainment",
+    "categoryLabel": "Culture & Entertainment",
+    "explanation": "An Italian luxury fashion house founded in Milan in 1978 by Gianni Versace, known for vibrant prints and its Medusa emblem.",
+    "tileGroups": [
+      "VER",
+      "SA",
+      "CE"
+    ],
+    "synonyms": [
+      "fashion house",
+      "Milanese label"
+    ],
+    "wordOriginNote": "Named after founder Gianni Versace.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "peanuts-theme-composer",
+      "kirks-academy",
+      "wreck-it-ralph-racer"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "PRADA",
+        "letterCount": 5,
+        "note": "Milan luxury house founded in 1913."
+      },
+      {
+        "answer": "GUCCI",
+        "letterCount": 5,
+        "note": "Florence luxury fashion brand founded in 1921."
+      },
+      {
+        "answer": "BULGARI",
+        "letterCount": 7,
+        "note": "Roman luxury jeweler founded in 1884."
+      }
+    ]
+  },
+  {
+    "id": "clue-060",
+    "slug": "having-cold-feet",
+    "clue": "Having cold feet",
+    "answer": "HESITATING",
+    "category": "expressions",
+    "categoryLabel": "Expressions & Phrases",
+    "explanation": "Pausing, wavering, or holding back out of sudden nerves, doubt, or second thoughts—the everyday idiom behind \"getting cold feet\" before a big decision.",
+    "tileGroups": [
+      "HES",
+      "ITA",
+      "TING"
+    ],
+    "synonyms": [
+      "wavering",
+      "doubting",
+      "faltering",
+      "balking"
+    ],
+    "wordOriginNote": "From Latin haesitare, meaning \"to stick fast\" or \"be undecided\".",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": "2026-12-12",
+    "relatedClues": [
+      "sudden-change-in-life",
+      "fretful",
+      "pass-the-summer"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "DOUBTING",
+        "letterCount": 8,
+        "note": "Shorter synonym focusing on uncertainty."
+      },
+      {
+        "answer": "WAVERING",
+        "letterCount": 8,
+        "note": "Describes going back and forth before deciding."
+      }
+    ]
+  },
+  {
+    "id": "clue-061",
+    "slug": "ballooning-brothers",
+    "clue": "Ballooning brothers",
+    "answer": "MONTGOLFIER",
+    "category": "culture-entertainment",
+    "categoryLabel": "Culture & Entertainment",
+    "explanation": "Joseph-Michel and Jacques-Étienne Montgolfier, the French papermakers who pioneered the first practical hot-air balloon flights in 1783.",
+    "tileGroups": [
+      "MON",
+      "TGO",
+      "LFI",
+      "ER"
+    ],
+    "synonyms": [
+      "hot-air pioneers",
+      "French aeronauts"
+    ],
+    "wordOriginNote": "Named after the Montgolfier family of Annonay, France; a hot-air balloon is still called a montgolfière in French.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "pilot-for-one",
+      "kirks-academy",
+      "peanuts-theme-composer"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "MONTGOLFIERS",
+        "letterCount": 12,
+        "note": "Plural form sometimes used for both brothers together."
+      }
+    ]
+  },
+  {
+    "id": "clue-062",
+    "slug": "endlessly-skims-bad-news",
+    "clue": "Endlessly skims bad news",
+    "answer": "DOOMSCROLLS",
+    "category": "expressions",
+    "categoryLabel": "Expressions & Phrases",
+    "explanation": "Compulsively keeps reading alarming or discouraging headlines online despite feeling stressed or drained. Notice the present-tense \"-S\" matching \"skims\".",
+    "tileGroups": [
+      "DOO",
+      "MSC",
+      "ROL",
+      "LS"
+    ],
+    "synonyms": [
+      "binge-reads bad news",
+      "compulsive scrolling"
+    ],
+    "wordOriginNote": "A modern compound of \"doom\" and \"scroll\" popularized around 2020.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "having-cold-feet",
+      "sudden-change-in-life",
+      "like-a-picnic"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-063",
+    "slug": "divide-into-warring-states",
+    "clue": "Divide into warring states",
+    "answer": "BALKANIZE",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "To split a larger country, region, or system into smaller, mutually hostile or competing parts.",
+    "tileGroups": [
+      "BAL",
+      "KAN",
+      "IZE"
+    ],
+    "synonyms": [
+      "fragment",
+      "splinter",
+      "partition",
+      "divide"
+    ],
+    "wordOriginNote": "Coined in the early 20th century from the political breakup of the Balkan region in southeastern Europe.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "turkish-strait",
+      "setting-aside-as-obsolete",
+      "unsettles"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-064",
+    "slug": "tyrolean-capital-city",
+    "clue": "Tyrolean capital city",
+    "answer": "INNSBRUCK",
+    "category": "geography",
+    "categoryLabel": "Geography & Places",
+    "explanation": "The alpine capital of Austria's Tyrol state, nestled along the Inn River and famous for hosting the Winter Olympics in 1964 and 1976.",
+    "tileGroups": [
+      "INN",
+      "SBR",
+      "UCK"
+    ],
+    "synonyms": [
+      "Tyrol capital",
+      "Austrian alpine city"
+    ],
+    "wordOriginNote": "German for \"bridge over the Inn\", referencing the historic river crossing.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "scottish-mountain-range",
+      "asmaras-country",
+      "bc-city"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-065",
+    "slug": "setting-aside-as-obsolete",
+    "clue": "Setting aside as obsolete",
+    "answer": "DEPRECATING",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Marking a tool, feature, policy, or word as outdated and discouraging its continued use while phasing in a replacement.",
+    "tileGroups": [
+      "DEP",
+      "REC",
+      "ATI",
+      "NG"
+    ],
+    "synonyms": [
+      "retiring",
+      "phasing out",
+      "discarding",
+      "obsolescing"
+    ],
+    "wordOriginNote": "From Latin deprecari (\"to pray against\"), now widely used in both formal writing and software engineering.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "divide-into-warring-states",
+      "unsettles",
+      "very-scanty"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "DISCARDING",
+        "letterCount": 10,
+        "note": "Everyday synonym for dropping something no longer needed."
+      },
+      {
+        "answer": "RETIRING",
+        "letterCount": 8,
+        "note": "Common term for withdrawing older equipment or systems."
+      }
+    ]
+  },
+  {
+    "id": "clue-066",
+    "slug": "orange-red-dye",
+    "clue": "Orange-red dye",
+    "answer": "HENNA",
+    "category": "plants-nature",
+    "categoryLabel": "Plants & Nature",
+    "explanation": "A natural reddish-orange pigment prepared from the crushed dried leaves of Lawsonia inermis, traditionally used for body art and hair coloring.",
+    "tileGroups": [
+      "HE",
+      "NNA"
+    ],
+    "synonyms": [
+      "mehndi dye",
+      "reddish pigment"
+    ],
+    "wordOriginNote": "From Arabic hinna, referring to both the flowering shrub and its staining paste.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "aromatic-purple-herb",
+      "bright-yellow-spice",
+      "thorn-apple"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "ANNATTO",
+        "letterCount": 7,
+        "note": "Seed-derived orange-red dye used widely in cheeses and cooking."
+      },
+      {
+        "answer": "VERMILION",
+        "letterCount": 9,
+        "note": "Vivid orange-red mineral pigment historically used in painting."
+      },
+      {
+        "answer": "COCHINEAL",
+        "letterCount": 9,
+        "note": "Deep crimson-red natural dye sourced from scale insects."
+      }
+    ]
+  },
+  {
+    "id": "clue-067",
+    "slug": "spicy-asian-cuisine",
+    "clue": "Spicy Asian cuisine",
+    "answer": "SZECHUAN",
+    "category": "food-cooking",
+    "categoryLabel": "Food & Cooking",
+    "explanation": "In 7 Little Words, “Spicy Asian cuisine” points to SZECHUAN (8 letters)—the bold Chinese cooking style from Sichuan province. It is known for garlic, chili oil, ginger, and the tingling citrus heat of Sichuan peppercorns (málà), in dishes such as mapo tofu and kung pao chicken.",
+    "tileGroups": [
+      "SZE",
+      "CHU",
+      "AN"
+    ],
+    "synonyms": [
+      "Sichuan cooking",
+      "spicy Chinese food",
+      "Szechwan cuisine",
+      "mala cooking"
+    ],
+    "wordOriginNote": "Traditional Wade-Giles English romanization of Sichuan (“four rivers”). Modern Pinyin spelling is Sichuan; both names refer to the same regional cuisine.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": "2026-12-11",
+    "relatedClues": [
+      "onions-and-garlic",
+      "bright-yellow-spice",
+      "seasoned-italian-pork"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-16",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "SICHUAN",
+        "letterCount": 7,
+        "note": "Modern Pinyin spelling of the exact same regional cuisine."
+      },
+      {
+        "answer": "HUNAN",
+        "letterCount": 5,
+        "note": "Neighboring Chinese cuisine noted for bright, dry chili heat."
+      },
+      {
+        "answer": "THAI",
+        "letterCount": 4,
+        "note": "Southeast Asian cuisine famous for chiles, lemongrass, and lime."
+      }
+    ]
+  },
+  {
+    "id": "clue-068",
+    "slug": "bc-city",
+    "clue": "B.C. city",
+    "answer": "VANCOUVER",
+    "category": "geography",
+    "categoryLabel": "Geography & Places",
+    "explanation": "British Columbia's largest city, a major Pacific seaport framed by the Coast Mountains and Burrard Inlet in western Canada.",
+    "tileGroups": [
+      "VAN",
+      "COU",
+      "VER"
+    ],
+    "synonyms": [
+      "British Columbia port",
+      "Pacific Canadian city"
+    ],
+    "wordOriginNote": "Named in honor of British Royal Navy captain George Vancouver.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "tyrolean-capital-city",
+      "narrow-ocean-inlet",
+      "asmaras-country"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "VICTORIA",
+        "letterCount": 8,
+        "note": "Capital city of British Columbia on Vancouver Island."
+      },
+      {
+        "answer": "KELOWNA",
+        "letterCount": 7,
+        "note": "Largest city in the Okanagan Valley of B.C."
+      },
+      {
+        "answer": "SURREY",
+        "letterCount": 6,
+        "note": "Major Metro Vancouver city in British Columbia."
+      }
+    ]
+  },
+  {
+    "id": "clue-069",
+    "slug": "pilot-for-one",
+    "clue": "Pilot, for one",
+    "answer": "AVIATOR",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "A person who flies or navigates an aircraft—especially used in puzzles when clued broadly as \"Pilot, for one\".",
+    "tileGroups": [
+      "AVI",
+      "AT",
+      "OR"
+    ],
+    "synonyms": [
+      "airman",
+      "flyer",
+      "aeronaut"
+    ],
+    "wordOriginNote": "From Latin avis (\"bird\"), coined in French as aviateur in the late 19th century.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "ballooning-brothers",
+      "orator",
+      "unsettles"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "AIRMAN",
+        "letterCount": 6,
+        "note": "Classic 6-letter synonym for a pilot or flight crew member."
+      },
+      {
+        "answer": "AERONAUT",
+        "letterCount": 8,
+        "note": "Pilot of a lighter-than-air craft such as a hot-air balloon."
+      },
+      {
+        "answer": "CAPTAIN",
+        "letterCount": 7,
+        "note": "Pilot in command of a commercial aircraft or ship."
+      }
+    ]
+  },
+  {
+    "id": "clue-070",
+    "slug": "baubles",
+    "clue": "Baubles",
+    "answer": "TRINKETS",
+    "category": "objects",
+    "categoryLabel": "Objects & Equipment",
+    "explanation": "Small, decorative ornaments, charms, or inexpensive pieces of jewelry prized more for whimsy than high monetary value.",
+    "tileGroups": [
+      "TRI",
+      "NKE",
+      "TS"
+    ],
+    "synonyms": [
+      "gewgaws",
+      "ornaments",
+      "doodads",
+      "knickknacks"
+    ],
+    "wordOriginNote": "Appears in Middle English originally for small personal tools or ornaments.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "wax-document-stamp",
+      "helmet-plume",
+      "digging-tools"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "GEWGAWS",
+        "letterCount": 7,
+        "note": "Playful synonym for showy trinkets."
+      },
+      {
+        "answer": "ORNAMENTS",
+        "letterCount": 9,
+        "note": "Decorative hanging pieces often called baubles."
+      },
+      {
+        "answer": "DOODADS",
+        "letterCount": 7,
+        "note": "Informal word for small gadgets or decorations."
+      }
+    ]
+  },
+  {
+    "id": "clue-071",
+    "slug": "unsettles",
+    "clue": "Unsettles",
+    "answer": "DISTURBS",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Interrupts calm, shakes composure, or causes mild alarm and restlessness—matching the present-tense singular \"-S\" ending.",
+    "tileGroups": [
+      "DIS",
+      "TUR",
+      "BS"
+    ],
+    "synonyms": [
+      "perturbs",
+      "rattles",
+      "agitates",
+      "upsets"
+    ],
+    "wordOriginNote": "From Latin disturbare, combining dis- (\"apart\") and turbare (\"to throw into disorder\").",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "fretful",
+      "calm-and-peaceful",
+      "having-cold-feet"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "PERTURBS",
+        "letterCount": 8,
+        "note": "Slightly more formal synonym meaning makes anxious."
+      },
+      {
+        "answer": "RATTLES",
+        "letterCount": 7,
+        "note": "Informal verb for flustering or shaking nerves."
+      },
+      {
+        "answer": "AGITATES",
+        "letterCount": 8,
+        "note": "Stirs up emotional tension or restlessness."
+      }
+    ]
+  },
+  {
+    "id": "clue-072",
+    "slug": "street-circuit",
+    "clue": "Street circuit",
+    "answer": "MONACO",
+    "category": "culture-entertainment",
+    "categoryLabel": "Culture & Entertainment",
+    "explanation": "Draft reference awaiting exact puzzle tile verification. In motorsport, the Circuit de Monaco is the best-known temporary street circuit, though other clues may describe a track feature or city race.",
+    "tileGroups": [
+      "MO",
+      "NA",
+      "CO"
+    ],
+    "synonyms": [
+      "city race track",
+      "Grand Prix circuit"
+    ],
+    "wordOriginNote": "Held on public streets of Monte Carlo and La Condamine since 1929.",
+    "verificationStatus": "pending",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "wreck-it-ralph-racer",
+      "ballooning-brothers",
+      "kirks-academy"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": false,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "CHICANE",
+        "letterCount": 7,
+        "note": "Tight S-curve feature common on street racing courses."
+      },
+      {
+        "answer": "RACECOURSE",
+        "letterCount": 10,
+        "note": "Broad noun describing a closed racing track."
+      }
+    ]
+  },
+  {
+    "id": "clue-073",
+    "slug": "mineral-mound",
+    "clue": "Mineral mound",
+    "answer": "STALAGMITE",
+    "category": "geography",
+    "categoryLabel": "Geography & Places",
+    "explanation": "Draft reference awaiting exact puzzle tile verification. A cone-shaped mineral deposit rising from a cave floor formed by dripping mineral-rich water—verify exact letter count against your puzzle.",
+    "tileGroups": [
+      "STA",
+      "LAG",
+      "MITE"
+    ],
+    "synonyms": [
+      "cave deposit",
+      "sinter cone",
+      "tufa mound"
+    ],
+    "wordOriginNote": "From Greek stalagma (\"that which drops\"), paired with stalactite above.",
+    "verificationStatus": "pending",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "high-flat-landform",
+      "scottish-mountain-range",
+      "narrow-ocean-inlet"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": false,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "TRAVERTINE",
+        "letterCount": 10,
+        "note": "Terraced calcium-carbonate mineral deposit around hot springs."
+      },
+      {
+        "answer": "TUFA",
+        "letterCount": 4,
+        "note": "Porous limestone mound formed near mineral springs."
+      },
+      {
+        "answer": "SINTER",
+        "letterCount": 6,
+        "note": "Silica or carbonate crust deposited around geysers."
+      }
+    ]
+  },
+  {
+    "id": "clue-074",
+    "slug": "mournfully-resonant",
+    "clue": "Mournfully resonant",
+    "answer": "PLANGENT",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Having a deep, echoing, and sorrowful sound—often used to describe church bells, cello notes, or distant surf.",
+    "tileGroups": [
+      "PLA",
+      "NG",
+      "ENT"
+    ],
+    "synonyms": [
+      "plaintive",
+      "dolorous",
+      "dirgelike",
+      "sonorous"
+    ],
+    "wordOriginNote": "From Latin plangere (\"to strike\" or \"to lament loudly\").",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "malodorous",
+      "very-scanty",
+      "lasting-only-briefly"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "PLAINTIVE",
+        "letterCount": 9,
+        "note": "Sounding sad, wistful, or mournful."
+      },
+      {
+        "answer": "DOLOROUS",
+        "letterCount": 8,
+        "note": "Expressing deep sorrow or distress."
+      }
+    ]
+  },
+  {
+    "id": "clue-075",
+    "slug": "unspoken-barb",
+    "clue": "Unspoken barb",
+    "answer": "INNUENDO",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "An indirect hint, veiled criticism, or sly suggestion implied without stating it outright.",
+    "tileGroups": [
+      "INN",
+      "UE",
+      "NDO"
+    ],
+    "synonyms": [
+      "subtext",
+      "slight",
+      "insinuation",
+      "dig"
+    ],
+    "wordOriginNote": "From Latin innuendo (\"by nodding toward\"), originally used in legal pleadings.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "untruthful",
+      "orator",
+      "blase"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "SUBTEXT",
+        "letterCount": 7,
+        "note": "Underlying unspoken meaning beneath dialogue or remarks."
+      },
+      {
+        "answer": "SLIGHT",
+        "letterCount": 6,
+        "note": "A quiet insult or dismissive snub."
+      }
+    ]
+  },
+  {
+    "id": "clue-076",
+    "slug": "king-of-spain",
+    "clue": "King of Spain",
+    "answer": "FELIPE",
+    "category": "geography",
+    "categoryLabel": "Geography & Places",
+    "explanation": "King Felipe VI has reigned as the constitutional monarch of Spain since June 2014. Historical puzzles may instead reference earlier Spanish monarchs listed below.",
+    "tileGroups": [
+      "FE",
+      "LI",
+      "PE"
+    ],
+    "synonyms": [
+      "Spanish monarch",
+      "Felipe VI"
+    ],
+    "wordOriginNote": "Spanish form of Philip, from Greek Philippos (\"friend of horses\").",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "northernmost-canary-island",
+      "arthur-and-coolidge",
+      "asmaras-country"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "PHILIP",
+        "letterCount": 6,
+        "note": "Anglicized name of several Habsburg and Bourbon kings of Spain."
+      },
+      {
+        "answer": "CARLOS",
+        "letterCount": 6,
+        "note": "Name of multiple Spanish monarchs (Charles I–IV)."
+      },
+      {
+        "answer": "ALFONSO",
+        "letterCount": 7,
+        "note": "Dynastic name borne by kings including Alfonso XIII."
+      },
+      {
+        "answer": "FERDINAND",
+        "letterCount": 9,
+        "note": "Name of Ferdinand II of Aragon and later monarchs."
+      }
+    ]
+  },
+  {
+    "id": "clue-077",
+    "slug": "arthur-and-coolidge",
+    "clue": "Arthur and Coolidge",
+    "answer": "VERMONTERS",
+    "category": "geography",
+    "categoryLabel": "Geography & Places",
+    "explanation": "Both U.S. Presidents Chester A. Arthur (born in Fairfield) and Calvin Coolidge (born in Plymouth Notch) were born in Vermont—and both also succeeded presidents who died in office.",
+    "tileGroups": [
+      "VER",
+      "MON",
+      "TERS"
+    ],
+    "synonyms": [
+      "Vermont natives",
+      "Green Mountain State presidents"
+    ],
+    "wordOriginNote": "Verify exact letter count in your puzzle, as clues pairing Arthur and Coolidge may highlight either birthplace or vice-presidential succession.",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "king-of-spain",
+      "bc-city",
+      "tyrolean-capital-city"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "VERMONT",
+        "letterCount": 7,
+        "note": "Shared birth state of both presidents."
+      },
+      {
+        "answer": "PRESIDENTS",
+        "letterCount": 10,
+        "note": "Shared highest U.S. office held by both men."
+      },
+      {
+        "answer": "VEEPS",
+        "letterCount": 5,
+        "note": "Both served as Vice President before ascending."
+      }
+    ]
+  },
+  {
+    "id": "clue-078",
+    "slug": "kindergartener-perhaps",
+    "clue": "Kindergartener, perhaps",
+    "answer": "FIVEYEAROLD",
+    "category": "expressions",
+    "categoryLabel": "Everyday Expressions",
+    "explanation": "Most children enter kindergarten around age five, making FIVEYEAROLD (written without hyphens in word-tile puzzles) a frequent solution for this clue. Always verify the exact letter count against your tile bank.",
+    "tileGroups": [
+      "FI",
+      "VE",
+      "YE",
+      "AR",
+      "OLD"
+    ],
+    "synonyms": [
+      "five-year-old",
+      "young pupil",
+      "early learner",
+      "kindergartner"
+    ],
+    "wordOriginNote": "Kindergarten itself was coined in German by Friedrich Fröbel in 1840, literally meaning \"children’s garden.\"",
+    "verificationStatus": "editorial-reference",
+    "sourcePuzzleDate": null,
+    "relatedClues": [
+      "having-cold-feet",
+      "pilot-for-one",
+      "like-jack-sprat"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-13",
+    "indexable": true,
+    "ambiguityLevel": "multi",
+    "alternateAnswers": [
+      {
+        "answer": "SIXYEAROLD",
+        "letterCount": 10,
+        "note": "Common age for students finishing kindergarten."
+      },
+      {
+        "answer": "TYKE",
+        "letterCount": 4,
+        "note": "Short informal word for a small child."
+      },
+      {
+        "answer": "PUPIL",
+        "letterCount": 5,
+        "note": "General term for a young student."
+      },
+      {
+        "answer": "MOPPET",
+        "letterCount": 6,
+        "note": "Old-fashioned endearing word for a small child."
+      }
+    ]
+  },
+  {
+    "id": "clue-079",
+    "slug": "taking-time-to-recharge",
+    "clue": "Taking time to recharge",
+    "answer": "RESTING",
+    "category": "expressions",
+    "categoryLabel": "Everyday Expressions",
+    "explanation": "Pausing activity to relax or regain energy—exactly what “taking time to recharge” describes.",
+    "tileGroups": [
+      "RES",
+      "TI",
+      "NG"
+    ],
+    "synonyms": [
+      "relaxing",
+      "recovering",
+      "reposing"
+    ],
+    "wordOriginNote": "From Old English restan, “to rest or remain.”",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-14",
+    "relatedClues": [
+      "boat-captains",
+      "misers-opposite",
+      "covered-with-a-thick-layer"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-14",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-080",
+    "slug": "boat-captains",
+    "clue": "Boat captains",
+    "answer": "SKIPPERS",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Plural of skipper: the person in command of a boat or small ship.",
+    "tileGroups": [
+      "SKI",
+      "PP",
+      "ERS"
+    ],
+    "synonyms": [
+      "captains",
+      "helmsmen",
+      "commanders"
+    ],
+    "wordOriginNote": "From Dutch schipper, “shipmaster.”",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-14",
+    "relatedClues": [
+      "taking-time-to-recharge",
+      "misers-opposite",
+      "covered-with-a-thick-layer"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-14",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-081",
+    "slug": "misers-opposite",
+    "clue": "Miser's opposite",
+    "answer": "SPENDER",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Someone who freely uses money—the opposite of a miser who hoards it.",
+    "tileGroups": [
+      "SP",
+      "END",
+      "ER"
+    ],
+    "synonyms": [
+      "expender",
+      "big spender",
+      "lavisher"
+    ],
+    "wordOriginNote": "From spend + agentive -er.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-14",
+    "relatedClues": [
+      "taking-time-to-recharge",
+      "boat-captains",
+      "covered-with-a-thick-layer"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-14",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-082",
+    "slug": "covered-with-a-thick-layer",
+    "clue": "Covered with a thick layer",
+    "answer": "BLANKETED",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Covered completely, as with a blanket—often used for snow, fog, or a thick coating.",
+    "tileGroups": [
+      "BLA",
+      "NKE",
+      "TED"
+    ],
+    "synonyms": [
+      "covered",
+      "coated",
+      "smothered"
+    ],
+    "wordOriginNote": "From Middle English blanket, a wool covering.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-14",
+    "relatedClues": [
+      "taking-time-to-recharge",
+      "boat-captains",
+      "misers-opposite"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-14",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-083",
+    "slug": "bright-yellow",
+    "clue": "Bright yellow",
+    "answer": "CANARY",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "A vivid yellow color named after the bright plumage of the canary bird.",
+    "tileGroups": [
+      "CAN",
+      "ARY"
+    ],
+    "synonyms": [
+      "yellow",
+      "lemon",
+      "golden"
+    ],
+    "wordOriginNote": "Named for the Canary Islands songbird.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-14",
+    "relatedClues": [
+      "taking-time-to-recharge",
+      "boat-captains",
+      "misers-opposite"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-14",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-084",
+    "slug": "hockey-players-in-the-crease",
+    "clue": "Hockey players in the crease",
+    "answer": "GOALIES",
+    "category": "culture-entertainment",
+    "categoryLabel": "Culture & Entertainment",
+    "explanation": "Goaltenders who defend the net; the crease is the marked area in front of the goal.",
+    "tileGroups": [
+      "GO",
+      "AL",
+      "IES"
+    ],
+    "synonyms": [
+      "goaltenders",
+      "netminders",
+      "keepers"
+    ],
+    "wordOriginNote": "Short for goalkeeper / goaltender.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-14",
+    "relatedClues": [
+      "taking-time-to-recharge",
+      "boat-captains",
+      "misers-opposite"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-14",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-085",
+    "slug": "theyre-on-the-line",
+    "clue": "They're \"on the line\"",
+    "answer": "CALLERS",
+    "category": "expressions",
+    "categoryLabel": "Everyday Expressions",
+    "explanation": "People waiting on a phone line—or callers placed \"on the line\" in a queue.",
+    "tileGroups": [
+      "CA",
+      "LLE",
+      "RS"
+    ],
+    "synonyms": [
+      "phone callers",
+      "ringers",
+      "dialers"
+    ],
+    "wordOriginNote": "Agent noun from call.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-14",
+    "relatedClues": [
+      "taking-time-to-recharge",
+      "boat-captains",
+      "misers-opposite"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-14",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-086",
+    "slug": "talking-it-over",
+    "clue": "Talking it over",
+    "answer": "DISCUSSING",
+    "category": "expressions",
+    "categoryLabel": "Everyday Expressions",
+    "explanation": "Talking something through with others to exchange views or reach a decision.",
+    "tileGroups": [
+      "DIS",
+      "CUS",
+      "SING"
+    ],
+    "synonyms": [
+      "conferring",
+      "debating",
+      "reviewing"
+    ],
+    "wordOriginNote": "From Latin discutere, \"to shake apart / examine.\"",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-15",
+    "relatedClues": [
+      "fractions-of-100",
+      "jet-setting",
+      "common-suit-pattern"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-15",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-087",
+    "slug": "fractions-of-100",
+    "clue": "Fractions of 100",
+    "answer": "PERCENTAGES",
+    "category": "science-knowledge",
+    "categoryLabel": "Science & Knowledge",
+    "explanation": "Parts or rates expressed per hundred—literally \"fractions of 100.\"",
+    "tileGroups": [
+      "PE",
+      "RCE",
+      "NTA",
+      "GES"
+    ],
+    "synonyms": [
+      "rates",
+      "proportions",
+      "shares"
+    ],
+    "wordOriginNote": "From percent + -age; Latin per centum.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-15",
+    "relatedClues": [
+      "talking-it-over",
+      "jet-setting",
+      "common-suit-pattern"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-15",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-088",
+    "slug": "jet-setting",
+    "clue": "Jet-setting",
+    "answer": "FLYING",
+    "category": "expressions",
+    "categoryLabel": "Everyday Expressions",
+    "explanation": "Traveling by air—jet-setting implies glamorous, frequent flying.",
+    "tileGroups": [
+      "FLYI",
+      "NG"
+    ],
+    "synonyms": [
+      "airborne",
+      "traveling",
+      "aviating"
+    ],
+    "wordOriginNote": "Present participle of fly.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-15",
+    "relatedClues": [
+      "talking-it-over",
+      "fractions-of-100",
+      "common-suit-pattern"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-15",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-089",
+    "slug": "common-suit-pattern",
+    "clue": "Common suit pattern",
+    "answer": "PINSTRIPE",
+    "category": "objects",
+    "categoryLabel": "Objects & Things",
+    "explanation": "A fabric pattern of thin, closely spaced stripes often seen on business suits.",
+    "tileGroups": [
+      "PIN",
+      "STR",
+      "IPE"
+    ],
+    "synonyms": [
+      "striped cloth",
+      "chalk stripe",
+      "suiting"
+    ],
+    "wordOriginNote": "Pin + stripe for the thin line width.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-15",
+    "relatedClues": [
+      "talking-it-over",
+      "fractions-of-100",
+      "jet-setting"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-15",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-090",
+    "slug": "pythagoras-realm",
+    "clue": "Pythagoras' realm",
+    "answer": "MATHEMATICS",
+    "category": "science-knowledge",
+    "categoryLabel": "Science & Knowledge",
+    "explanation": "The field associated with Pythagoras, famed for the right-triangle theorem.",
+    "tileGroups": [
+      "MAT",
+      "HEMA",
+      "TICS"
+    ],
+    "synonyms": [
+      "math",
+      "arithmetic",
+      "geometry"
+    ],
+    "wordOriginNote": "From Greek mathema, \"that which is learned.\"",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-15",
+    "relatedClues": [
+      "talking-it-over",
+      "fractions-of-100",
+      "jet-setting"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-15",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-091",
+    "slug": "willie-giant-of-baseball",
+    "clue": "Willie, Giant of baseball",
+    "answer": "MAYS",
+    "category": "culture-entertainment",
+    "categoryLabel": "Culture & Entertainment",
+    "explanation": "Willie Mays, Hall of Fame center fielder nicknamed the Say Hey Kid, starred for the Giants.",
+    "tileGroups": [
+      "MA",
+      "YS"
+    ],
+    "synonyms": [
+      "Say Hey Kid",
+      "ballplayer"
+    ],
+    "wordOriginNote": "Proper surname of the baseball legend.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-15",
+    "relatedClues": [
+      "talking-it-over",
+      "fractions-of-100",
+      "jet-setting"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-15",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-092",
+    "slug": "classically-handsome",
+    "clue": "Classically handsome",
+    "answer": "DASHING",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Stylishly attractive or spirited—often used for a classically handsome look.",
+    "tileGroups": [
+      "DAS",
+      "HI",
+      "NG"
+    ],
+    "synonyms": [
+      "debonair",
+      "gallant",
+      "rakish"
+    ],
+    "wordOriginNote": "From dash in the sense of vigor or stylish flair.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-15",
+    "relatedClues": [
+      "talking-it-over",
+      "fractions-of-100",
+      "jet-setting"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-15",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-093",
+    "slug": "thoroughly-drenched",
+    "clue": "Thoroughly drenched",
+    "answer": "SOAKING",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Completely wet through—soaked or saturated with liquid.",
+    "tileGroups": [
+      "SOA",
+      "KING"
+    ],
+    "synonyms": [
+      "drenched",
+      "sopping",
+      "saturated"
+    ],
+    "wordOriginNote": "From Old English socian, \"to soak.\"",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-16",
+    "relatedClues": [
+      "take-off-the-stove-too-soon",
+      "grant-leave",
+      "neil-pearts-bailiwick"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-16",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-094",
+    "slug": "take-off-the-stove-too-soon",
+    "clue": "Take off the stove too soon",
+    "answer": "UNDERCOOK",
+    "category": "food-cooking",
+    "categoryLabel": "Food & Cooking",
+    "explanation": "To cook food for less time than needed, leaving it underdone.",
+    "tileGroups": [
+      "UN",
+      "DE",
+      "RC",
+      "OOK"
+    ],
+    "synonyms": [
+      "undercook",
+      "undercooked",
+      "half-cook"
+    ],
+    "wordOriginNote": "Prefix under- + cook.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-16",
+    "relatedClues": [
+      "thoroughly-drenched",
+      "grant-leave",
+      "neil-pearts-bailiwick"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-16",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-095",
+    "slug": "grant-leave",
+    "clue": "Grant leave",
+    "answer": "FURLOUGH",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Authorized leave from duty—especially military leave—or a temporary layoff.",
+    "tileGroups": [
+      "FU",
+      "RLOU",
+      "GH"
+    ],
+    "synonyms": [
+      "leave",
+      "leave of absence",
+      "layoff"
+    ],
+    "wordOriginNote": "From Dutch verlof, \"permission / leave.\"",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-16",
+    "relatedClues": [
+      "thoroughly-drenched",
+      "take-off-the-stove-too-soon",
+      "neil-pearts-bailiwick"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-16",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-096",
+    "slug": "neil-pearts-bailiwick",
+    "clue": "Neil Peart's bailiwick",
+    "answer": "PERCUSSION",
+    "category": "culture-entertainment",
+    "categoryLabel": "Culture & Entertainment",
+    "explanation": "Neil Peart, drummer for Rush, was renowned for his percussion work—his bailiwick.",
+    "tileGroups": [
+      "PERC",
+      "US",
+      "SI",
+      "ON"
+    ],
+    "synonyms": [
+      "drums",
+      "drumming",
+      "beat"
+    ],
+    "wordOriginNote": "From Latin percussio, \"a striking.\"",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-16",
+    "relatedClues": [
+      "thoroughly-drenched",
+      "take-off-the-stove-too-soon",
+      "grant-leave"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-16",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-097",
+    "slug": "cleave",
+    "clue": "Cleave",
+    "answer": "TRANSECT",
+    "category": "science-knowledge",
+    "categoryLabel": "Science & Knowledge",
+    "explanation": "To cut across; in science, a transect is a line or cut across an area for study.",
+    "tileGroups": [
+      "TRAN",
+      "SECT"
+    ],
+    "synonyms": [
+      "cut across",
+      "cross-cut",
+      "bisect"
+    ],
+    "wordOriginNote": "Latin trans- \"across\" + secare \"to cut.\"",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-16",
+    "relatedClues": [
+      "thoroughly-drenched",
+      "take-off-the-stove-too-soon",
+      "grant-leave"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-16",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-098",
+    "slug": "wikipedia-entry-criterion",
+    "clue": "Wikipedia entry criterion",
+    "answer": "NOTABILITY",
+    "category": "culture-entertainment",
+    "categoryLabel": "Culture & Entertainment",
+    "explanation": "Wikipedia's guideline for whether a topic merits its own article, based on independent coverage.",
+    "tileGroups": [
+      "NOT",
+      "ABI",
+      "LITY"
+    ],
+    "synonyms": [
+      "noteworthiness",
+      "significance",
+      "prominence"
+    ],
+    "wordOriginNote": "From notable + -ity.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-16",
+    "relatedClues": [
+      "thoroughly-drenched",
+      "take-off-the-stove-too-soon",
+      "grant-leave"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-16",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-099",
+    "slug": "gold-rush-pack-animals",
+    "clue": "Gold Rush pack animals",
+    "answer": "BURROS",
+    "category": "animals-wildlife",
+    "categoryLabel": "Animals & Wildlife",
+    "explanation": "Donkeys used as pack animals by prospectors during Gold Rush travel in the American West.",
+    "tileGroups": [
+      "BUR",
+      "ROS"
+    ],
+    "synonyms": [
+      "donkeys",
+      "pack donkeys",
+      "asses"
+    ],
+    "wordOriginNote": "Spanish burro, \"donkey.\"",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-16",
+    "relatedClues": [
+      "thoroughly-drenched",
+      "take-off-the-stove-too-soon",
+      "grant-leave"
+    ],
+    "featured": false,
+    "addedDate": "2026-12-16",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "slug": "plants-nature",
+    "name": "Plants & Nature",
+    "shortName": "Plants",
+    "description": "Houseplants, desert flora, seed terms, herbs, and botanical species.",
+    "longDescription": "Explore botanical clues spanning tropical houseplants, drought-tolerant species, seed anatomy, thorny plants, and fragrant herbs.",
+    "image": "/images/category-botanical-leaf.jpg",
+    "accentTone": "forest"
+  },
+  {
+    "slug": "geography",
+    "name": "Geography & Places",
+    "shortName": "Geography",
+    "description": "Straits, mountain ranges, capitals, islands, and coastal landforms.",
+    "longDescription": "Browse physical and political geography clues covering waterways, mountain ranges, countries, archipelagos, and island facts.",
+    "image": "/images/category-geography-compass.jpg",
+    "accentTone": "sage"
+  },
+  {
+    "slug": "vocabulary",
+    "name": "Vocabulary & Meanings",
+    "shortName": "Vocabulary",
+    "description": "Synonyms, formal adjectives, nuanced descriptors, and orator terms.",
+    "longDescription": "Strengthen your synonym recall with descriptive adjectives, formal literary words, and multi-answer vocabulary disambiguations.",
+    "accentTone": "forest"
+  },
+  {
+    "slug": "objects",
+    "name": "Objects & Equipment",
+    "shortName": "Objects",
+    "description": "Classic artifacts, cycling gear, garden tools, and historic instruments.",
+    "longDescription": "Review everyday equipment, antique instruments, writing surfaces, helmet plumes, and ceremonial objects with clear context.",
+    "accentTone": "ochre"
+  },
+  {
+    "slug": "animals-wildlife",
+    "name": "Animals & Wildlife",
+    "shortName": "Animals",
+    "description": "Marsh birds, nocturnal primates, mammals, waders, and songbirds.",
+    "longDescription": "Find wildlife clues involving rails, nocturnal primates, mammals, and ecological traits that frequently appear in word puzzles.",
+    "accentTone": "forest"
+  },
+  {
+    "slug": "food-cooking",
+    "name": "Food & Cooking",
+    "shortName": "Food",
+    "description": "Aromatic vegetables, cured meats, spices, broths, and regional pastries.",
+    "longDescription": "Browse culinary clues featuring alliums, Italian pork specialties, pantry spices, classical stocks, and traditional desserts.",
+    "accentTone": "ochre"
+  },
+  {
+    "slug": "literature",
+    "name": "Literature & Language",
+    "shortName": "Literature",
+    "description": "Authors, Dickens characters, Jabberwocky terms, and poetic forms.",
+    "longDescription": "Discover literary clues highlighting classic novelists, memorable characters, spy-fiction genres, verse structures, and word pairs.",
+    "accentTone": "slate"
+  },
+  {
+    "slug": "culture-entertainment",
+    "name": "Culture & Entertainment",
+    "shortName": "Culture",
+    "description": "Composers, sci-fi academies, game music, animated films, and luxury houses.",
+    "longDescription": "Explore cross-cultural clues spanning film and jazz composers, classic science fiction, retro video-game music, and iconic brands.",
+    "accentTone": "slate"
+  },
+  {
+    "slug": "expressions",
+    "name": "Expressions & Phrases",
+    "shortName": "Expressions",
+    "description": "Idiomatic phrases, nursery-rhyme nods, and descriptive wordplay.",
+    "longDescription": "Decode descriptive phrases covering sudden life changes, outdoor dining, seasonal habits, and clever everyday idioms.",
+    "accentTone": "sage"
+  },
+  {
+    "slug": "science-knowledge",
+    "name": "Science & Knowledge",
+    "shortName": "Science",
+    "description": "Optics, meteorology, chemistry, and solar phenomena.",
+    "longDescription": "Look up general-science clues explaining physical effects, measurement instruments, reaction terms, and astronomy vocabulary.",
+    "accentTone": "sage"
+  }
+]
