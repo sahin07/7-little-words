@@ -1,0 +1,19 @@
+# Run alongside other VPS projects on a free host port.
+# Example: this app on 3010; point nginx/caddy at 127.0.0.1:3010
+services:
+  7littleword:
+    build: .
+    container_name: 7littleword
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3010:3000"
+    env_file:
+      - .env.production
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      HOSTNAME: "0.0.0.0"
+      ENABLE_LOCAL_JSON_WRITE: "false"
+    # Uncomment if contact submissions need a writable volume:
+    # volumes:
+    #   - ./data/submissions.json:/app/data/submissions.json
