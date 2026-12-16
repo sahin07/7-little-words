@@ -1,9 +1,31 @@
+'use client';
+
+import { useEffect, useState } from 'react';
 import Script from 'next/script';
 
 export const GTM_ID = 'GTM-P7F5WGQV';
 
-/** Google Tag Manager + dataLayer bootstrap (site-wide). */
+function isLocalHost(hostname: string) {
+  return (
+    hostname === 'localhost' ||
+    hostname === '127.0.0.1' ||
+    hostname === '0.0.0.0' ||
+    hostname.endsWith('.local')
+  );
+}
+
+/** GTM only on real production hosts — never localhost / local next start. */
 export default function GoogleTagManager() {
+  const [enabled, setEnabled] = useState(false);
+
+  useEffect(() => {
+    if (process.env.NODE_ENV !== 'production') return;
+    if (isLocalHost(window.location.hostname)) return;
+    setEnabled(true);
+  }, []);
+
+  if (!enabled) return null;
+
   return (
     <>
       <Script id="gtm-datalayer" strategy="afterInteractive">
