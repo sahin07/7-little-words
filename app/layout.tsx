@@ -3,6 +3,7 @@ import { Fraunces, DM_Sans, JetBrains_Mono } from 'next/font/google';
 import './globals.css';
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
+import GoogleTagManager from '@/components/GoogleTagManager';
 import JsonLd from '@/components/JsonLd';
 import { buildCanonical, organizationJsonLd, websiteJsonLd } from '@/lib/seo';
 import { getAllClues } from '@/lib/data';
@@ -119,6 +120,7 @@ export default function RootLayout({
         className="min-h-screen flex flex-col bg-[#F6F5F0] text-[#14201A]"
         suppressHydrationWarning
       >
+        <GoogleTagManager />
         <JsonLd data={websiteJsonLd()} />
         <JsonLd data={organizationJsonLd()} />
         <SiteHeader clues={quickSearchClues} />

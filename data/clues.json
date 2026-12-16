@@ -3137,7 +3137,7 @@
     "verificationStatus": "verified",
     "sourcePuzzleDate": "2026-12-15",
     "relatedClues": [
-      "fractions-of-100",
+      "fractions-of-100-7-little-words",
       "jet-setting",
       "common-suit-pattern"
     ],
@@ -3149,7 +3149,7 @@
   },
   {
     "id": "clue-087",
-    "slug": "fractions-of-100",
+    "slug": "fractions-of-100-7-little-words",
     "clue": "Fractions of 100",
     "answer": "PERCENTAGES",
     "category": "science-knowledge",
@@ -3202,7 +3202,7 @@
     "sourcePuzzleDate": "2026-12-15",
     "relatedClues": [
       "talking-it-over",
-      "fractions-of-100",
+      "fractions-of-100-7-little-words",
       "common-suit-pattern"
     ],
     "featured": false,
@@ -3234,7 +3234,7 @@
     "sourcePuzzleDate": "2026-12-15",
     "relatedClues": [
       "talking-it-over",
-      "fractions-of-100",
+      "fractions-of-100-7-little-words",
       "jet-setting"
     ],
     "featured": false,
@@ -3266,7 +3266,7 @@
     "sourcePuzzleDate": "2026-12-15",
     "relatedClues": [
       "talking-it-over",
-      "fractions-of-100",
+      "fractions-of-100-7-little-words",
       "jet-setting"
     ],
     "featured": false,
@@ -3296,7 +3296,7 @@
     "sourcePuzzleDate": "2026-12-15",
     "relatedClues": [
       "talking-it-over",
-      "fractions-of-100",
+      "fractions-of-100-7-little-words",
       "jet-setting"
     ],
     "featured": false,
@@ -3328,7 +3328,7 @@
     "sourcePuzzleDate": "2026-12-15",
     "relatedClues": [
       "talking-it-over",
-      "fractions-of-100",
+      "fractions-of-100-7-little-words",
       "jet-setting"
     ],
     "featured": false,
@@ -3339,7 +3339,7 @@
   },
   {
     "id": "clue-093",
-    "slug": "thoroughly-drenched",
+    "slug": "thoroughly-drenched-7-little-words",
     "clue": "Thoroughly drenched",
     "answer": "SOAKING",
     "category": "vocabulary",
@@ -3358,9 +3358,9 @@
     "verificationStatus": "verified",
     "sourcePuzzleDate": "2026-12-16",
     "relatedClues": [
-      "take-off-the-stove-too-soon",
-      "grant-leave",
-      "neil-pearts-bailiwick"
+      "take-off-the-stove-too-soon-7-little-words",
+      "grant-leave-7-little-words",
+      "neil-pearts-bailiwick-7-little-words"
     ],
     "featured": true,
     "addedDate": "2026-12-16",
@@ -3370,7 +3370,7 @@
   },
   {
     "id": "clue-094",
-    "slug": "take-off-the-stove-too-soon",
+    "slug": "take-off-the-stove-too-soon-7-little-words",
     "clue": "Take off the stove too soon",
     "answer": "UNDERCOOK",
     "category": "food-cooking",
@@ -3391,9 +3391,9 @@
     "verificationStatus": "verified",
     "sourcePuzzleDate": "2026-12-16",
     "relatedClues": [
-      "thoroughly-drenched",
-      "grant-leave",
-      "neil-pearts-bailiwick"
+      "thoroughly-drenched-7-little-words",
+      "grant-leave-7-little-words",
+      "neil-pearts-bailiwick-7-little-words"
     ],
     "featured": true,
     "addedDate": "2026-12-16",
@@ -3403,7 +3403,7 @@
   },
   {
     "id": "clue-095",
-    "slug": "grant-leave",
+    "slug": "grant-leave-7-little-words",
     "clue": "Grant leave",
     "answer": "FURLOUGH",
     "category": "vocabulary",
@@ -3423,9 +3423,9 @@
     "verificationStatus": "verified",
     "sourcePuzzleDate": "2026-12-16",
     "relatedClues": [
-      "thoroughly-drenched",
-      "take-off-the-stove-too-soon",
-      "neil-pearts-bailiwick"
+      "thoroughly-drenched-7-little-words",
+      "take-off-the-stove-too-soon-7-little-words",
+      "neil-pearts-bailiwick-7-little-words"
     ],
     "featured": true,
     "addedDate": "2026-12-16",
@@ -3435,7 +3435,7 @@
   },
   {
     "id": "clue-096",
-    "slug": "neil-pearts-bailiwick",
+    "slug": "neil-pearts-bailiwick-7-little-words",
     "clue": "Neil Peart's bailiwick",
     "answer": "PERCUSSION",
     "category": "culture-entertainment",
@@ -3456,9 +3456,9 @@
     "verificationStatus": "verified",
     "sourcePuzzleDate": "2026-12-16",
     "relatedClues": [
-      "thoroughly-drenched",
-      "take-off-the-stove-too-soon",
-      "grant-leave"
+      "thoroughly-drenched-7-little-words",
+      "take-off-the-stove-too-soon-7-little-words",
+      "grant-leave-7-little-words"
     ],
     "featured": true,
     "addedDate": "2026-12-16",
@@ -3468,7 +3468,7 @@
   },
   {
     "id": "clue-097",
-    "slug": "cleave",
+    "slug": "cleave-7-little-words",
     "clue": "Cleave",
     "answer": "TRANSECT",
     "category": "science-knowledge",
@@ -3487,9 +3487,9 @@
     "verificationStatus": "verified",
     "sourcePuzzleDate": "2026-12-16",
     "relatedClues": [
-      "thoroughly-drenched",
-      "take-off-the-stove-too-soon",
-      "grant-leave"
+      "thoroughly-drenched-7-little-words",
+      "take-off-the-stove-too-soon-7-little-words",
+      "grant-leave-7-little-words"
     ],
     "featured": true,
     "addedDate": "2026-12-16",
@@ -3499,7 +3499,7 @@
   },
   {
     "id": "clue-098",
-    "slug": "wikipedia-entry-criterion",
+    "slug": "wikipedia-entry-criterion-7-little-words",
     "clue": "Wikipedia entry criterion",
     "answer": "NOTABILITY",
     "category": "culture-entertainment",
@@ -3519,9 +3519,9 @@
     "verificationStatus": "verified",
     "sourcePuzzleDate": "2026-12-16",
     "relatedClues": [
-      "thoroughly-drenched",
-      "take-off-the-stove-too-soon",
-      "grant-leave"
+      "thoroughly-drenched-7-little-words",
+      "take-off-the-stove-too-soon-7-little-words",
+      "grant-leave-7-little-words"
     ],
     "featured": true,
     "addedDate": "2026-12-16",
@@ -3550,9 +3550,9 @@
     "verificationStatus": "verified",
     "sourcePuzzleDate": "2026-12-16",
     "relatedClues": [
-      "thoroughly-drenched",
-      "take-off-the-stove-too-soon",
-      "grant-leave"
+      "thoroughly-drenched-7-little-words",
+      "take-off-the-stove-too-soon-7-little-words",
+      "grant-leave-7-little-words"
     ],
     "featured": false,
     "addedDate": "2026-12-16",
@@ -3562,7 +3562,7 @@
   },
   {
     "id": "clue-100",
-    "slug": "excessively-harsh",
+    "slug": "excessively-harsh-7-little-words",
     "clue": "Excessively harsh",
     "answer": "DRACONIAN",
     "category": "vocabulary",
@@ -3584,10 +3584,10 @@
     "verificationStatus": "verified",
     "sourcePuzzleDate": "2026-12-16",
     "relatedClues": [
-      "uproar",
-      "stupefyingly",
-      "waterproof-covering",
-      "fertilized-egg"
+      "uproar-7-little-words",
+      "stupefyingly-7-little-words",
+      "waterproof-covering-7-little-words",
+      "fertilized-egg-7-little-words"
     ],
     "featured": true,
     "addedDate": "2026-12-16",
@@ -3597,7 +3597,7 @@
   },
   {
     "id": "clue-101",
-    "slug": "uproar",
+    "slug": "uproar-7-little-words",
     "clue": "Uproar",
     "answer": "HULLABALOO",
     "category": "expressions",
@@ -3619,10 +3619,10 @@
     "verificationStatus": "verified",
     "sourcePuzzleDate": "2026-12-16",
     "relatedClues": [
-      "excessively-harsh",
-      "stupefyingly",
-      "waterproof-covering",
-      "fertilized-egg"
+      "excessively-harsh-7-little-words",
+      "stupefyingly-7-little-words",
+      "waterproof-covering-7-little-words",
+      "fertilized-egg-7-little-words"
     ],
     "featured": true,
     "addedDate": "2026-12-16",
@@ -3632,7 +3632,7 @@
   },
   {
     "id": "clue-102",
-    "slug": "stupefyingly",
+    "slug": "stupefyingly-7-little-words",
     "clue": "Stupefyingly",
     "answer": "NUMBINGLY",
     "category": "vocabulary",
@@ -3654,10 +3654,10 @@
     "verificationStatus": "verified",
     "sourcePuzzleDate": "2026-12-16",
     "relatedClues": [
-      "excessively-harsh",
-      "uproar",
-      "waterproof-covering",
-      "fertilized-egg"
+      "excessively-harsh-7-little-words",
+      "uproar-7-little-words",
+      "waterproof-covering-7-little-words",
+      "fertilized-egg-7-little-words"
     ],
     "featured": true,
     "addedDate": "2026-12-16",
@@ -3667,7 +3667,7 @@
   },
   {
     "id": "clue-103",
-    "slug": "waterproof-covering",
+    "slug": "waterproof-covering-7-little-words",
     "clue": "Waterproof covering",
     "answer": "TARPAULIN",
     "category": "objects",
@@ -3687,10 +3687,10 @@
     "verificationStatus": "verified",
     "sourcePuzzleDate": "2026-12-16",
     "relatedClues": [
-      "excessively-harsh",
-      "uproar",
-      "stupefyingly",
-      "fertilized-egg"
+      "excessively-harsh-7-little-words",
+      "uproar-7-little-words",
+      "stupefyingly-7-little-words",
+      "fertilized-egg-7-little-words"
     ],
     "featured": true,
     "addedDate": "2026-12-16",
@@ -3700,7 +3700,7 @@
   },
   {
     "id": "clue-104",
-    "slug": "fertilized-egg",
+    "slug": "fertilized-egg-7-little-words",
     "clue": "Fertilized egg",
     "answer": "ZYGOTE",
     "category": "science-knowledge",
@@ -3719,10 +3719,10 @@
     "verificationStatus": "verified",
     "sourcePuzzleDate": "2026-12-16",
     "relatedClues": [
-      "excessively-harsh",
-      "uproar",
-      "stupefyingly",
-      "waterproof-covering"
+      "excessively-harsh-7-little-words",
+      "uproar-7-little-words",
+      "stupefyingly-7-little-words",
+      "waterproof-covering-7-little-words"
     ],
     "featured": true,
     "addedDate": "2026-12-16",
@@ -3732,7 +3732,7 @@
   },
   {
     "id": "clue-105",
-    "slug": "feldspar-mineral",
+    "slug": "feldspar-mineral-7-little-words",
     "clue": "Feldspar mineral",
     "answer": "LABRADORITE",
     "category": "science-knowledge",
@@ -3752,10 +3752,10 @@
     "verificationStatus": "verified",
     "sourcePuzzleDate": "2026-12-15",
     "relatedClues": [
-      "excessively-harsh",
-      "uproar",
-      "stupefyingly",
-      "waterproof-covering"
+      "excessively-harsh-7-little-words",
+      "uproar-7-little-words",
+      "stupefyingly-7-little-words",
+      "waterproof-covering-7-little-words"
     ],
     "featured": true,
     "addedDate": "2026-12-16",

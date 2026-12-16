@@ -17,11 +17,13 @@ let nextId =
   ) + 1;
 
 function slugify(clue) {
-  return clue
+  const base = clue
     .toLowerCase()
     .replace(/['’]/g, '')
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '');
+  // Match Google Trends query shape: "{clue} 7 little words"
+  return base.endsWith('-7-little-words') ? base : `${base}-7-little-words`;
 }
 
 function upsertClue(entry) {

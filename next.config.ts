@@ -62,6 +62,137 @@ const nextConfig: NextConfig = {
         destination: '/blog/:slug',
         permanent: true,
       },
+      // Trends keyword slug renames (old short → "{keyword}-7-little-words")
+      {
+        source: '/clues/excessively-harsh',
+        destination: '/clues/excessively-harsh-7-little-words',
+        permanent: true,
+      },
+      {
+        source: '/clues/excessively-harsh/',
+        destination: '/clues/excessively-harsh-7-little-words/',
+        permanent: true,
+      },
+      {
+        source: '/clues/uproar',
+        destination: '/clues/uproar-7-little-words',
+        permanent: true,
+      },
+      {
+        source: '/clues/uproar/',
+        destination: '/clues/uproar-7-little-words/',
+        permanent: true,
+      },
+      {
+        source: '/clues/stupefyingly',
+        destination: '/clues/stupefyingly-7-little-words',
+        permanent: true,
+      },
+      {
+        source: '/clues/stupefyingly/',
+        destination: '/clues/stupefyingly-7-little-words/',
+        permanent: true,
+      },
+      {
+        source: '/clues/waterproof-covering',
+        destination: '/clues/waterproof-covering-7-little-words',
+        permanent: true,
+      },
+      {
+        source: '/clues/waterproof-covering/',
+        destination: '/clues/waterproof-covering-7-little-words/',
+        permanent: true,
+      },
+      {
+        source: '/clues/fertilized-egg',
+        destination: '/clues/fertilized-egg-7-little-words',
+        permanent: true,
+      },
+      {
+        source: '/clues/fertilized-egg/',
+        destination: '/clues/fertilized-egg-7-little-words/',
+        permanent: true,
+      },
+      {
+        source: '/clues/feldspar-mineral',
+        destination: '/clues/feldspar-mineral-7-little-words',
+        permanent: true,
+      },
+      {
+        source: '/clues/feldspar-mineral/',
+        destination: '/clues/feldspar-mineral-7-little-words/',
+        permanent: true,
+      },
+      {
+        source: '/clues/fractions-of-100',
+        destination: '/clues/fractions-of-100-7-little-words',
+        permanent: true,
+      },
+      {
+        source: '/clues/fractions-of-100/',
+        destination: '/clues/fractions-of-100-7-little-words/',
+        permanent: true,
+      },
+      {
+        source: '/clues/grant-leave',
+        destination: '/clues/grant-leave-7-little-words',
+        permanent: true,
+      },
+      {
+        source: '/clues/grant-leave/',
+        destination: '/clues/grant-leave-7-little-words/',
+        permanent: true,
+      },
+      {
+        source: '/clues/cleave',
+        destination: '/clues/cleave-7-little-words',
+        permanent: true,
+      },
+      {
+        source: '/clues/cleave/',
+        destination: '/clues/cleave-7-little-words/',
+        permanent: true,
+      },
+      {
+        source: '/clues/wikipedia-entry-criterion',
+        destination: '/clues/wikipedia-entry-criterion-7-little-words',
+        permanent: true,
+      },
+      {
+        source: '/clues/wikipedia-entry-criterion/',
+        destination: '/clues/wikipedia-entry-criterion-7-little-words/',
+        permanent: true,
+      },
+      {
+        source: '/clues/neil-pearts-bailiwick',
+        destination: '/clues/neil-pearts-bailiwick-7-little-words',
+        permanent: true,
+      },
+      {
+        source: '/clues/neil-pearts-bailiwick/',
+        destination: '/clues/neil-pearts-bailiwick-7-little-words/',
+        permanent: true,
+      },
+      {
+        source: '/clues/thoroughly-drenched',
+        destination: '/clues/thoroughly-drenched-7-little-words',
+        permanent: true,
+      },
+      {
+        source: '/clues/thoroughly-drenched/',
+        destination: '/clues/thoroughly-drenched-7-little-words/',
+        permanent: true,
+      },
+      {
+        source: '/clues/take-off-the-stove-too-soon',
+        destination: '/clues/take-off-the-stove-too-soon-7-little-words',
+        permanent: true,
+      },
+      {
+        source: '/clues/take-off-the-stove-too-soon/',
+        destination: '/clues/take-off-the-stove-too-soon-7-little-words/',
+        permanent: true,
+      },
     ];
   },
   // Allow access to remote image placeholder.
