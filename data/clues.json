@@ -3174,7 +3174,7 @@
       "jet-setting",
       "common-suit-pattern"
     ],
-    "featured": false,
+    "featured": true,
     "addedDate": "2026-12-15",
     "indexable": true,
     "ambiguityLevel": "single",
@@ -3362,7 +3362,7 @@
       "grant-leave",
       "neil-pearts-bailiwick"
     ],
-    "featured": false,
+    "featured": true,
     "addedDate": "2026-12-16",
     "indexable": true,
     "ambiguityLevel": "single",
@@ -3395,7 +3395,7 @@
       "grant-leave",
       "neil-pearts-bailiwick"
     ],
-    "featured": false,
+    "featured": true,
     "addedDate": "2026-12-16",
     "indexable": true,
     "ambiguityLevel": "single",
@@ -3427,7 +3427,7 @@
       "take-off-the-stove-too-soon",
       "neil-pearts-bailiwick"
     ],
-    "featured": false,
+    "featured": true,
     "addedDate": "2026-12-16",
     "indexable": true,
     "ambiguityLevel": "single",
@@ -3460,7 +3460,7 @@
       "take-off-the-stove-too-soon",
       "grant-leave"
     ],
-    "featured": false,
+    "featured": true,
     "addedDate": "2026-12-16",
     "indexable": true,
     "ambiguityLevel": "single",
@@ -3491,7 +3491,7 @@
       "take-off-the-stove-too-soon",
       "grant-leave"
     ],
-    "featured": false,
+    "featured": true,
     "addedDate": "2026-12-16",
     "indexable": true,
     "ambiguityLevel": "single",
@@ -3523,7 +3523,7 @@
       "take-off-the-stove-too-soon",
       "grant-leave"
     ],
-    "featured": false,
+    "featured": true,
     "addedDate": "2026-12-16",
     "indexable": true,
     "ambiguityLevel": "single",
@@ -3555,6 +3555,209 @@
       "grant-leave"
     ],
     "featured": false,
+    "addedDate": "2026-12-16",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-100",
+    "slug": "excessively-harsh",
+    "clue": "Excessively harsh",
+    "answer": "DRACONIAN",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Extremely severe or harsh—named after Draco, the Athenian lawmaker whose code was famously strict. In 7 Little Words, “excessively harsh” points to DRACONIAN (9 letters).",
+    "tileGroups": [
+      "DR",
+      "ACO",
+      "NI",
+      "AN"
+    ],
+    "synonyms": [
+      "severe",
+      "harsh",
+      "punitive",
+      "strict"
+    ],
+    "wordOriginNote": "From Draco + -ian; Draco drafted Athens’ severe early law code.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-16",
+    "relatedClues": [
+      "uproar",
+      "stupefyingly",
+      "waterproof-covering",
+      "fertilized-egg"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-16",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-101",
+    "slug": "uproar",
+    "clue": "Uproar",
+    "answer": "HULLABALOO",
+    "category": "expressions",
+    "categoryLabel": "Everyday Expressions",
+    "explanation": "A loud commotion or noisy fuss. In 7 Little Words, “uproar” is HULLABALOO (10 letters)—a playful word for chaotic noise.",
+    "tileGroups": [
+      "HU",
+      "LL",
+      "AB",
+      "ALOO"
+    ],
+    "synonyms": [
+      "commotion",
+      "racket",
+      "hubbub",
+      "tumult"
+    ],
+    "wordOriginNote": "Imitative English formation for noisy disturbance.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-16",
+    "relatedClues": [
+      "excessively-harsh",
+      "stupefyingly",
+      "waterproof-covering",
+      "fertilized-egg"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-16",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-102",
+    "slug": "stupefyingly",
+    "clue": "Stupefyingly",
+    "answer": "NUMBINGLY",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "In a way that stuns or dulls the senses—so intense it leaves you numb. In 7 Little Words, “stupefyingly” answers as NUMBINGLY (9 letters).",
+    "tileGroups": [
+      "NU",
+      "MBI",
+      "NG",
+      "LY"
+    ],
+    "synonyms": [
+      "stunningly",
+      "dully",
+      "stupefyingly",
+      "shockingly"
+    ],
+    "wordOriginNote": "From numb + -ing + -ly.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-16",
+    "relatedClues": [
+      "excessively-harsh",
+      "uproar",
+      "waterproof-covering",
+      "fertilized-egg"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-16",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-103",
+    "slug": "waterproof-covering",
+    "clue": "Waterproof covering",
+    "answer": "TARPAULIN",
+    "category": "objects",
+    "categoryLabel": "Objects & Things",
+    "explanation": "A waterproof sheet used to cover and protect gear or cargo. In 7 Little Words, “waterproof covering” is TARPAULIN (9 letters).",
+    "tileGroups": [
+      "TARP",
+      "AU",
+      "LIN"
+    ],
+    "synonyms": [
+      "tarp",
+      "cover",
+      "canvas sheet"
+    ],
+    "wordOriginNote": "From tar + palling (covering); historically tarred canvas.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-16",
+    "relatedClues": [
+      "excessively-harsh",
+      "uproar",
+      "stupefyingly",
+      "fertilized-egg"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-16",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-104",
+    "slug": "fertilized-egg",
+    "clue": "Fertilized egg",
+    "answer": "ZYGOTE",
+    "category": "science-knowledge",
+    "categoryLabel": "Science & Knowledge",
+    "explanation": "The cell formed when egg and sperm unite. In 7 Little Words, “fertilized egg” is ZYGOTE (6 letters).",
+    "tileGroups": [
+      "ZY",
+      "GO",
+      "TE"
+    ],
+    "synonyms": [
+      "fertilized ovum",
+      "embryo cell"
+    ],
+    "wordOriginNote": "From Greek zygotos, “yoked together.”",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-16",
+    "relatedClues": [
+      "excessively-harsh",
+      "uproar",
+      "stupefyingly",
+      "waterproof-covering"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-16",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-105",
+    "slug": "feldspar-mineral",
+    "clue": "Feldspar mineral",
+    "answer": "LABRADORITE",
+    "category": "science-knowledge",
+    "categoryLabel": "Science & Knowledge",
+    "explanation": "Labradorite is a plagioclase feldspar mineral known for labradorescence—iridescent blue-green flashes. In 7 Little Words, “feldspar mineral” answers as LABRADORITE (11 letters).",
+    "tileGroups": [
+      "LAB",
+      "RAD",
+      "ORI",
+      "TE"
+    ],
+    "synonyms": [
+      "plagioclase",
+      "iridescent feldspar"
+    ],
+    "wordOriginNote": "Named for Labrador, Canada, where it was first described.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-15",
+    "relatedClues": [
+      "excessively-harsh",
+      "uproar",
+      "stupefyingly",
+      "waterproof-covering"
+    ],
+    "featured": true,
     "addedDate": "2026-12-16",
     "indexable": true,
     "ambiguityLevel": "single",
