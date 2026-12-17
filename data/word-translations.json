@@ -85,6 +85,92 @@
       "meaning": "খোলা আকাশের নিচে"
     }
   ],
+  "ALISON": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "Alison (nombre propio)"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "Alison (prénom / nom)"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Alison (Eigenname)"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "एलिसन (नाम)"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "Alison (nome próprio)"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "Alison (nome proprio)"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "アリソン（固有名）"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "艾莉森（专有名）"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "أليسون (اسم علم)"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "Элисон (имя собственное)"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "앨리슨 (고유명사)"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "Alison (eigennaam)"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "Alison (özel ad)"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "অ্যালিসন (নাম)"
+    }
+  ],
   "ALLIUMS": [
     {
       "code": "es",
@@ -859,6 +945,178 @@
       "meaning": "ব্যারোমিটার"
     }
   ],
+  "BEWHISKERED": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "con bigote o barba / bigotudo"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "à moustache ou barbe / barbu"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "bärtig / mit Schnurrbart"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "दाढ़ी-मूंछ वाला"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "com barba ou bigode"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "con barba o baffi"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "ひげのある / あごひげの"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "有胡须的"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "ذو لحية أو شارب"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "усатый / бородатый"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "수염이 난"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "met snor of baard"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "bıyıklı / sakallı"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "দাড়ি-গোঁফওয়ালা"
+    }
+  ],
+  "BLANKETED": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "cubierto por completo"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "recouvert / ensommeillé sous une couche"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "zugedeckt / bedeckt"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "ढका हुआ / आच्छादित"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "coberto por completo"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "coperto completamente"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "覆われた / 一面に覆われた"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "覆盖着 / 铺满"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "مغطى بالكامل"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "покрытый / укутанный"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "완전히 덮인"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "bedekt / toegedekt"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "örtülmüş / kaplanmış"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "আবৃত / ঢাকা"
+    }
+  ],
   "BOSPORUS": [
     {
       "code": "es",
@@ -943,6 +1201,264 @@
       "language": "Bengali",
       "nativeName": "বাংলা",
       "meaning": "বসফরাস প্রণালী"
+    }
+  ],
+  "BURROS": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "burros / asnos"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "ânes / burros"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Esel"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "गधे"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "burricos / asnos"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "asini / burros"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "ロバたち"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "驴子们"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "حمير"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "ослы"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "당나귀들"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "ezels"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "eşekler"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "গাধাগুলি"
+    }
+  ],
+  "CALLERS": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "llamantes / personas que llaman"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "appelants / personnes qui appellent"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Anrufer"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "कॉल करने वाले"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "quem liga / chamadores"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "chiamanti"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "電話をかける人たち"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "来电者"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "المتصلون"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "звонящие"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "전화 거는 사람들"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "bellers"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "arayanlar"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "কলকারীরা"
+    }
+  ],
+  "CANARY": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "canario / amarillo canario"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "canari / jaune canari"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Kanarienvogel / kanariengelb"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "कैनरी / चमकीला पीला"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "canário / amarelo-canário"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "canarino / giallo canarino"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "カナリア / カナリア色"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "金丝雀 / 鲜黄色"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "كناري / أصفر كناري"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "канарейка / канареечный жёлтый"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "카나리아 / 카나리아색"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "kanarie / kanariegeel"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "kanarya / kanarya sarısı"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "ক্যানারি / উজ্জ্বল হলুদ"
     }
   ],
   "CANNOLI": [
@@ -1115,6 +1631,92 @@
       "language": "Bengali",
       "nativeName": "বাংলা",
       "meaning": "অনুঘটক"
+    }
+  ],
+  "CAULFIELD": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "Caulfield (apellido)"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "Caulfield (nom de famille)"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Caulfield (Familienname)"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "कॉलफील्ड (उपनाम)"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "Caulfield (sobrenome)"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "Caulfield (cognome)"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "コールフィールド（姓）"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "考尔菲德（姓氏）"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "كولفيلد (لقب)"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "Колфилд (фамилия)"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "콜필드 (성)"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "Caulfield (achternaam)"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "Caulfield (soyadı)"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "কলফিল্ড (উপাধি)"
     }
   ],
   "CHIPTUNE": [
@@ -1461,6 +2063,178 @@
       "meaning": "বীজপত্র"
     }
   ],
+  "CRUSADING": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "haciendo cruzada / militando por una causa"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "militant / menant une croisade"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "kämpfend / für eine Sache eintretend"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "आंदोलन करना / कारण के लिए लड़ना"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "fazendo cruzada / militando"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "in crociata / militando per una causa"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "運動している / 大義のために戦う"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "为事业奋斗 / 发起运动"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "يناضل من أجل قضية"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "борющийся за дело / ведущий кампанию"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "운동을 벌이는 / 대의를 위해 싸우는"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "campagne voeren / strijden voor een zaak"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "davası için mücadele eden"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "আন্দোলন করা / কারণের জন্য লড়াই"
+    }
+  ],
+  "DASHING": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "elegante / gallardo"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "élégant / fringant"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "schick / flott"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "आकर्षक / तेजस्वी"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "elegante / galante"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "elegante / brioso"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "粋な / ダッシュの効いた"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "潇洒的 / 风度翩翩的"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "أنيق / وسيم بأناقة"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "щегольской / лихой"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "멋있는 / 화려한"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "flikkerig / dapper elegant"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "şık / yakışıklı"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "দৃষ্টিনন্দন / চটপটে"
+    }
+  ],
   "DATURA": [
     {
       "code": "es",
@@ -1719,6 +2493,92 @@
       "meaning": "ডিরেলর (সাইকেল)"
     }
   ],
+  "DISCUSSING": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "discutiendo / hablando de"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "discutant / en discussion"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "diskutierend / besprechend"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "चर्चा करते हुए"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "discutindo"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "discutendo"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "話し合っている"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "正在讨论"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "يناقش / في نقاش"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "обсуждающий"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "논의하는"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "besprekend"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "tartışan"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "আলোচনা করা"
+    }
+  ],
   "DISHONEST": [
     {
       "code": "es",
@@ -1975,6 +2835,92 @@
       "language": "Bengali",
       "nativeName": "বাংলা",
       "meaning": "খারাপ খবর অনবরত স্ক্রল করা"
+    }
+  ],
+  "DRACONIAN": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "draconiano / excesivamente severo"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "draconien / extrêmement sévère"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "drakonisch / übermäßig streng"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "कठोर / अत्यधिक कठोर"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "draconiano / excessivamente severo"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "draconiano / eccessivamente severo"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "厳罰的な / 過酷な"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "严苛的 / 苛刻的"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "صارم جداً / قاسٍ"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "драконовский / чрезмерно суровый"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "가혹한 / 엄격한"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "draconisch / buitensporig streng"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "çok sert / acımasız"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "অত্যন্ত কঠোর"
     }
   ],
   "EPHEMERAL": [
@@ -2751,6 +3697,92 @@
       "meaning": "মাংস / শাঁস"
     }
   ],
+  "FLYING": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "volando"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "en vol / volant"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "fliegend"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "उड़ते हुए"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "voando"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "volando"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "飛んでいる"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "飞行中"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "يطير"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "летящий"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "날고 있는"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "vliegend"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "uçan"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "উড়ন্ত"
+    }
+  ],
   "FRABJOUS": [
     {
       "code": "es",
@@ -2835,6 +3867,178 @@
       "language": "Bengali",
       "nativeName": "বাংলা",
       "meaning": "অপূর্ব (ক্যারলের শব্দ)"
+    }
+  ],
+  "FURLOUGH": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "permiso / licencia"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "permission / congé"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Urlaub / Freistellung"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "छुट्टी / अवकाश"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "licença / afastamento"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "permesso / congedo"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "休暇 / 一時解雇"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "休假 / 临时解雇"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "إجازة / تسريح مؤقت"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "отпуск / увольнение во временный запас"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "휴가 / 일시 해고"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "verlof / tijdelijk ontslag"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "izin / geçici işten çıkarma"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "ছুটি / সাময়িক ছাঁটাই"
+    }
+  ],
+  "GOALIES": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "porteros (hockey)"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "gardiens de but"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Torhüter"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "गोलकीपर"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "goleiros"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "portieri"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "ゴールキーパーたち"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "守门员们"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "حراس المرمى"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "вратари"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "골키퍼들"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "keepers / doelmannen"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "kaleciler"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "গোলরক্ষকরা"
     }
   ],
   "GRAMPIANS": [
@@ -3353,6 +4557,264 @@
       "meaning": "দ্বিধাগ্রস্ত"
     }
   ],
+  "HULLABALOO": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "alboroto / jaleo"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "vacarme / chahut"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Aufruhr / Tumult"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "हंगामा / शोरगुल"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "alvoroço / tumulto"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "bailamme / trambusto"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "大騒ぎ / 喧騒"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "喧嚣 / 吵闹"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "ضجة / صخب"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "шум / галдёж"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "소동 / 소란"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "herrie / opschudding"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "gürültü / velvele"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "হট্টগোল / চেঁচামেচি"
+    }
+  ],
+  "ICICLE": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "carámbano"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "glaçon / stalactite de glace"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Eiszapfen"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "बर्फ़ की लटकन / हिमकण"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "pingente de gelo / icicle"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "ghiacciolo"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "つらら"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "冰柱"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "مسلة جليدية"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "сосулька"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "고드름"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "ijspegel"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "buz sarkıtı"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "বরফের শঙ্কু / আইসিকল"
+    }
+  ],
+  "INFINITY": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "infinito / inmensidad"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "infini / infinité"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Unendlichkeit / Unendlich"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "अनंत / अनंतता"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "infinito / infinitude"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "infinito / infinità"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "無限 / 無限性"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "无限 / 无穷"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "لانهاية / لا متناهٍ"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "бесконечность"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "무한 / 무한대"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "oneindigheid"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "sonsuzluk"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "অসীম / অনন্ত"
+    }
+  ],
   "INNSBRUCK": [
     {
       "code": "es",
@@ -3523,6 +4985,92 @@
       "language": "Bengali",
       "nativeName": "বাংলা",
       "meaning": "ইঙ্গিত / বক্রোক্তি"
+    }
+  ],
+  "LABRADORITE": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "labradorita (mineral)"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "labradorite (minéral)"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Labradorit (Mineral)"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "लैब्राडोराइट (खनिज)"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "labradorita (mineral)"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "labradorite (minerale)"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "ラブラドライト（鉱物）"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "拉长石（矿物）"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "لابرادوريت (معدن)"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "лабрадорит (минерал)"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "래브라도라이트 (광물)"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "labradoriet (mineraal)"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "labradorit (mineral)"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "ল্যাব্রাডোরাইট (খনিজ)"
     }
   ],
   "LANZAROTE": [
@@ -3953,6 +5501,178 @@
       "language": "Bengali",
       "nativeName": "বাংলা",
       "meaning": "লিমারিক (কবিতা)"
+    }
+  ],
+  "MATHEMATICS": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "matemáticas"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "mathématiques"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Mathematik"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "गणित"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "matemática"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "matematica"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "数学"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "数学"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "الرياضيات"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "математика"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "수학"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "wiskunde"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "matematik"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "গণিত"
+    }
+  ],
+  "MAYS": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "Mays (apellido)"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "Mays (nom de famille)"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Mays (Familienname)"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "मेज़ (उपनाम)"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "Mays (sobrenome)"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "Mays (cognome)"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "メイズ（姓）"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "梅斯（姓氏）"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "مايز (لقب)"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "Мэйс (фамилия)"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "메이스 (성)"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "Mays (achternaam)"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "Mays (soyadı)"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "মেইস (উপাধি)"
     }
   ],
   "MEAGER": [
@@ -4471,6 +6191,178 @@
       "meaning": "উদাসীন / নিস্পৃহ"
     }
   ],
+  "NOTABILITY": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "notabilidad / relevancia"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "notoriété / importance"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Bekanntheit / Relevanz"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "प्रसिद्धि / उल्लेखनीयता"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "notabilidade / relevância"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "notabilità / rilevanza"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "著名性 / 注目に値すること"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "知名度 / 显著性"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "بروز / جدارة بالذكر"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "известность / примечательность"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "저명성 / 주목할 만함"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "bekendheid / relevantie"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "önemlilik / dikkat çekicilik"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "উল্লেখযোগ্যতা / খ্যাতি"
+    }
+  ],
+  "NUMBINGLY": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "de forma entumecedora / aturdidoramente"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "de façon engourdissante / stupéfiante"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "betäubend / betäubend stark"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "सुन्न कर देने वाले ढंग से"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "de forma entorpecente / atordoante"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "in modo intorpidente / stupefacente"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "麻痺するほど / ぼう然とさせるほど"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "令人麻木地 / 令人惊愕地"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "بشكل مخدر / مذهل"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "оглушающе / до онемения"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "마비될 정도로 / 아연실색하게"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "verdovend / verdovend sterk"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "uyuşturacak kadar / sersemletici biçimde"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "অসাড় করে দেওয়ার মতোভাবে"
+    }
+  ],
   "PANACHE": [
     {
       "code": "es",
@@ -4815,6 +6707,264 @@
       "meaning": "নীতিগল্প / উপমা"
     }
   ],
+  "PERCENTAGES": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "porcentajes"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "pourcentages"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Prozentsätze"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "प्रतिशत"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "percentagens / porcentagens"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "percentuali"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "パーセンテージ / 百分率"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "百分比"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "نسب مئوية"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "проценты"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "백분율"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "percentages"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "yüzdeler"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "শতাংশ"
+    }
+  ],
+  "PERCUSSION": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "percusión"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "percussion"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Schlagzeug / Percussion"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "ताल वाद्य / पर्कसन"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "percussão"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "percussione"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "打楽器 / パーカッション"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "打击乐"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "إيقاع / آلات قرع"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "ударные / перкуссия"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "타악기 / 퍼커션"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "percussie"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "perküsyon"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "তালবাদ্য / পারকাশন"
+    }
+  ],
+  "PINSTRIPE": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "raya diplomática / pinstripe"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "rayure fine / pinstripe"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Nadelstreifen"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "पतली धारी वाला कपड़ा"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "risco fino / pinstripe"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "gessato / riga sottile"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "ピンストライプ"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "细条纹"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "خطوط رفيعة"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "тонкая полоска / пинстрайп"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "핀스트라이프"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "krijtstreep / pinstripe"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "ince çizgili kumaş"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "পাতলা ডোরা কাপড়"
+    }
+  ],
   "PLANGENT": [
     {
       "code": "es",
@@ -4985,6 +7135,92 @@
       "language": "Bengali",
       "nativeName": "বাংলা",
       "meaning": "মালভূমি"
+    }
+  ],
+  "POWERFULLY": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "poderosamente / con fuerza"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "puissamment / avec force"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "kraftvoll / mächtig"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "शक्तिशाली ढंग से"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "poderosamente / com força"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "poderosamente / con forza"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "力強く / 強力に"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "有力地 / 强有力地"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "بقوة / بشكل قوي"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "мощно / сильно"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "강력하게"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "krachtig / machtig"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "güçlü bir şekilde"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "শক্তিশালীভাবে"
     }
   ],
   "RACCOON": [
@@ -5159,6 +7395,92 @@
       "meaning": "প্রতিসরণ"
     }
   ],
+  "RESTING": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "descansando / en reposo"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "au repos / se reposant"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "ruhend / ausruhend"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "आराम करते हुए"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "descansando / em repouso"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "a riposo / riposando"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "休んでいる / 休息中"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "休息中 / 静止的"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "في حالة راحة"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "отдыхающий / в покое"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "쉬고 있는"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "rustend"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "dinlenen / istirahat eden"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "বিশ্রামরত"
+    }
+  ],
   "SHOVELS": [
     {
       "code": "es",
@@ -5331,6 +7653,178 @@
       "meaning": "সিল আংটি"
     }
   ],
+  "SKIPPERS": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "patrones de barco / capitanes"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "patrons de bateau / skippers"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Skipper / Bootsführer"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "नौका कप्तान"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "mestres de bordo / skippers"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "skipper / comandanti di barca"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "船長たち / スキッパー"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "船长们"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "قباطنة القوارب"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "шкиперы / капитаны судов"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "선장들 / 스키퍼"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "schippers"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "teknelerin kaptanları"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "নৌকার অধিনায়করা"
+    }
+  ],
+  "SOAKING": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "empapado / empapando"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "trempé / saturé d’eau"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "durchnässt / triefend"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "भीगा हुआ"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "encharcado"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "inzuppato / fradicio"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "びしょ濡れの"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "湿透的"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "مبلل تماماً"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "промокший насквозь"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "흠뻑 젖은"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "doornat"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "sırılsıklam"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "ভেজা / সিক্ত"
+    }
+  ],
   "SPEAKER": [
     {
       "code": "es",
@@ -5415,6 +7909,92 @@
       "language": "Bengali",
       "nativeName": "বাংলা",
       "meaning": "স্পিকার / বক্তা"
+    }
+  ],
+  "SPENDER": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "gastador"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "dépensier"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Verschwender / Ausgeber"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "खर्चीला व्यक्ति"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "gastador"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "spendaccione"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "浪費家"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "挥霍者 / 花钱的人"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "مسرف / منفق"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "транжира / расточитель"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "돈을 잘 쓰는 사람"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "verkwister / spender"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "harcayan kişi"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "খরচকারী"
     }
   ],
   "STALAGMITE": [
@@ -5847,6 +8427,92 @@
       "meaning": "সিচুয়ান (রান্না)"
     }
   ],
+  "TARPAULIN": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "lona impermeable / toldo"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "bâche / tarpaulin"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Plane / Abdeckplane"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "तिरपाल / जलरोधी आवरण"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "lona impermeável"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "telone impermeabile"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "ターポリン / 防水シート"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "防水油布 / 篷布"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "قماش مشمع / غطاء مقاوم للماء"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "брезент / непромокаемый чехол"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "타포린 / 방수포"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "zeildoek / dekzeil"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "brandası / su geçirmez örtü"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "তেরপাল / জলরোধী চাদর"
+    }
+  ],
   "TARSIER": [
     {
       "code": "es",
@@ -6019,6 +8685,92 @@
       "meaning": "শান্ত / প্রশান্ত"
     }
   ],
+  "TRANSECT": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "transecto / cortar transversalmente"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "transect / couper en travers"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Transekt / querschneiden"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "अनुप्रस्थ काटना / ट्रांसेक्ट"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "transecto / cortar transversalmente"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "transetto / tagliare trasversalmente"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "横断する / トランセクト"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "横切 / 样带"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "قطع عرضي / مقطع عرضي"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "трансект / пересекать"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "횡단하다 / 트랜섹트"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "transect / dwars doorsnijden"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "enine kesmek / transekt"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "অনুপ্রস্থ কাটা / ট্রানসেক্ট"
+    }
+  ],
   "TRINKETS": [
     {
       "code": "es",
@@ -6189,6 +8941,92 @@
       "language": "Bengali",
       "nativeName": "বাংলা",
       "meaning": "হলুদ"
+    }
+  ],
+  "UNDERCOOK": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "cocinar a medias / dejar crudo"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "sous-cuire / pas assez cuire"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "nicht gar kochen"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "अधपका छोड़ना"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "cozinhar de menos"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "cuocere poco / sotto-cuocere"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "加熱不足にする"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "未煮透 / 欠火候"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "طهي ناقص"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "недоготовить"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "덜 익히다"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "onvoldoende garen"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "az pişirmek"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "অধসিদ্ধ রাখা"
     }
   ],
   "UPHEAVAL": [
@@ -6705,6 +9543,92 @@
       "language": "Bengali",
       "nativeName": "বাংলা",
       "meaning": "উদ্দীপনা / খোসার রস"
+    }
+  ],
+  "ZYGOTE": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "cigoto"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "zygote"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Zygote"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "युग्मनज / जाइगोट"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "zigoto"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "zigote"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "接合子 / 受精卵"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "受精卵 / 合子"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "زيجوت / بويضة مخصبة"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "зигота"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "접합자 / 수정란"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "zygote"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "zigot"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "জাইগোট / নিষিক্ত ডিম্বাণু"
     }
   ]
 }
