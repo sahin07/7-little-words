@@ -3428,7 +3428,7 @@
       "neil-pearts-bailiwick-7-little-words"
     ],
     "featured": true,
-    "addedDate": "2026-12-16",
+    "addedDate": "2026-12-17",
     "indexable": true,
     "ambiguityLevel": "single",
     "alternateAnswers": []
@@ -3492,7 +3492,7 @@
       "grant-leave-7-little-words"
     ],
     "featured": true,
-    "addedDate": "2026-12-16",
+    "addedDate": "2026-12-17",
     "indexable": true,
     "ambiguityLevel": "single",
     "alternateAnswers": []
@@ -3524,7 +3524,7 @@
       "grant-leave-7-little-words"
     ],
     "featured": true,
-    "addedDate": "2026-12-16",
+    "addedDate": "2026-12-17",
     "indexable": true,
     "ambiguityLevel": "single",
     "alternateAnswers": []
@@ -3590,7 +3590,7 @@
       "fertilized-egg-7-little-words"
     ],
     "featured": true,
-    "addedDate": "2026-12-16",
+    "addedDate": "2026-12-17",
     "indexable": true,
     "ambiguityLevel": "single",
     "alternateAnswers": []
@@ -3625,7 +3625,7 @@
       "fertilized-egg-7-little-words"
     ],
     "featured": true,
-    "addedDate": "2026-12-16",
+    "addedDate": "2026-12-17",
     "indexable": true,
     "ambiguityLevel": "single",
     "alternateAnswers": []
@@ -3660,7 +3660,7 @@
       "fertilized-egg-7-little-words"
     ],
     "featured": true,
-    "addedDate": "2026-12-16",
+    "addedDate": "2026-12-17",
     "indexable": true,
     "ambiguityLevel": "single",
     "alternateAnswers": []
@@ -3693,7 +3693,7 @@
       "fertilized-egg-7-little-words"
     ],
     "featured": true,
-    "addedDate": "2026-12-16",
+    "addedDate": "2026-12-17",
     "indexable": true,
     "ambiguityLevel": "single",
     "alternateAnswers": []
@@ -3725,7 +3725,7 @@
       "waterproof-covering-7-little-words"
     ],
     "featured": true,
-    "addedDate": "2026-12-16",
+    "addedDate": "2026-12-17",
     "indexable": true,
     "ambiguityLevel": "single",
     "alternateAnswers": []
@@ -3976,6 +3976,39 @@
       "in-a-mighty-way-7-little-words",
       "endless-time-7-little-words",
       "actress-brie-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-17",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-113",
+    "slug": "fighting-for-a-cause-7-little-words",
+    "clue": "Fighting for a cause",
+    "answer": "CRUSADING",
+    "category": "expressions",
+    "categoryLabel": "Everyday Expressions",
+    "explanation": "Actively campaigning or advocating for a belief or cause—figurative fighting, not necessarily combat. In 7 Little Words, “fighting for a cause” is CRUSADING (9 letters).",
+    "tileGroups": [
+      "CRUS",
+      "AD",
+      "ING"
+    ],
+    "synonyms": [
+      "advocating",
+      "campaigning",
+      "championing"
+    ],
+    "wordOriginNote": "From crusade + -ing; now figurative for a zealous campaign.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-16",
+    "relatedClues": [
+      "uproar-7-little-words",
+      "waterproof-covering-7-little-words",
+      "excessively-harsh-7-little-words",
+      "stupefyingly-7-little-words"
     ],
     "featured": true,
     "addedDate": "2026-12-17",
