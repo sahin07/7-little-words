@@ -3762,5 +3762,225 @@
     "indexable": true,
     "ambiguityLevel": "single",
     "alternateAnswers": []
+  },
+  {
+    "id": "clue-106",
+    "slug": "in-a-mighty-way-7-little-words",
+    "clue": "In a mighty way",
+    "answer": "POWERFULLY",
+    "category": "expressions",
+    "categoryLabel": "Everyday Expressions",
+    "explanation": "In a strong, forceful, or impressive manner—exactly what “in a mighty way” describes.",
+    "tileGroups": [
+      "POWE",
+      "RFU",
+      "LLY"
+    ],
+    "synonyms": [
+      "strongly",
+      "forcefully",
+      "mightily"
+    ],
+    "wordOriginNote": "From powerful + -ly.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-17",
+    "relatedClues": [
+      "endless-time-7-little-words",
+      "actress-brie-7-little-words",
+      "having-a-beard-or-mustache-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-17",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-107",
+    "slug": "endless-time-7-little-words",
+    "clue": "Endless time",
+    "answer": "INFINITY",
+    "category": "science-knowledge",
+    "categoryLabel": "Science & Knowledge",
+    "explanation": "An unbounded span with no end—used here for endless duration or time.",
+    "tileGroups": [
+      "IN",
+      "FIN",
+      "ITY"
+    ],
+    "synonyms": [
+      "eternity",
+      "endlessness",
+      "perpetuity"
+    ],
+    "wordOriginNote": "From Latin infinitas, “boundlessness.”",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-17",
+    "relatedClues": [
+      "in-a-mighty-way-7-little-words",
+      "actress-brie-7-little-words",
+      "having-a-beard-or-mustache-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-17",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-108",
+    "slug": "actress-brie-7-little-words",
+    "clue": "Actress Brie",
+    "answer": "ALISON",
+    "category": "culture-entertainment",
+    "categoryLabel": "Culture & Entertainment",
+    "explanation": "Brie Alison Larson (born Brianne Sidonie Desaulniers), Oscar-winning actress known for Room and Captain Marvel.",
+    "tileGroups": [
+      "ALI",
+      "SON"
+    ],
+    "synonyms": [
+      "Brie Larson",
+      "Larson"
+    ],
+    "wordOriginNote": "Her middle name Alison; credited professionally as Brie Larson.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-17",
+    "relatedClues": [
+      "in-a-mighty-way-7-little-words",
+      "endless-time-7-little-words",
+      "having-a-beard-or-mustache-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-17",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-109",
+    "slug": "having-a-beard-or-mustache-7-little-words",
+    "clue": "Having a beard or mustache",
+    "answer": "BEWHISKERED",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Having whiskers—facial hair such as a beard or mustache.",
+    "tileGroups": [
+      "BE",
+      "WHI",
+      "SKE",
+      "RED"
+    ],
+    "synonyms": [
+      "whiskered",
+      "bearded",
+      "mustached"
+    ],
+    "wordOriginNote": "Prefix be- + whiskered.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-17",
+    "relatedClues": [
+      "in-a-mighty-way-7-little-words",
+      "endless-time-7-little-words",
+      "actress-brie-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-17",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-110",
+    "slug": "flair-7-little-words",
+    "clue": "Flair",
+    "answer": "PANACHE",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Stylish confidence or distinctive flair in manner or presentation.",
+    "tileGroups": [
+      "PAN",
+      "AC",
+      "HE"
+    ],
+    "synonyms": [
+      "style",
+      "dash",
+      "flamboyance",
+      "elan"
+    ],
+    "wordOriginNote": "From French panache, originally a plume on a helmet.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-17",
+    "relatedClues": [
+      "in-a-mighty-way-7-little-words",
+      "endless-time-7-little-words",
+      "actress-brie-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-17",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-111",
+    "slug": "salinger-protagonist-holden-7-little-words",
+    "clue": "Salinger protagonist Holden",
+    "answer": "CAULFIELD",
+    "category": "literature",
+    "categoryLabel": "Literature & Language",
+    "explanation": "Holden Caulfield, the teenage narrator of J. D. Salinger’s The Catcher in the Rye.",
+    "tileGroups": [
+      "CAU",
+      "LFI",
+      "ELD"
+    ],
+    "synonyms": [
+      "Holden Caulfield"
+    ],
+    "wordOriginNote": "Surname of Salinger’s famous protagonist.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-17",
+    "relatedClues": [
+      "in-a-mighty-way-7-little-words",
+      "endless-time-7-little-words",
+      "actress-brie-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-17",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-112",
+    "slug": "frozen-water-fall-7-little-words",
+    "clue": "Frozen water fall",
+    "answer": "ICICLE",
+    "category": "plants-nature",
+    "categoryLabel": "Plants & Nature",
+    "explanation": "A hanging spike of ice formed by dripping water that freezes—literally a frozen “water fall.”",
+    "tileGroups": [
+      "ICI",
+      "CLE"
+    ],
+    "synonyms": [
+      "ice spike",
+      "ice pendant"
+    ],
+    "wordOriginNote": "From Middle English isykle, “ice icicle.”",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-17",
+    "relatedClues": [
+      "in-a-mighty-way-7-little-words",
+      "endless-time-7-little-words",
+      "actress-brie-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-17",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
   }
 ]
