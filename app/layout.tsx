@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Fraunces, DM_Sans, JetBrains_Mono } from 'next/font/google';
+import localFont from 'next/font/local';
 import './globals.css';
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
@@ -8,23 +8,23 @@ import JsonLd from '@/components/JsonLd';
 import { buildCanonical, organizationJsonLd, websiteJsonLd } from '@/lib/seo';
 import { getAllClues } from '@/lib/data';
 
-const fraunces = Fraunces({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
+const fraunces = localFont({
+  src: './fonts/fraunces-latin.woff2',
+  weight: '400 700',
   variable: '--font-fraunces',
   display: 'swap',
 });
 
-const dmSans = DM_Sans({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
+const dmSans = localFont({
+  src: './fonts/dm-sans-latin.woff2',
+  weight: '400 700',
   variable: '--font-dm-sans',
   display: 'swap',
 });
 
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ['latin'],
-  weight: ['400', '500'],
+const jetbrainsMono = localFont({
+  src: './fonts/jetbrains-mono-latin.woff2',
+  weight: '400 500',
   variable: '--font-jetbrains-mono',
   display: 'swap',
 });

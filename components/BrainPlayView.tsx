@@ -2,13 +2,41 @@ import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import BrainPuzzleBoard from '@/components/BrainPuzzleBoard';
 import JsonLd from '@/components/JsonLd';
+import LogicChallengesArticle, {
+  LOGIC_CHALLENGES_FAQS,
+} from '@/components/LogicChallengesArticle';
+import MatchstickPuzzlesArticle, {
+  MATCHSTICK_FAQS,
+} from '@/components/MatchstickPuzzlesArticle';
+import MathRiddlesArticle, { MATH_RIDDLES_FAQS } from '@/components/MathRiddlesArticle';
+import NumberPuzzlesArticle, {
+  NUMBER_PUZZLES_FAQS,
+} from '@/components/NumberPuzzlesArticle';
 import RelatedPuzzleStrip from '@/components/RelatedPuzzleStrip';
+import SudokuArticle, { SUDOKU_FAQS } from '@/components/SudokuArticle';
 import {
   BRAIN_PUZZLE_MODES,
   brainPuzzlePath,
+  type BrainPuzzleKind,
   type BrainPuzzleMode,
 } from '@/lib/brain-puzzles';
-import { webPageJsonLd } from '@/lib/seo';
+import { faqJsonLd, webPageJsonLd } from '@/lib/seo';
+
+const BRAIN_FAQS: Record<BrainPuzzleKind, Array<{ question: string; answer: string }>> = {
+  'math-riddles': MATH_RIDDLES_FAQS,
+  'number-puzzles': NUMBER_PUZZLES_FAQS,
+  sudoku: SUDOKU_FAQS,
+  'matchstick-puzzles': MATCHSTICK_FAQS,
+  'logic-challenges': LOGIC_CHALLENGES_FAQS,
+};
+
+function BrainArticle({ kind }: { kind: BrainPuzzleKind }) {
+  if (kind === 'math-riddles') return <MathRiddlesArticle />;
+  if (kind === 'number-puzzles') return <NumberPuzzlesArticle />;
+  if (kind === 'sudoku') return <SudokuArticle />;
+  if (kind === 'matchstick-puzzles') return <MatchstickPuzzlesArticle />;
+  return <LogicChallengesArticle />;
+}
 
 export default function BrainPlayView({ mode }: { mode: BrainPuzzleMode }) {
   return (
@@ -20,6 +48,7 @@ export default function BrainPlayView({ mode }: { mode: BrainPuzzleMode }) {
           pathname: brainPuzzlePath(mode.slug),
         })}
       />
+      <JsonLd data={faqJsonLd(BRAIN_FAQS[mode.slug])} />
 
       <Breadcrumbs
         items={[
@@ -82,6 +111,8 @@ export default function BrainPlayView({ mode }: { mode: BrainPuzzleMode }) {
       </nav>
 
       <BrainPuzzleBoard kind={mode.slug} />
+
+      <BrainArticle kind={mode.slug} />
 
       <RelatedPuzzleStrip currentSlug={mode.slug} />
     </div>
