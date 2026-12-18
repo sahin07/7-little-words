@@ -25,6 +25,7 @@ import HeroSearch from '@/components/HeroSearch';
 import HeroWordTiles from '@/components/HeroWordTiles';
 import HeroTilePuzzle from '@/components/HeroTilePuzzle';
 import QuickClueBox from '@/components/QuickClueBox';
+import BrainPuzzleCards from '@/components/BrainPuzzleCards';
 import PuzzleModeCards from '@/components/PuzzleModeCards';
 import TodayPuzzlePreview from '@/components/TodayPuzzlePreview';
 import ExtrasGameCards from '@/components/ExtrasGameCards';
@@ -242,6 +243,7 @@ export default function HomePage() {
     { name: 'Categories', path: '/categories' },
     { name: 'Blog', path: '/blog' },
     { name: 'Play 7 Little Words', path: '/play/7-little-words' },
+    { name: 'Quizzes', path: '/7-questions-quizzes' },
   ];
 
   return (
@@ -452,6 +454,27 @@ export default function HomePage() {
         </div>
 
         <PuzzleModeCards />
+      </section>
+
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 pt-10 sm:pt-12">
+        <div className="mb-5 flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+          <div>
+            <h2 className="font-editorial text-[26px] sm:text-[34px] font-bold tracking-tight text-[#14201A]">
+              Brain Puzzles
+            </h2>
+            <p className="mt-1 text-[15px] text-[#515F57] max-w-[60ch]">
+              Play math riddles, number puzzles, Sudoku, matchstick puzzles, and logic challenges.
+            </p>
+          </div>
+          <Link
+            href="/play"
+            className="inline-flex items-center gap-1.5 text-[14px] font-semibold text-[#103F2E] hover:underline whitespace-nowrap shrink-0"
+          >
+            Open Puzzle Hub
+            <ArrowRight className="w-4 h-4" aria-hidden="true" />
+          </Link>
+        </div>
+        <BrainPuzzleCards />
       </section>
 
       {/* 01c. Compact Daily Hub: Search + Popular List (Left) & Explore by Category 3x2 (Right) */}

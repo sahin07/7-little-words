@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { ArrowRight, BookOpen, Calendar, Lightbulb, Star } from 'lucide-react';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import BrainPuzzleCards from '@/components/BrainPuzzleCards';
 import PuzzleModeCards from '@/components/PuzzleModeCards';
 import { getTodayPuzzle } from '@/lib/data';
 import { buildPageMetadata } from '@/lib/seo';
@@ -32,7 +33,8 @@ export default function PlayHubPage() {
             </h1>
             <p className="mt-2.5 text-[15px] sm:text-[16px] text-[#D7EAE0] leading-relaxed">
               Choose your puzzle format below—from classic 7-clue tile rounds to quick
-              5- and 4-word sprints, Mini Crosswords, classroom packs, and District Quiz.
+              5- and 4-word sprints, Mini Crosswords, classroom packs, District Quiz,
+              and brain puzzles such as Sudoku and matchstick equations.
             </p>
           </div>
 
@@ -53,6 +55,18 @@ export default function PlayHubPage() {
 
       {/* Main Puzzle Categories Hub Grid */}
       <PuzzleModeCards />
+
+      <section className="mt-12">
+        <div className="mb-5">
+          <h2 className="font-editorial text-[28px] sm:text-[34px] font-bold tracking-tight text-[#14201A]">
+            Brain Puzzles
+          </h2>
+          <p className="mt-1 text-[15px] text-[#515F57] max-w-[62ch]">
+            Math riddles, number puzzles, Sudoku, matchstick puzzles, and logic challenges.
+          </p>
+        </div>
+        <BrainPuzzleCards />
+      </section>
 
       {/* Daily Reference Strip */}
       <section className="mt-10 bg-[#FFFDF7] border border-[#DFDDD2] rounded-2xl p-6 sm:p-8 sheet-shadow flex flex-col md:flex-row md:items-center justify-between gap-6">

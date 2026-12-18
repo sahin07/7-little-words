@@ -8,7 +8,9 @@ import {
   Star,
 } from 'lucide-react';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import BrainPlayView from '@/components/BrainPlayView';
 import PlayGameBoard from '@/components/PlayGameBoard';
+import RelatedPuzzleStrip from '@/components/RelatedPuzzleStrip';
 import MiniCrosswordBoard from '@/components/MiniCrosswordBoard';
 import DistrictQuizBoard from '@/components/DistrictQuizBoard';
 import MiniCrosswordsArticle, {
@@ -41,6 +43,11 @@ import {
   getPlayableSetsForMode,
 } from '@/lib/play-modes';
 import {
+  BRAIN_PUZZLE_MODES,
+  brainPuzzlePath,
+  getBrainPuzzleMode,
+} from '@/lib/brain-puzzles';
+import {
   buildPageMetadata,
   faqJsonLd,
   webPageJsonLd,
@@ -51,7 +58,10 @@ export const viewport: Viewport = {
 };
 
 export function generateStaticParams() {
-  return PLAY_MODES.map((m) => ({ mode: m.slug }));
+  return [
+    ...PLAY_MODES.map((m) => ({ mode: m.slug })),
+    ...BRAIN_PUZZLE_MODES.map((m) => ({ mode: m.slug })),
+  ];
 }
 
 export async function generateMetadata({
@@ -60,6 +70,15 @@ export async function generateMetadata({
   params: Promise<{ mode: string }>;
 }): Promise<Metadata> {
   const { mode } = await params;
+  const brain = getBrainPuzzleMode(mode);
+  if (brain) {
+    return buildPageMetadata({
+      title: `${brain.title} Online – Play Free`,
+      description: brain.description,
+      pathname: brainPuzzlePath(brain.slug),
+      absoluteTitle: true,
+    });
+  }
   const meta = getPlayModeBySlug(mode);
   if (!meta) {
     return buildPageMetadata({
@@ -222,6 +241,8 @@ export default async function PlayModePage({
   params: Promise<{ mode: string }>;
 }) {
   const { mode } = await params;
+  const brain = getBrainPuzzleMode(mode);
+  if (brain) return <BrainPlayView mode={brain} />;
   const meta = getPlayModeBySlug(mode);
   if (!meta) notFound();
 
@@ -423,6 +444,8 @@ export default async function PlayModePage({
       ) : isDistrictQuiz ? (
         <DistrictQuizArticle />
       ) : null}
+
+      <RelatedPuzzleStrip currentSlug={meta.slug} includeWordPuzzles />
 
       {/* Bottom 3-column utility row */}
       <section className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-5">

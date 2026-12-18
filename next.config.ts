@@ -243,6 +243,307 @@ const nextConfig: NextConfig = {
         destination: '/clues/made-aware-of-with-to-7-little-words/',
         permanent: true,
       },
+      {
+        source: '/quizzes',
+        destination: '/7-questions-quizzes',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/',
+        destination: '/7-questions-quizzes/',
+        permanent: true,
+      },
+      {
+        source: '/7-quistions-quizzes',
+        destination: '/7-questions-quizzes',
+        permanent: true,
+      },
+      {
+        source: '/7-quistions-quizzes/',
+        destination: '/7-questions-quizzes/',
+        permanent: true,
+      },
+      {
+        source: '/math-quzez',
+        destination: '/math-quizzes/',
+        permanent: true,
+      },
+      {
+        source: '/math-quzez/',
+        destination: '/math-quizzes/',
+        permanent: true,
+      },
+      // Same-topic Trends quiz keywords share one play page
+      {
+        source: '/quizzes/fourth-wing-dragon-quiz',
+        destination: '/quizzes/threshing-day-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/fourth-wing-dragon-quiz/',
+        destination: '/quizzes/threshing-day-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/threshing-day',
+        destination: '/quizzes/threshing-day-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/threshing-day/',
+        destination: '/quizzes/threshing-day-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/7-deadly-sins-test',
+        destination: '/quizzes/7-deadly-sins-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/7-deadly-sins-test/',
+        destination: '/quizzes/7-deadly-sins-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/idrlabs-7-deadly-sins-test',
+        destination: '/quizzes/7-deadly-sins-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/idrlabs-7-deadly-sins-test/',
+        destination: '/quizzes/7-deadly-sins-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/hunger-games-district-quiz',
+        destination: '/quizzes/hunger-games-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/hunger-games-district-quiz/',
+        destination: '/quizzes/hunger-games-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/district-7-hunger-games',
+        destination: '/quizzes/hunger-games-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/district-7-hunger-games/',
+        destination: '/quizzes/hunger-games-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/marvel-phase-7',
+        destination: '/quizzes/mcu-phase-7-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/marvel-phase-7/',
+        destination: '/quizzes/mcu-phase-7-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/mcu-phase-7',
+        destination: '/quizzes/mcu-phase-7-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/mcu-phase-7/',
+        destination: '/quizzes/mcu-phase-7-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/threshing-day-quiz',
+        destination: '/quizzes/threshing-day-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/threshing-day-quiz/',
+        destination: '/quizzes/threshing-day-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/google-birthday-quiz',
+        destination: '/quizzes/google-birthday-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/google-birthday-quiz/',
+        destination: '/quizzes/google-birthday-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/7-deadly-sins-quiz',
+        destination: '/quizzes/7-deadly-sins-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/7-deadly-sins-quiz/',
+        destination: '/quizzes/7-deadly-sins-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/hunger-games-quiz',
+        destination: '/quizzes/hunger-games-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/hunger-games-quiz/',
+        destination: '/quizzes/hunger-games-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/mcu-phase-7-quiz',
+        destination: '/quizzes/mcu-phase-7-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/mcu-phase-7-quiz/',
+        destination: '/quizzes/mcu-phase-7-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/pjo-cabin-quiz',
+        destination: '/quizzes/percy-jackson-cabin-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/pjo-cabin-quiz/',
+        destination: '/quizzes/percy-jackson-cabin-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/cabin-quiz',
+        destination: '/quizzes/percy-jackson-cabin-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/cabin-quiz/',
+        destination: '/quizzes/percy-jackson-cabin-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/percy-jackson-quiz',
+        destination: '/quizzes/percy-jackson-cabin-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/percy-jackson-quiz/',
+        destination: '/quizzes/percy-jackson-cabin-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/percy-jackson-cabin-quiz',
+        destination: '/quizzes/percy-jackson-cabin-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/percy-jackson-cabin-quiz/',
+        destination: '/quizzes/percy-jackson-cabin-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/dere-quiz',
+        destination: '/quizzes/dere-type-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/dere-quiz/',
+        destination: '/quizzes/dere-type-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/dere-type-quiz',
+        destination: '/quizzes/dere-type-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/dere-type-quiz/',
+        destination: '/quizzes/dere-type-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/asia-map-quiz',
+        destination: '/quizzes/asia-map-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/asia-map-quiz/',
+        destination: '/quizzes/asia-map-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/africa-map-quiz',
+        destination: '/quizzes/africa-map-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/africa-map-quiz/',
+        destination: '/quizzes/africa-map-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/africa-countries-quiz',
+        destination: '/quizzes/africa-map-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/africa-countries-quiz/',
+        destination: '/quizzes/africa-map-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/europe-map-quiz',
+        destination: '/quizzes/europe-map-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/europe-map-quiz/',
+        destination: '/quizzes/europe-map-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/european-countries-quiz',
+        destination: '/quizzes/europe-map-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/european-countries-quiz/',
+        destination: '/quizzes/europe-map-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/south-america-map-quiz',
+        destination: '/quizzes/south-america-map-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/south-america-map-quiz/',
+        destination: '/quizzes/south-america-map-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/google-earth-day-quiz',
+        destination: '/quizzes/google-earth-day-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/google-earth-day-quiz/',
+        destination: '/quizzes/google-earth-day-quiz-7-questions/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/math-quiz',
+        destination: '/quizzes/math-quiz-7-questions',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/math-quiz/',
+        destination: '/quizzes/math-quiz-7-questions/',
+        permanent: true,
+      },
     ];
   },
   // Allow access to remote image placeholder.

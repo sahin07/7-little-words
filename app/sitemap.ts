@@ -7,6 +7,7 @@ import {
   getPopulatedCategories,
 } from '@/lib/data';
 import { buildCanonical } from '@/lib/seo';
+import { BRAIN_PUZZLE_MODES, brainPuzzlePath } from '@/lib/brain-puzzles';
 import { PLAY_MODES } from '@/lib/play-modes';
 import {
   EXTRA_GAMES,
@@ -15,6 +16,15 @@ import {
   getAllExtraPuzzles,
   getLatestExtrasDate,
 } from '@/lib/extras';
+import {
+  BRAIN_HUB_PATH,
+  EVERYDAY_MATH_HUB_PATH,
+  getAllQuizzes,
+  MATH_QUIZ_HUB_PATH,
+  QUIZ_HUB_PATH,
+  quizPath,
+  STEM_HUB_PATH,
+} from '@/lib/quizzes';
 
 function parseIsoDate(dateStr?: string | null): Date | undefined {
   if (!dateStr) return undefined;
@@ -82,6 +92,31 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: latestPuzzleDate,
       changeFrequency: 'daily',
       priority: 0.85,
+    },
+    {
+      path: QUIZ_HUB_PATH,
+      changeFrequency: 'weekly',
+      priority: 0.86,
+    },
+    {
+      path: MATH_QUIZ_HUB_PATH,
+      changeFrequency: 'weekly',
+      priority: 0.86,
+    },
+    {
+      path: EVERYDAY_MATH_HUB_PATH,
+      changeFrequency: 'weekly',
+      priority: 0.84,
+    },
+    {
+      path: BRAIN_HUB_PATH,
+      changeFrequency: 'weekly',
+      priority: 0.84,
+    },
+    {
+      path: STEM_HUB_PATH,
+      changeFrequency: 'weekly',
+      priority: 0.84,
     },
     {
       path: '/categories',
@@ -184,12 +219,28 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   }
 
+  for (const quiz of getAllQuizzes()) {
+    entries.push({
+      url: buildCanonical(quizPath(quiz.slug)),
+      changeFrequency: 'weekly',
+      priority: 0.84,
+    });
+  }
+
   for (const mode of PLAY_MODES) {
     entries.push({
       url: buildCanonical(`/play/${mode.slug}`),
       ...(latestPuzzleDate ? { lastModified: latestPuzzleDate } : {}),
       changeFrequency: 'daily',
       priority: 0.85,
+    });
+  }
+
+  for (const mode of BRAIN_PUZZLE_MODES) {
+    entries.push({
+      url: buildCanonical(brainPuzzlePath(mode.slug)),
+      changeFrequency: 'weekly',
+      priority: 0.84,
     });
   }
 

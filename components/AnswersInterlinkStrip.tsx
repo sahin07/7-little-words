@@ -10,6 +10,7 @@ const LINKS = [
   { href: '/blog', label: 'Blog' },
   { href: '/blog/how-to-play-7-little-words', label: 'How to play' },
   { href: '/play/7-little-words', label: 'Play' },
+  { href: '/7-questions-quizzes', label: 'Quizzes' },
 ] as const;
 
 /** Compact deep-link strip so every answers surface routes back into the graph. */
