@@ -4,12 +4,14 @@ import type { Metadata } from 'next';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import AnswersInterlinkStrip from '@/components/AnswersInterlinkStrip';
 import AnswersStickyRail from '@/components/AnswersStickyRail';
+import ArchiveDateGroup from '@/components/ArchiveDateGroup';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import DailyAnswerBoard from '@/components/DailyAnswerBoard';
 import DayAnswerOpenList from '@/components/DayAnswerOpenList';
 import DayFeaturedWord from '@/components/DayFeaturedWord';
 import JsonLd from '@/components/JsonLd';
 import PageMasthead from '@/components/PageMasthead';
+import { getArchiveDateGroupsForMonth } from '@/lib/archive-list';
 import {
   getAdjacentPuzzles,
   getAllDailyPuzzles,
@@ -101,6 +103,12 @@ export default async function ArchiveSlugPage({
           title={`7 Little Words — ${month.label}`}
           description="Select any date below for the full tile = answer list and clue pages."
         />
+
+        <div className="space-y-6 mb-8">
+          {getArchiveDateGroupsForMonth(month.slug).map((group) => (
+            <ArchiveDateGroup key={group.slug} group={group} />
+          ))}
+        </div>
 
         <div className="bg-[#FFFDF7] border border-[#D4D1C4] rounded-2xl sheet-shadow divide-y divide-[#EAE7DC]">
           {month.puzzles.map((puzzle) => (
@@ -211,7 +219,7 @@ export default async function ArchiveSlugPage({
       />
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        <div className="lg:col-span-8 space-y-6 order-2 lg:order-1">
+        <div className="lg:col-span-8 space-y-6">
           {puzzle.isReferenceSet && (
             <div className="bg-[#E9F5EF] border border-[#CFE4D8] rounded-2xl px-5 py-4 text-[14px] leading-relaxed text-[#17231D]">
               <strong className="font-semibold text-[#176B4D]">
@@ -286,7 +294,7 @@ export default async function ArchiveSlugPage({
           </nav>
         </div>
 
-        <div className="lg:col-span-4 order-1 lg:order-2 lg:sticky lg:top-24">
+        <div className="lg:col-span-4 lg:sticky lg:top-24">
           <AnswersStickyRail {...rail} />
         </div>
       </div>

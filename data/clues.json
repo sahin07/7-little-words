@@ -3834,16 +3834,16 @@
     "answer": "ALISON",
     "category": "culture-entertainment",
     "categoryLabel": "Culture & Entertainment",
-    "explanation": "Brie Alison Larson (born Brianne Sidonie Desaulniers), Oscar-winning actress known for Room and Captain Marvel.",
+    "explanation": "Alison Brie, American actress known for Community, GLOW, and Mad Men. The 7 Little Words clue “Actress Brie” asks for her first name.",
     "tileGroups": [
       "ALI",
       "SON"
     ],
     "synonyms": [
-      "Brie Larson",
-      "Larson"
+      "Alison Brie",
+      "Brie"
     ],
-    "wordOriginNote": "Her middle name Alison; credited professionally as Brie Larson.",
+    "wordOriginNote": "First name of actress Alison Brie.",
     "verificationStatus": "verified",
     "sourcePuzzleDate": "2026-12-17",
     "relatedClues": [
@@ -4012,6 +4012,389 @@
     ],
     "featured": true,
     "addedDate": "2026-12-17",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-114",
+    "slug": "moving-a-broken-down-car-7-little-words",
+    "clue": "Moving a broken-down car",
+    "answer": "TOWING",
+    "category": "expressions",
+    "categoryLabel": "Everyday Expressions",
+    "explanation": "Pulling a disabled vehicle with another vehicle or truck—the usual help for a broken-down car.",
+    "tileGroups": [
+      "TO",
+      "WING"
+    ],
+    "synonyms": [
+      "hauling",
+      "dragging",
+      "tugging"
+    ],
+    "wordOriginNote": "From tow + -ing; Old English togian, “to pull.”",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-18",
+    "relatedClues": [
+      "the-a-in-pga-7-little-words",
+      "absurd-7-little-words",
+      "polite-terms-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-18",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-115",
+    "slug": "the-a-in-pga-7-little-words",
+    "clue": "The A in PGA",
+    "answer": "ASSOCIATION",
+    "category": "expressions",
+    "categoryLabel": "Everyday Expressions",
+    "explanation": "PGA stands for Professional Golfers’ Association, so the A expands to ASSOCIATION.",
+    "tileGroups": [
+      "ASSO",
+      "CIAT",
+      "ION"
+    ],
+    "synonyms": [
+      "organization",
+      "society",
+      "affiliation"
+    ],
+    "wordOriginNote": "From associate + -ion; Latin associare, “to join.”",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-18",
+    "relatedClues": [
+      "moving-a-broken-down-car-7-little-words",
+      "absurd-7-little-words",
+      "polite-terms-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-18",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-116",
+    "slug": "absurd-7-little-words",
+    "clue": "Absurd",
+    "answer": "NONSENSICAL",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Making no sense; ridiculous or absurd.",
+    "tileGroups": [
+      "NONS",
+      "ENS",
+      "ICAL"
+    ],
+    "synonyms": [
+      "absurd",
+      "ridiculous",
+      "senseless",
+      "foolish"
+    ],
+    "wordOriginNote": "From nonsense + -ical.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-18",
+    "relatedClues": [
+      "moving-a-broken-down-car-7-little-words",
+      "the-a-in-pga-7-little-words",
+      "polite-terms-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-18",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-117",
+    "slug": "polite-terms-7-little-words",
+    "clue": "Polite terms",
+    "answer": "EUPHEMISMS",
+    "category": "literature",
+    "categoryLabel": "Literature & Language",
+    "explanation": "Mild or indirect words used in place of blunt or harsh ones—classic “polite terms.”",
+    "tileGroups": [
+      "EUP",
+      "HEMI",
+      "SMS"
+    ],
+    "synonyms": [
+      "polite expressions",
+      "softened terms",
+      "circumlocutions"
+    ],
+    "wordOriginNote": "From Greek euphemismos, “use of auspicious words.”",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-18",
+    "relatedClues": [
+      "moving-a-broken-down-car-7-little-words",
+      "the-a-in-pga-7-little-words",
+      "absurd-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-18",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-118",
+    "slug": "the-largest-ray-7-little-words",
+    "clue": "The largest ray",
+    "answer": "MANTA",
+    "category": "animals-wildlife",
+    "categoryLabel": "Animals & Wildlife",
+    "explanation": "Manta rays are the largest ray species, with wingspans that can exceed 7 meters.",
+    "tileGroups": [
+      "MA",
+      "NTA"
+    ],
+    "synonyms": [
+      "manta ray",
+      "devil ray"
+    ],
+    "wordOriginNote": "Spanish manta, “blanket,” for the ray’s broad shape.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-18",
+    "relatedClues": [
+      "moving-a-broken-down-car-7-little-words",
+      "the-a-in-pga-7-little-words",
+      "absurd-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-18",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-119",
+    "slug": "soft-rock-7-little-words",
+    "clue": "Soft rock",
+    "answer": "SOAPSTONE",
+    "category": "science-knowledge",
+    "categoryLabel": "Science & Knowledge",
+    "explanation": "A soft metamorphic rock rich in talc; it feels soapy and is easy to carve.",
+    "tileGroups": [
+      "SO",
+      "APS",
+      "TONE"
+    ],
+    "synonyms": [
+      "steatite",
+      "talc rock"
+    ],
+    "wordOriginNote": "Soap + stone, from its slippery feel.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-18",
+    "relatedClues": [
+      "moving-a-broken-down-car-7-little-words",
+      "the-a-in-pga-7-little-words",
+      "absurd-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-18",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-120",
+    "slug": "melodramatic-display-7-little-words",
+    "clue": "Melodramatic display",
+    "answer": "HISTRIONICS",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Overly theatrical, exaggerated emotional behavior meant to draw attention.",
+    "tileGroups": [
+      "HIST",
+      "RI",
+      "ON",
+      "ICS"
+    ],
+    "synonyms": [
+      "theatrics",
+      "drama",
+      "melodrama"
+    ],
+    "wordOriginNote": "From Latin histrio, “actor.”",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-18",
+    "relatedClues": [
+      "moving-a-broken-down-car-7-little-words",
+      "the-a-in-pga-7-little-words",
+      "absurd-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-18",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-121",
+    "slug": "south-african-noisemaker-7-little-words",
+    "clue": "South African noisemaker",
+    "answer": "VUVUZELA",
+    "category": "objects",
+    "categoryLabel": "Objects & Equipment",
+    "explanation": "A long plastic horn blown by soccer fans in South Africa. The loud drone became famous worldwide during the 2010 FIFA World Cup.",
+    "tileGroups": [
+      "VUVU",
+      "ZE",
+      "LA"
+    ],
+    "synonyms": [
+      "stadium horn",
+      "plastic horn",
+      "soccer horn"
+    ],
+    "wordOriginNote": "From Zulu vuvuzela, a horn used to make a noisy buzz.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-17",
+    "relatedClues": [
+      "trattoria-appetizer-7-little-words",
+      "percussion-caps-7-little-words",
+      "made-aware-of-with-to-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-18",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-122",
+    "slug": "percussion-caps-7-little-words",
+    "clue": "Percussion caps",
+    "answer": "DETONATORS",
+    "category": "objects",
+    "categoryLabel": "Objects & Equipment",
+    "explanation": "Small explosive primers that set off a larger charge. In older firearms, percussion caps were the detonators that fired the powder.",
+    "tileGroups": [
+      "DETO",
+      "NAT",
+      "ORS"
+    ],
+    "synonyms": [
+      "primers",
+      "blasting caps",
+      "igniters"
+    ],
+    "wordOriginNote": "From detonate + -or; a device that causes an explosion.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-17",
+    "relatedClues": [
+      "made-aware-of-with-to-7-little-words",
+      "south-african-noisemaker-7-little-words",
+      "trattoria-appetizer-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-18",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-123",
+    "slug": "trattoria-appetizer-7-little-words",
+    "clue": "Trattoria appetizer",
+    "answer": "ANTIPASTO",
+    "category": "food-cooking",
+    "categoryLabel": "Food & Cooking",
+    "explanation": "A traditional Italian starter served before the pasta. A trattoria is a casual Italian restaurant, so the appetizer is antipasto.",
+    "tileGroups": [
+      "ANT",
+      "IP",
+      "ASTO"
+    ],
+    "synonyms": [
+      "Italian starter",
+      "hors d'oeuvre",
+      "first course"
+    ],
+    "wordOriginNote": "From Italian anti- + pasto, “before the meal.”",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-17",
+    "relatedClues": [
+      "trattoria-7-little-words",
+      "south-african-noisemaker-7-little-words",
+      "percussion-caps-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-18",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-124",
+    "slug": "trattoria-7-little-words",
+    "clue": "Trattoria",
+    "answer": "ANTIPASTO",
+    "category": "food-cooking",
+    "categoryLabel": "Food & Cooking",
+    "explanation": "A trattoria is an Italian restaurant. The December 17, 2026 7 Little Words clue was “Trattoria appetizer,” and the 9-letter answer is ANTIPASTO.",
+    "tileGroups": [
+      "ANT",
+      "IP",
+      "ASTO"
+    ],
+    "synonyms": [
+      "Italian restaurant",
+      "osteria",
+      "eatery"
+    ],
+    "wordOriginNote": "Italian trattoria, a modest restaurant; the puzzle answer is the appetizer, antipasto.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-17",
+    "relatedClues": [
+      "trattoria-appetizer-7-little-words",
+      "south-african-noisemaker-7-little-words",
+      "percussion-caps-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-18",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-125",
+    "slug": "made-aware-of-with-to-7-little-words",
+    "clue": "Made aware of, with \"to\"",
+    "answer": "SENSITIZED",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Made more aware of or responsive to something. The clue’s “with ‘to’” points to the phrase “sensitized to.”",
+    "tileGroups": [
+      "SE",
+      "NSI",
+      "TIZ",
+      "ED"
+    ],
+    "synonyms": [
+      "alerted",
+      "awakened",
+      "made responsive"
+    ],
+    "wordOriginNote": "From sensitive + -ize; past participle sensitized.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-17",
+    "relatedClues": [
+      "percussion-caps-7-little-words",
+      "south-african-noisemaker-7-little-words",
+      "trattoria-appetizer-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-18",
     "indexable": true,
     "ambiguityLevel": "single",
     "alternateAnswers": []

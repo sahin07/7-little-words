@@ -158,7 +158,7 @@ export default async function BlogPostPage({
       <Breadcrumbs items={breadcrumbItems} />
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mt-2">
-        <div className="lg:col-span-8 space-y-8 order-2 lg:order-1">
+        <div className="lg:col-span-8 space-y-8">
           <article
             className="bg-[#FFFDF7] border border-[#D4D1C4] rounded-2xl sheet-shadow overflow-hidden"
             itemScope
@@ -366,7 +366,7 @@ export default async function BlogPostPage({
           <AnswersInterlinkStrip currentPath={pathname} />
         </div>
 
-        <div className="lg:col-span-4 order-1 lg:order-2 lg:sticky lg:top-24 space-y-4">
+        <div className="lg:col-span-4 lg:sticky lg:top-24 space-y-4">
           <BlogTableOfContents items={toc} variant="sidebar" />
           <BlogRelatedSidebar posts={related} />
           <AnswersStickyRail {...rail} />

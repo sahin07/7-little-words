@@ -3,6 +3,8 @@ import { ArrowLeft, ArrowRight } from 'lucide-react';
 import AnswersHubBreakdown from '@/components/AnswersHubBreakdown';
 import AnswersHubCountdown from '@/components/AnswersHubCountdown';
 import AnswersHubInteractive from '@/components/AnswersHubInteractive';
+import ArchiveDateGroup from '@/components/ArchiveDateGroup';
+import ExtrasGameCards from '@/components/ExtrasGameCards';
 import AnswersInterlinkStrip from '@/components/AnswersInterlinkStrip';
 import AnswersStickyRail from '@/components/AnswersStickyRail';
 import Breadcrumbs from '@/components/Breadcrumbs';
@@ -25,6 +27,8 @@ import {
   getDistinctLetterCounts,
   getTodayPuzzle,
 } from '@/lib/data';
+import { getArchiveDateGroups } from '@/lib/archive-list';
+import { EXTRAS_HUB_PATH, getLatestExtrasByGame } from '@/lib/extras';
 import {
   articleJsonLd,
   buildPageMetadata,
@@ -36,6 +40,7 @@ const PAGE_PATH = '/7-little-words-answers-today';
 
 const POPULAR_SEARCHES = [
   { label: '7 Little Words answers today', href: '/7-little-words-answers-today' },
+  { label: 'Bonus game answers', href: '/7-little-words-bonus-answers' },
   { label: '7 Little Words answers yesterday', href: '/answers' },
   { label: 'Individual clue answers', href: '/clue-finder' },
   { label: 'Difficult 7 Little Words clues', href: '/clue-finder' },
@@ -76,6 +81,8 @@ export default function SevenLittleWordsAnswersTodayPage() {
   const categories = getAllCategories();
   const letterCounts = getDistinctLetterCounts();
   const todayClues = getCluesForPuzzle(today);
+  const extraRows = getLatestExtrasByGame();
+  const latestDayList = getArchiveDateGroups()[0];
   const nextResetIso = getNextAnswersHubResetIso();
   const updatedLabel = formatPuzzleUpdatedLabel(today);
   const hubFaqs = ANSWERS_HUB_FAQS.map((item) => ({ ...item }));
@@ -143,8 +150,44 @@ export default function SevenLittleWordsAnswersTodayPage() {
       )}
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        <div className="lg:col-span-8 order-2 lg:order-1 space-y-12">
+        <div className="lg:col-span-8 space-y-12">
       <AnswersHubInteractive puzzleSets={puzzleSets} todayDate={today.date} />
+
+      {latestDayList && (
+        <section id="latest-day-list" className="scroll-mt-24">
+          <ArchiveDateGroup group={latestDayList} />
+          <p className="mt-3">
+            <Link
+              href="/answers"
+              className="inline-flex items-center gap-1 text-[15px] font-semibold text-[#176B4D] hover:underline"
+            >
+              More
+              <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
+          </p>
+        </section>
+      )}
+
+      <section id="bonus-answers" className="scroll-mt-24">
+        <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <h2 className="font-editorial text-[28px] sm:text-[32px] font-bold tracking-tight text-[#14201A]">
+              Today&apos;s bonus game answers
+            </h2>
+            <p className="mt-1.5 text-[15px] text-[#515F57]">
+              Monkey Wrench, Hootle, Red Herring, and Tiny Little Crosswords for
+              the same date as this hub.
+            </p>
+          </div>
+          <Link
+            href={EXTRAS_HUB_PATH}
+            className="text-[14px] font-semibold text-[#176B4D] hover:underline"
+          >
+            Bonus hub →
+          </Link>
+        </div>
+        <ExtrasGameCards rows={extraRows} />
+      </section>
 
       {/* Section 3 · Clue lookup */}
       <section id="clue-lookup" className="scroll-mt-24">
@@ -350,7 +393,7 @@ export default function SevenLittleWordsAnswersTodayPage() {
       </nav>
         </div>
 
-        <div className="lg:col-span-4 order-1 lg:order-2 lg:sticky lg:top-24">
+        <div className="lg:col-span-4 lg:sticky lg:top-24">
           <AnswersStickyRail {...rail} />
         </div>
       </div>

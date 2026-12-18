@@ -13,6 +13,7 @@ const FOOTER_COLUMNS = [
       { label: 'Classroom', href: '/play/classroom-word-puzzles' },
       { label: 'District Quiz', href: '/play/district-quiz' },
       { label: "Today's Answers", href: '/7-little-words-answers-today' },
+      { label: 'Bonus Answers', href: '/7-little-words-bonus-answers' },
       { label: 'Previous Answers', href: '/answers' },
     ],
   },
@@ -20,6 +21,13 @@ const FOOTER_COLUMNS = [
     title: 'Find Answers',
     links: [
       { label: 'Clue Finder', href: '/clue-finder' },
+      { label: 'Monkey Wrench', href: '/7-little-words-monkey-wrench-answers' },
+      { label: 'Hootle', href: '/7-little-words-hootle-answers' },
+      { label: 'Red Herring', href: '/7-little-words-red-herring-answers' },
+      {
+        label: 'Tiny Little Crosswords',
+        href: '/7-little-words-tiny-little-crosswords-answers',
+      },
       { label: 'Popular Clues', href: '/#popular-clues' },
       { label: 'Categories', href: '/categories' },
       { label: 'Word Helper', href: '/word-helper' },

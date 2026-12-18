@@ -113,7 +113,7 @@ export default async function ClueDetailPage({
       <Breadcrumbs items={breadcrumbItems} />
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        <div className="lg:col-span-8 space-y-6 order-2 lg:order-1">
+        <div className="lg:col-span-8 space-y-6">
           <article className="bg-[#FFFDF7] border border-[#D4D1C4] rounded-2xl sheet-shadow overflow-hidden">
             <div className="px-6 sm:px-10 py-8 bg-[#103F2E] text-white border-b-4 border-[#F4C44E]">
               <p className="text-[13px] text-[#CFE6DA]">
@@ -380,7 +380,7 @@ export default async function ClueDetailPage({
           <AnswersInterlinkStrip currentPath={`/clues/${clue.slug}`} />
         </div>
 
-        <div className="lg:col-span-4 order-1 lg:order-2 lg:sticky lg:top-24">
+        <div className="lg:col-span-4 lg:sticky lg:top-24">
           <AnswersStickyRail {...rail} />
         </div>
       </div>

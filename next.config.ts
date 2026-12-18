@@ -193,6 +193,56 @@ const nextConfig: NextConfig = {
         destination: '/clues/take-off-the-stove-too-soon-7-little-words/',
         permanent: true,
       },
+      {
+        source: '/clues/south-african-noisemaker',
+        destination: '/clues/south-african-noisemaker-7-little-words',
+        permanent: true,
+      },
+      {
+        source: '/clues/south-african-noisemaker/',
+        destination: '/clues/south-african-noisemaker-7-little-words/',
+        permanent: true,
+      },
+      {
+        source: '/clues/percussion-caps',
+        destination: '/clues/percussion-caps-7-little-words',
+        permanent: true,
+      },
+      {
+        source: '/clues/percussion-caps/',
+        destination: '/clues/percussion-caps-7-little-words/',
+        permanent: true,
+      },
+      {
+        source: '/clues/trattoria-appetizer',
+        destination: '/clues/trattoria-appetizer-7-little-words',
+        permanent: true,
+      },
+      {
+        source: '/clues/trattoria-appetizer/',
+        destination: '/clues/trattoria-appetizer-7-little-words/',
+        permanent: true,
+      },
+      {
+        source: '/clues/trattoria',
+        destination: '/clues/trattoria-7-little-words',
+        permanent: true,
+      },
+      {
+        source: '/clues/trattoria/',
+        destination: '/clues/trattoria-7-little-words/',
+        permanent: true,
+      },
+      {
+        source: '/clues/made-aware-of-with-to',
+        destination: '/clues/made-aware-of-with-to-7-little-words',
+        permanent: true,
+      },
+      {
+        source: '/clues/made-aware-of-with-to/',
+        destination: '/clues/made-aware-of-with-to-7-little-words/',
+        permanent: true,
+      },
     ];
   },
   // Allow access to remote image placeholder.

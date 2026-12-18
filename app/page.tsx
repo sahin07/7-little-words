@@ -27,6 +27,7 @@ import HeroTilePuzzle from '@/components/HeroTilePuzzle';
 import QuickClueBox from '@/components/QuickClueBox';
 import PuzzleModeCards from '@/components/PuzzleModeCards';
 import TodayPuzzlePreview from '@/components/TodayPuzzlePreview';
+import ExtrasGameCards from '@/components/ExtrasGameCards';
 import ClueFinderWidget from '@/components/ClueFinderWidget';
 import PopularClueCard from '@/components/PopularClueCard';
 import ArchiveMiniCalendar from '@/components/ArchiveMiniCalendar';
@@ -48,6 +49,7 @@ import {
   getFeaturedClues,
   getTodayPuzzle,
 } from '@/lib/data';
+import { EXTRAS_HUB_PATH, getLatestExtrasByGame } from '@/lib/extras';
 import {
   breadcrumbJsonLd,
   buildPageMetadata,
@@ -198,6 +200,7 @@ export default function HomePage() {
   const allPuzzles = getAllDailyPuzzles();
   const todayPuzzle = getTodayPuzzle();
   const todayClues = getCluesForPuzzle(todayPuzzle);
+  const extraRows = getLatestExtrasByGame();
   const { previous: prevPuzzle, next: nextPuzzle } = getAdjacentPuzzles(todayPuzzle.slug);
   const archiveMonths = getArchiveMonths();
   const faqs = getAllFaqs();
@@ -232,6 +235,7 @@ export default function HomePage() {
   const homeBreadcrumbs = [{ name: 'Home', path: '/' }];
   const hubLinks = [
     { name: 'Answers Today', path: '/7-little-words-answers-today' },
+    { name: 'Bonus Answers', path: EXTRAS_HUB_PATH },
     { name: 'Answers Archive', path: '/answers' },
     { name: 'Clue Finder', path: '/clue-finder' },
     { name: 'Word Helper', path: '/word-helper' },
@@ -316,6 +320,13 @@ export default function HomePage() {
                   Puzzle Archive
                 </Link>
                 <Link
+                  href={EXTRAS_HUB_PATH}
+                  className="inline-flex items-center gap-1.5 hover:text-[#176B4D] underline decoration-[#BBDAC8] underline-offset-4 whitespace-nowrap"
+                >
+                  <LayoutGrid className="w-4 h-4 text-[#176B4D]" aria-hidden="true" />
+                  Bonus Answers
+                </Link>
+                <Link
                   href="/play"
                   className="inline-flex items-center gap-1.5 hover:text-[#176B4D] underline decoration-[#F4C44E] underline-offset-4 whitespace-nowrap"
                 >
@@ -394,6 +405,29 @@ export default function HomePage() {
             </div>
           </div>
         </div>
+      </section>
+
+      {/* 01b1. Daily bonus games: Monkey Wrench, Hootle, Red Herring, Tiny Crosswords */}
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 pt-10 sm:pt-12">
+        <div className="mb-5 flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+          <div>
+            <h2 className="font-editorial text-[26px] sm:text-[34px] font-bold tracking-tight text-[#14201A]">
+              Today&apos;s Bonus Answers
+            </h2>
+            <p className="mt-1 text-[15px] text-[#515F57] max-w-[60ch]">
+              Monkey Wrench, Hootle, Red Herring, and Tiny Little Crosswords —
+              the extra daily games beside the main 7 Little Words sheet.
+            </p>
+          </div>
+          <Link
+            href={EXTRAS_HUB_PATH}
+            className="inline-flex items-center gap-1.5 text-[14px] font-semibold text-[#103F2E] hover:underline whitespace-nowrap shrink-0"
+          >
+            All bonus answers
+            <ArrowRight className="w-4 h-4" aria-hidden="true" />
+          </Link>
+        </div>
+        <ExtrasGameCards rows={extraRows} />
       </section>
 
       {/* 01b2. Today's Word Puzzles Hub Preview (multi-mode category launcher) */}
@@ -625,7 +659,7 @@ export default function HomePage() {
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          <div className="lg:col-span-8 order-2 lg:order-1">
+          <div className="lg:col-span-8">
             <TodayPuzzlePreview
               puzzle={todayPuzzle}
               clues={todayClues}
@@ -633,7 +667,7 @@ export default function HomePage() {
               nextSlug={nextPuzzle?.slug ?? null}
             />
           </div>
-          <div className="lg:col-span-4 order-1 lg:order-2 lg:sticky lg:top-24">
+          <div className="lg:col-span-4 lg:sticky lg:top-24">
             <AnswersStickyRail {...answersRail} />
           </div>
         </div>

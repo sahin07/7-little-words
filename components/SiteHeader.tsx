@@ -22,6 +22,7 @@ const NAV_LINKS = [
   { href: '/', label: 'Home' },
   { href: '/play', label: 'Puzzles' },
   { href: '/7-little-words-answers-today', label: "Today's Answers" },
+  { href: '/7-little-words-bonus-answers', label: 'Bonus' },
   { href: '/clue-finder', label: 'Clue Finder' },
   { href: '/answers', label: 'Archive' },
   { href: '/categories', label: 'Categories' },

@@ -1,0 +1,242 @@
+[
+  {
+    "game": "monkey-wrench",
+    "slug": "december-18-2026",
+    "date": "2026-12-18",
+    "displayDate": "Friday, December 18, 2026",
+    "verificationStatus": "verified",
+    "summary": "Verified Monkey Wrench answers for Friday, December 18, 2026: four groups covering continents, famous doctors, women’s hairstyles, and words that come before Key.",
+    "lastVerifiedAt": "2026-12-18T12:00:00.000Z",
+    "groups": [
+      {
+        "title": "Continents",
+        "kind": "category",
+        "answers": ["AUSTRALIA", "EUROPE", "SOUTH AMERICA"]
+      },
+      {
+        "title": "Famous Doctors",
+        "kind": "category",
+        "answers": ["HIPPOCRATES", "JONAS SALK", "LOUIS PASTEUR"]
+      },
+      {
+        "title": "Women’s Hairstyles",
+        "kind": "category",
+        "answers": ["BEEHIVE", "PAGEBOY", "PIXIE"]
+      },
+      {
+        "title": "— Key",
+        "kind": "pattern",
+        "answers": ["FUNCTION", "IGNITION", "SHIFT"]
+      }
+    ],
+    "notes": [
+      {
+        "answer": "AUSTRALIA",
+        "note": "The continent and country that sits between the Indian and Pacific oceans."
+      },
+      {
+        "answer": "EUROPE",
+        "note": "The continent west of Asia, home to dozens of countries from Portugal to the Urals."
+      },
+      {
+        "answer": "SOUTH AMERICA",
+        "note": "The southern half of the Americas, stretching from Colombia to Chile and Argentina."
+      },
+      {
+        "answer": "HIPPOCRATES",
+        "note": "The ancient Greek physician whose name is tied to a traditional medical-ethics pledge."
+      },
+      {
+        "answer": "JONAS SALK",
+        "note": "The American researcher who developed an early successful polio vaccine in the 1950s."
+      },
+      {
+        "answer": "LOUIS PASTEUR",
+        "note": "The French scientist behind germ-theory work; pasteurization takes its name from him."
+      },
+      {
+        "answer": "BEEHIVE",
+        "note": "A tall, rounded updo that rose to fame in the 1960s."
+      },
+      {
+        "answer": "PAGEBOY",
+        "note": "A chin-length cut, often with bangs and ends that turn under."
+      },
+      {
+        "answer": "PIXIE",
+        "note": "A very short women’s haircut, cropped close at the back and sides."
+      },
+      {
+        "answer": "FUNCTION",
+        "note": "Pairs with Key as in function key, the F-row on a computer keyboard."
+      },
+      {
+        "answer": "IGNITION",
+        "note": "Pairs with Key as in ignition key, the key that starts a vehicle."
+      },
+      {
+        "answer": "SHIFT",
+        "note": "Pairs with Key as in Shift key, used for capitals and alternate characters."
+      }
+    ]
+  },
+  {
+    "game": "hootle",
+    "slug": "december-18-2026",
+    "date": "2026-12-18",
+    "displayDate": "Friday, December 18, 2026",
+    "verificationStatus": "verified",
+    "summary": "Verified Hootle answer for Friday, December 18, 2026: the five-letter daily word VEGAN.",
+    "lastVerifiedAt": "2026-12-18T12:00:00.000Z",
+    "answer": "VEGAN",
+    "notes": [
+      {
+        "answer": "VEGAN",
+        "note": "A person who avoids animal products in food, and often in clothing and other goods. The word is also used for meals and products made without animal ingredients."
+      }
+    ]
+  },
+  {
+    "game": "red-herring",
+    "slug": "december-18-2026",
+    "date": "2026-12-18",
+    "displayDate": "Friday, December 18, 2026",
+    "verificationStatus": "verified",
+    "summary": "Verified Red Herring answers for Friday, December 18, 2026: horse-film endings, woven fabrics, grassy expanses, and four decoy words.",
+    "lastVerifiedAt": "2026-12-18T12:00:00.000Z",
+    "groups": [
+      {
+        "title": "Last Word in Horse Films",
+        "kind": "category",
+        "answers": ["FLICKA", "STALLION", "BEAUTY", "VELVET"]
+      },
+      {
+        "title": "Woven Fabrics",
+        "kind": "category",
+        "answers": ["DENIM", "CALICO", "LAWN", "BUCKRAM"]
+      },
+      {
+        "title": "Grassy Expanses",
+        "kind": "category",
+        "answers": ["FIELD", "SWARD", "PLAIN", "GLADE"]
+      },
+      {
+        "title": "Red Herring",
+        "kind": "decoy",
+        "answers": ["TORTOISESHELL", "TUXEDO", "BASIC", "AUSTERE"]
+      }
+    ],
+    "notes": [
+      {
+        "answer": "FLICKA",
+        "note": "Closes the title My Friend Flicka."
+      },
+      {
+        "answer": "STALLION",
+        "note": "Closes the title The Black Stallion."
+      },
+      {
+        "answer": "BEAUTY",
+        "note": "Closes the title Black Beauty."
+      },
+      {
+        "answer": "VELVET",
+        "note": "Closes National Velvet. It also names a fabric, which is why it can look like a woven-cloth answer."
+      },
+      {
+        "answer": "DENIM",
+        "note": "A sturdy cotton twill used for jeans and workwear."
+      },
+      {
+        "answer": "CALICO",
+        "note": "A printed cotton cloth, often with a small floral pattern."
+      },
+      {
+        "answer": "LAWN",
+        "note": "Here it is a fine, lightweight woven fabric, not a patch of grass."
+      },
+      {
+        "answer": "BUCKRAM",
+        "note": "A stiff cloth used in bookbinding and to hold garment shape."
+      },
+      {
+        "answer": "FIELD",
+        "note": "An open stretch of grass or crops."
+      },
+      {
+        "answer": "SWARD",
+        "note": "An older word for turf or a grassy surface."
+      },
+      {
+        "answer": "PLAIN",
+        "note": "A broad, mostly flat grassy landscape."
+      },
+      {
+        "answer": "GLADE",
+        "note": "An open grassy clearing inside a wood."
+      },
+      {
+        "answer": "TORTOISESHELL",
+        "note": "A decoy. It can suggest a cat coat or a glasses frame, but it belongs to none of the three groups."
+      },
+      {
+        "answer": "TUXEDO",
+        "note": "A decoy. Formalwear, not a horse-film ending, woven fabric in this set, or a grassy expanse."
+      },
+      {
+        "answer": "BASIC",
+        "note": "A decoy that fits none of the three solved categories."
+      },
+      {
+        "answer": "AUSTERE",
+        "note": "A decoy that fits none of the three solved categories."
+      }
+    ]
+  },
+  {
+    "game": "tiny-little-crosswords",
+    "slug": "december-18-2026",
+    "date": "2026-12-18",
+    "displayDate": "Friday, December 18, 2026",
+    "verificationStatus": "verified",
+    "summary": "Verified Tiny Little Crosswords answers for Friday, December 18, 2026. Theme: Do you have an H or not? Across ECHO and WHISPER; down KHAKI and RHYME.",
+    "lastVerifiedAt": "2026-12-18T12:00:00.000Z",
+    "theme": "Do you have an H or not?",
+    "words": ["ECHO", "WHISPER", "KHAKI", "RHYME"],
+    "crossword": {
+      "rows": 5,
+      "cols": 7,
+      "grid": [
+        [null, null, "K", null, null, "R", null],
+        ["E", "C", "H", "O", null, "H", null],
+        [null, null, "A", null, null, "Y", null],
+        [null, null, "K", null, null, "M", null],
+        ["W", "H", "I", "S", "P", "E", "R"]
+      ],
+      "entries": [
+        { "number": 1, "direction": "down", "answer": "KHAKI" },
+        { "number": 2, "direction": "down", "answer": "RHYME" },
+        { "number": 3, "direction": "across", "answer": "ECHO" },
+        { "number": 4, "direction": "across", "answer": "WHISPER" }
+      ]
+    },
+    "notes": [
+      {
+        "answer": "ECHO",
+        "note": "A reflected sound. The H after C is silent, which is why the theme asks whether the word has an H."
+      },
+      {
+        "answer": "WHISPER",
+        "note": "To speak very softly. The opening WH hides an H that many speakers barely voice."
+      },
+      {
+        "answer": "KHAKI",
+        "note": "A dull tan cloth or color. The H after K is easy to skip when spelling."
+      },
+      {
+        "answer": "RHYME",
+        "note": "Matching end sounds, as in cat and hat. The silent H after R is the spelling trap."
+      }
+    ]
+  }
+]

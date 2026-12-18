@@ -601,6 +601,92 @@
       "meaning": "দ্বীপপুঞ্জ"
     }
   ],
+  "ASSOCIATION": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "asociación"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "association"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Vereinigung / Assoziation"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "संघ / संगठन"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "associação"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "associazione"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "協会 / 団体"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "协会 / 联合"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "جمعية / رابطة"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "ассоциация / объединение"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "협회 / 연합"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "vereniging / associatie"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "dernek / birlik"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "সমিতি / সংঘ"
+    }
+  ],
   "ASTROLABE": [
     {
       "code": "es",
@@ -3267,6 +3353,92 @@
       "meaning": "গ্রীষ্মনিদ্রায় যাওয়া"
     }
   ],
+  "EUPHEMISMS": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "eufemismos"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "euphémismes"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Euphemismen"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "सुशब्द / व्यंजनात्मक शब्द"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "eufemismos"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "eufemismi"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "婉曲表現"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "委婉语"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "تعبيرات ملطفة"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "эвфемизмы"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "완곡어법"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "eufemismen"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "örtmece ifadeler"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "মসৃণ শব্দ / উফেমিজম"
+    }
+  ],
   "FELIPE": [
     {
       "code": "es",
@@ -4557,6 +4729,92 @@
       "meaning": "দ্বিধাগ্রস্ত"
     }
   ],
+  "HISTRIONICS": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "histrionismo / teatralidad"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "histrionisme / théâtralité"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Schauspielerei / Theatralik"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "नाटकीयता / अतिनाट्य"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "histrionismo / teatralidade"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "istrionismo / teatralità"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "芝居がかった態度"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "夸张做作 / 戏剧化表现"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "تمثيل مبالغ / تهويل"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "театральность / истерика"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "연극적인 태도"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "histrioniek / theatraliteit"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "gösterişli tavır / histriyonik"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "নাটকীয় আচরণ"
+    }
+  ],
   "HULLABALOO": [
     {
       "code": "es",
@@ -5503,6 +5761,92 @@
       "meaning": "লিমারিক (কবিতা)"
     }
   ],
+  "MANTA": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "manta (raya)"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "raie manta"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Mantarochen"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "मंटा रे"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "manta / raia-manta"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "manta"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "マンタ"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "蝠鲼"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "سمكة المانتا"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "манта"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "쥐가오리 / 만타"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "manta / duivelsrog"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "manta vatozu"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "মান্টা রে"
+    }
+  ],
   "MATHEMATICS": [
     {
       "code": "es",
@@ -6189,6 +6533,92 @@
       "language": "Bengali",
       "nativeName": "বাংলা",
       "meaning": "উদাসীন / নিস্পৃহ"
+    }
+  ],
+  "NONSENSICAL": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "absurdo / sin sentido"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "absurde / dénué de sens"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "unsinnig / absurd"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "बेतुका / निरर्थक"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "absurdo / sem sentido"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "assurdo / privo di senso"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "ばかげた / 無意味な"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "荒谬的 / 无意义的"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "سخيف / بلا معنى"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "бессмысленный / абсурдный"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "터무니없는 / 무의미한"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "onzinnig / absurd"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "saçma / anlamsız"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "অযৌক্তিক / অর্থহীন"
     }
   ],
   "NOTABILITY": [
@@ -7825,6 +8255,92 @@
       "meaning": "ভেজা / সিক্ত"
     }
   ],
+  "SOAPSTONE": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "esteatita / piedra jabón"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "stéatite / pierre à savon"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Speckstein"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "साबुन पत्थर / स्टीटाइट"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "esteatita / pedra-sabão"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "steatite / pietra saponaria"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "滑石 / ソープストーン"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "皂石"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "حجر الصابون"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "мыльный камень / стеатит"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "활석 / 솝스톤"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "speksteen"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "sabuntaşı"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "সাবান পাথর"
+    }
+  ],
   "SPEAKER": [
     {
       "code": "es",
@@ -8597,6 +9113,92 @@
       "language": "Bengali",
       "nativeName": "বাংলা",
       "meaning": "টার্সিয়ার"
+    }
+  ],
+  "TOWING": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "remolcando / remolque"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "remorquage / en train de remorquer"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "abschleppen / Abschleppen"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "खींचना / टो करना"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "rebocando / reboque"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "traino / rimorchio"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "けん引している"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "拖曳 / 牵引"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "قطر / سحب مركبة"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "буксировка"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "견인하는"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "slepen / wegslepen"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "çekme / yedekte çekmek"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "টো করা / টেনে নেওয়া"
     }
   ],
   "TRANQUIL": [
@@ -9629,6 +10231,350 @@
       "language": "Bengali",
       "nativeName": "বাংলা",
       "meaning": "জাইগোট / নিষিক্ত ডিম্বাণু"
+    }
+  ],
+  "VUVUZELA": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "vuvuzela (trompeta sudafricana)"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "vuvuzela (corne sud-africaine)"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Vuvuzela (südafrikanisches Horn)"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "वुवुज़ेला (दक्षिण अफ्रीकी सींग)"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "vuvuzela (corneta sul-africana)"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "vuvuzela (tromba sudafricana)"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "ブブゼラ（南アフリカの角笛）"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "呜呜祖拉（南非喇叭）"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "فوفوزيلا (بوق جنوب أفريقي)"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "вувузела (южноафриканский рожок)"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "부부젤라 (남아프리카 나팔)"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "vuvuzela (Zuid-Afrikaanse toeter)"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "vuvuzela (Güney Afrika borusu)"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "ভুভুজেলা (দক্ষিণ আফ্রিকার শিঙা)"
+    }
+  ],
+  "DETONATORS": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "detonadores"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "détonateurs"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Zünder / Detonatoren"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "डेटोनेटर / विस्फोटक प्राइमर"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "detonadores"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "detonatori"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "起爆装置 / デトネーター"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "引爆器"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "مفجرات"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "детонаторы"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "기폭 장치"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "ontstekers / detonators"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "funye / patlatıcı"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "ডেটোনেটর"
+    }
+  ],
+  "ANTIPASTO": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "antipasto / aperitivo italiano"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "antipasto (entrée italienne)"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Antipasto / italienische Vorspeise"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "एंटीपास्टो (इतालवी स्टार्टर)"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "antipasto (entrada italiana)"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "antipasto"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "アンティパスト（イタリアの前菜）"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "意大利开胃菜"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "مقبلات إيطالية (أنتيباستو)"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "антипасто (итальянская закуска)"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "안티파스토 (이탈리아 전채)"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "antipasto (Italiaans voorgerecht)"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "antipasto (İtalyan başlangıç)"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "অ্যান্টিপাস্তো (ইতালীয় স্টার্টার)"
+    }
+  ],
+  "SENSITIZED": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "sensibilizado"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "sensibilisé"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "sensibilisiert"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "संवेदनशील बनाया गया / जागरूक किया गया"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "sensibilizado"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "sensibilizzato"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "敏感になった / 気づかされた"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "被敏化的 / 被提高意识的"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "مُحسَّس / جُعل واعياً"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "сенсибилизированный"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "민감해진"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "gesensibiliseerd"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "duyarlı hale getirilmiş"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "সংবেদনশীল করা হয়েছে"
     }
   ]
 }

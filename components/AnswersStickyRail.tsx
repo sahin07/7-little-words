@@ -43,6 +43,12 @@ export default function AnswersStickyRail({
             />
           )}
           <RailLink href="/answers" label="Full archive" icon={CalendarDays} />
+          <RailLink
+            href="/7-little-words-bonus-answers"
+            label="Bonus answers"
+            hint="4 games"
+            icon={Sparkles}
+          />
           <RailLink href="/clue-finder" label="Clue Finder" icon={Search} />
           <RailLink
             href="/word-helper"

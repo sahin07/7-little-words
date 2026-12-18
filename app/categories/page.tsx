@@ -64,7 +64,7 @@ export default function CategoriesIndexPage() {
       />
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        <div className="lg:col-span-8 space-y-6 order-2 lg:order-1">
+        <div className="lg:col-span-8 space-y-6">
           <div>
             <h2 className="font-editorial text-[24px] sm:text-[28px] font-bold tracking-tight text-[#14201A]">
               Browse by topic
@@ -125,7 +125,7 @@ export default function CategoriesIndexPage() {
           <AnswersInterlinkStrip currentPath="/categories" />
         </div>
 
-        <div className="lg:col-span-4 order-1 lg:order-2 lg:sticky lg:top-24">
+        <div className="lg:col-span-4 lg:sticky lg:top-24">
           <AnswersStickyRail {...rail} />
         </div>
       </div>

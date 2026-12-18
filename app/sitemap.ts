@@ -8,6 +8,13 @@ import {
 } from '@/lib/data';
 import { buildCanonical } from '@/lib/seo';
 import { PLAY_MODES } from '@/lib/play-modes';
+import {
+  EXTRA_GAMES,
+  EXTRAS_HUB_PATH,
+  extraDatePath,
+  getAllExtraPuzzles,
+  getLatestExtrasDate,
+} from '@/lib/extras';
 
 function parseIsoDate(dateStr?: string | null): Date | undefined {
   if (!dateStr) return undefined;
@@ -31,9 +38,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const latestPuzzleDate = getLatestDate(puzzles.map((p) => p.date));
   const latestClueDate = getLatestDate(clues.map((c) => c.addedDate));
+  const extraPuzzles = getAllExtraPuzzles();
+  const latestExtraDate = getLatestDate([getLatestExtrasDate()]);
   const siteLastModified = getLatestDate([
     latestPuzzleDate?.toISOString().slice(0, 10),
     latestClueDate?.toISOString().slice(0, 10),
+    latestExtraDate?.toISOString().slice(0, 10),
   ]);
 
   const staticPaths: Array<{
@@ -54,6 +64,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: latestPuzzleDate,
       changeFrequency: 'daily',
       priority: 0.95,
+    },
+    {
+      path: EXTRAS_HUB_PATH,
+      lastModified: latestExtraDate,
+      changeFrequency: 'daily',
+      priority: 0.9,
     },
     {
       path: '/clue-finder',
@@ -141,6 +157,29 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: buildCanonical(`/clues/${clue.slug}`),
       ...(lastModified ? { lastModified } : {}),
       changeFrequency: 'monthly',
+      priority: 0.8,
+    });
+  }
+
+  for (const game of EXTRA_GAMES) {
+    entries.push({
+      url: buildCanonical(game.path),
+      ...(latestExtraDate ? { lastModified: latestExtraDate } : {}),
+      changeFrequency: 'daily',
+      priority: 0.88,
+    });
+  }
+
+  for (const puzzle of extraPuzzles) {
+    const game = EXTRA_GAMES.find((item) => item.id === puzzle.game);
+    if (!game) continue;
+    const lastModified =
+      parseIsoDate(puzzle.lastVerifiedAt?.slice(0, 10)) ??
+      parseIsoDate(puzzle.date);
+    entries.push({
+      url: buildCanonical(extraDatePath(game, puzzle.slug)),
+      ...(lastModified ? { lastModified } : {}),
+      changeFrequency: 'weekly',
       priority: 0.8,
     });
   }

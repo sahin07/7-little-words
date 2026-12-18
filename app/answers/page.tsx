@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import ArchiveDateGroup from '@/components/ArchiveDateGroup';
 import ArchiveDateLookup from '@/components/ArchiveDateLookup';
 import ArchiveDayTeaser from '@/components/ArchiveDayTeaser';
 import ArchiveMiniCalendar from '@/components/ArchiveMiniCalendar';
@@ -8,6 +9,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import JsonLd from '@/components/JsonLd';
 import PageMasthead from '@/components/PageMasthead';
 import { getAnswersRailData } from '@/lib/answers-hub';
+import { getArchiveDateGroups } from '@/lib/archive-list';
 import {
   getAllDailyPuzzles,
   getArchiveMonths,
@@ -26,6 +28,7 @@ export const metadata = buildPageMetadata({
 
 export default function AnswersArchivePage() {
   const puzzles = getAllDailyPuzzles();
+  const dateGroups = getArchiveDateGroups();
   const months = getArchiveMonths();
   const today = getTodayPuzzle();
   const rail = getAnswersRailData();
@@ -69,7 +72,7 @@ export default function AnswersArchivePage() {
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         {/* Main feed — site A style reverse-chronological day teasers */}
-        <div className="lg:col-span-8 space-y-6 order-2 lg:order-1">
+        <div className="lg:col-span-8 space-y-6">
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div>
               <h2 className="font-editorial text-[24px] sm:text-[28px] font-bold tracking-tight text-[#14201A]">
@@ -87,6 +90,10 @@ export default function AnswersArchivePage() {
               Jump to today hub →
             </Link>
           </div>
+
+          {dateGroups.map((group) => (
+            <ArchiveDateGroup key={group.slug} group={group} />
+          ))}
 
           {puzzles.map((puzzle) => (
             <ArchiveDayTeaser
@@ -123,7 +130,7 @@ export default function AnswersArchivePage() {
         </div>
 
         {/* Sticky / keep-browsing column — site B idea */}
-        <div className="lg:col-span-4 space-y-5 order-1 lg:order-2 lg:sticky lg:top-24">
+        <div className="lg:col-span-4 space-y-5 lg:sticky lg:top-24">
           <ArchiveMiniCalendar puzzles={puzzles} activeDate={today.date} />
           <ArchiveDateLookup puzzles={puzzles} />
           <AnswersStickyRail {...rail} />

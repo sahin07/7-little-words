@@ -2,6 +2,7 @@ import Link from 'next/link';
 
 const LINKS = [
   { href: '/7-little-words-answers-today', label: 'Answers today' },
+  { href: '/7-little-words-bonus-answers', label: 'Bonus answers' },
   { href: '/answers', label: 'Archive' },
   { href: '/clue-finder', label: 'Clue Finder' },
   { href: '/categories', label: 'Categories' },
