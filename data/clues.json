@@ -4398,5 +4398,233 @@
     "indexable": true,
     "ambiguityLevel": "single",
     "alternateAnswers": []
+  },
+  {
+    "id": "clue-126",
+    "slug": "in-the-bag-7-little-words",
+    "clue": "In the bag",
+    "answer": "GUARANTEED",
+    "category": "expressions",
+    "categoryLabel": "Everyday Expressions",
+    "explanation": "Certain or assured—what people mean when they say a result is “in the bag.”",
+    "tileGroups": [
+      "GUA",
+      "RAN",
+      "TEED"
+    ],
+    "synonyms": [
+      "assured",
+      "certain",
+      "secured",
+      "promised"
+    ],
+    "wordOriginNote": "From guarantee + -ed; Old French garantie, “a warrant.”",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-19",
+    "relatedClues": [
+      "get-up-and-go-7-little-words",
+      "acme-7-little-words",
+      "brings-to-the-table-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-19",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-127",
+    "slug": "get-up-and-go-7-little-words",
+    "clue": "Get-up-and-go",
+    "answer": "GUMPTION",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Initiative, resourcefulness, and spirited drive—the everyday sense of get-up-and-go.",
+    "tileGroups": [
+      "GUM",
+      "PT",
+      "ION"
+    ],
+    "synonyms": [
+      "initiative",
+      "drive",
+      "spunk",
+      "enterprise"
+    ],
+    "wordOriginNote": "Originally Scots dialect for common sense; later “initiative.”",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-19",
+    "relatedClues": [
+      "in-the-bag-7-little-words",
+      "acme-7-little-words",
+      "brings-to-the-table-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-19",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-128",
+    "slug": "acme-7-little-words",
+    "clue": "Acme",
+    "answer": "PINNACLE",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "The highest point or peak—another word for acme.",
+    "tileGroups": [
+      "PIN",
+      "NA",
+      "CLE"
+    ],
+    "synonyms": [
+      "peak",
+      "summit",
+      "apex",
+      "acme"
+    ],
+    "wordOriginNote": "From Late Latin pinnaculum, “peak” or “gable.”",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-19",
+    "relatedClues": [
+      "in-the-bag-7-little-words",
+      "get-up-and-go-7-little-words",
+      "brings-to-the-table-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-19",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-129",
+    "slug": "brings-to-the-table-7-little-words",
+    "clue": "Brings to the table",
+    "answer": "CONTRIBUTES",
+    "category": "expressions",
+    "categoryLabel": "Everyday Expressions",
+    "explanation": "Adds something useful, such as skill, money, or ideas—what someone “brings to the table.”",
+    "tileGroups": [
+      "CON",
+      "TR",
+      "IBU",
+      "TES"
+    ],
+    "synonyms": [
+      "adds",
+      "provides",
+      "donates",
+      "gives"
+    ],
+    "wordOriginNote": "From Latin contribuere, “to bring together.”",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-19",
+    "relatedClues": [
+      "in-the-bag-7-little-words",
+      "get-up-and-go-7-little-words",
+      "acme-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-19",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-130",
+    "slug": "convincing-7-little-words",
+    "clue": "Convincing",
+    "answer": "COGENT",
+    "category": "vocabulary",
+    "categoryLabel": "Vocabulary & Meanings",
+    "explanation": "Clear, logical, and persuasive—an argument that is convincing.",
+    "tileGroups": [
+      "COG",
+      "ENT"
+    ],
+    "synonyms": [
+      "convincing",
+      "persuasive",
+      "compelling",
+      "sound"
+    ],
+    "wordOriginNote": "From Latin cogere, “to compel.”",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-19",
+    "relatedClues": [
+      "in-the-bag-7-little-words",
+      "get-up-and-go-7-little-words",
+      "acme-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-19",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-131",
+    "slug": "what-a-glacier-leaves-behind-7-little-words",
+    "clue": "What a glacier leaves behind",
+    "answer": "MORAINE",
+    "category": "science-knowledge",
+    "categoryLabel": "Science & Knowledge",
+    "explanation": "A ridge or mound of rock, gravel, and soil that a glacier carries and deposits as it moves or melts.",
+    "tileGroups": [
+      "MOR",
+      "AI",
+      "NE"
+    ],
+    "synonyms": [
+      "glacial ridge",
+      "till ridge",
+      "debris ridge"
+    ],
+    "wordOriginNote": "From French moraine, a Savoy dialect word for earth or debris.",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-19",
+    "relatedClues": [
+      "in-the-bag-7-little-words",
+      "get-up-and-go-7-little-words",
+      "acme-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-19",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
+  },
+  {
+    "id": "clue-132",
+    "slug": "friends-often-with-kin-7-little-words",
+    "clue": "Friends, often with kin",
+    "answer": "KITH",
+    "category": "literature",
+    "categoryLabel": "Literature & Language",
+    "explanation": "Friends and acquaintances. The word survives mainly in the phrase “kith and kin,” meaning friends and family.",
+    "tileGroups": [
+      "KI",
+      "TH"
+    ],
+    "synonyms": [
+      "friends",
+      "acquaintances",
+      "neighbors"
+    ],
+    "wordOriginNote": "From Old English cyththu, “kinship” or “native land.”",
+    "verificationStatus": "verified",
+    "sourcePuzzleDate": "2026-12-19",
+    "relatedClues": [
+      "in-the-bag-7-little-words",
+      "get-up-and-go-7-little-words",
+      "acme-7-little-words"
+    ],
+    "featured": true,
+    "addedDate": "2026-12-19",
+    "indexable": true,
+    "ambiguityLevel": "single",
+    "alternateAnswers": []
   }
 ]

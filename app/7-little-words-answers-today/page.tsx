@@ -14,6 +14,7 @@ import JsonLd from '@/components/JsonLd';
 import PageMasthead from '@/components/PageMasthead';
 import {
   ANSWERS_HUB_FAQS,
+  formatAnswersForTitle,
   formatPuzzleUpdatedLabel,
   getAnswersRailData,
   getNextAnswersHubResetIso,
@@ -60,13 +61,16 @@ const RELATED_LINKS = [
   { label: 'Play 7 Little Words Online', href: '/play/7-little-words' },
 ];
 
-export const metadata = buildPageMetadata({
-  title: '7 Little Words Answers Today – Daily Clues & Archive Hub',
-  description:
-    "Find today's 7 Little Words answers by date and edition number, search individual clues, and browse previous verified puzzle solutions.",
-  pathname: PAGE_PATH,
-  absoluteTitle: true,
-});
+export function generateMetadata() {
+  const today = getTodayPuzzle();
+  const title = formatAnswersForTitle(today.date);
+  return buildPageMetadata({
+    title,
+    description: `Find today's 7 Little Words answers for ${today.displayDate} by date and edition number, search individual clues, and browse previous verified puzzle solutions.`,
+    pathname: PAGE_PATH,
+    absoluteTitle: true,
+  });
+}
 
 export default function SevenLittleWordsAnswersTodayPage() {
   const puzzles = getAllDailyPuzzles();
@@ -87,12 +91,13 @@ export default function SevenLittleWordsAnswersTodayPage() {
   const updatedLabel = formatPuzzleUpdatedLabel(today);
   const hubFaqs = ANSWERS_HUB_FAQS.map((item) => ({ ...item }));
   const rail = getAnswersRailData();
+  const pageTitle = formatAnswersForTitle(today.date);
 
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
       <JsonLd
         data={articleJsonLd({
-          title: `7 Little Words Answers Today — ${today.displayDate} (#${today.puzzleNumber})`,
+          title: pageTitle,
           description: today.summary,
           pathname: PAGE_PATH,
         })}
@@ -100,7 +105,7 @@ export default function SevenLittleWordsAnswersTodayPage() {
       <JsonLd data={faqJsonLd(hubFaqs)} />
       <JsonLd
         data={webPageJsonLd({
-          name: '7 Little Words Answers Today',
+          name: pageTitle,
           description: `Find today's 7 Little Words solutions for ${today.displayDate} (edition #${today.puzzleNumber}).`,
           pathname: PAGE_PATH,
         })}
@@ -129,7 +134,7 @@ export default function SevenLittleWordsAnswersTodayPage() {
             </span>
           </>
         }
-        title="7 Little Words Answers Today"
+        title={pageTitle}
         description={`Find today's 7 Little Words solutions, explore individual clues, and browse previous puzzle answers. Latest sheet: ${today.displayDate} · #${today.puzzleNumber} · ${updatedLabel}.`}
       />
 

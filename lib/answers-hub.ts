@@ -6,6 +6,30 @@ import {
 } from '@/lib/data';
 import type { ClueWithMeta, DailyPuzzleRecord } from '@/lib/types';
 
+const MONTH_SHORT = [
+  'Jan',
+  'Feb',
+  'Mar',
+  'Apr',
+  'May',
+  'Jun',
+  'Jul',
+  'Aug',
+  'Sep',
+  'Oct',
+  'Nov',
+  'Dec',
+] as const;
+
+/** SEO / H1 title: 7 Little Words Answers for 19 Dec 12/19/2026 */
+export function formatAnswersForTitle(isoDate: string): string {
+  const [year, month, day] = isoDate.split('-');
+  const monthIndex = Number(month) - 1;
+  const dayNumber = Number(day);
+  const monthLabel = MONTH_SHORT[monthIndex] ?? month;
+  return `7 Little Words Answers for ${dayNumber} ${monthLabel} ${month}/${day}/${year}`;
+}
+
 /** Shared props for AnswersStickyRail across answers surfaces. */
 export function getAnswersRailData(): {
   today: DailyPuzzleRecord;

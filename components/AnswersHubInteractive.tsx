@@ -5,7 +5,10 @@ import Link from 'next/link';
 import { ArrowRight, Calendar, ChevronDown, Search } from 'lucide-react';
 import DailyAnswerBoard from '@/components/DailyAnswerBoard';
 import DayAnswerOpenList from '@/components/DayAnswerOpenList';
-import { formatPuzzleUpdatedLabel } from '@/lib/answers-hub';
+import {
+  formatAnswersForTitle,
+  formatPuzzleUpdatedLabel,
+} from '@/lib/answers-hub';
 import type { ClueWithMeta, DailyPuzzleRecord } from '@/lib/types';
 
 export interface HubPuzzleSet {
@@ -210,7 +213,7 @@ export default function AnswersHubInteractive({
             </p>
             <h2 className="mt-1 font-editorial text-[28px] sm:text-[32px] font-bold tracking-tight text-[#14201A]">
               {active
-                ? `7 Little Words Answers for ${slashDate(active.puzzle.date)}`
+                ? formatAnswersForTitle(active.puzzle.date)
                 : "Today's 7 Little Words Answers"}
             </h2>
             {active && (

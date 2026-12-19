@@ -343,6 +343,92 @@
       "meaning": "অ্যান্ডারসেন (উপনাম)"
     }
   ],
+  "ANTIPASTO": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "antipasto / aperitivo italiano"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "antipasto (entrée italienne)"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Antipasto / italienische Vorspeise"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "एंटीपास्टो (इतालवी स्टार्टर)"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "antipasto (entrada italiana)"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "antipasto"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "アンティパスト（イタリアの前菜）"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "意大利开胃菜"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "مقبلات إيطالية (أنتيباستو)"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "антипасто (итальянская закуска)"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "안티파스토 (이탈리아 전채)"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "antipasto (Italiaans voorgerecht)"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "antipasto (İtalyan başlangıç)"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "অ্যান্টিপাস্তো (ইতালীয় স্টার্টার)"
+    }
+  ],
   "ANTONYM": [
     {
       "code": "es",
@@ -1891,6 +1977,92 @@
       "meaning": "চিপটিউন (৮-বিট সঙ্গীত)"
     }
   ],
+  "COGENT": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "convincente / persuasivo"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "convaincant / persuasif"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "überzeugend / stichhaltig"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "प्रभावशाली / ठोस"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "convincente / persuasivo"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "convincente / persuasivo"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "説得力のある"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "令人信服的"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "مقنع / دامغ"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "убедительный"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "설득력 있는"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "overtuigend / steekhoudend"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "ikna edici / inandırıcı"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "বিশ্বাসযোগ্য / জোরালো"
+    }
+  ],
   "CONSOMME": [
     {
       "code": "es",
@@ -1975,6 +2147,92 @@
       "language": "Bengali",
       "nativeName": "বাংলা",
       "meaning": "কনসোমে (স্যুপ)"
+    }
+  ],
+  "CONTRIBUTES": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "contribuye / aporta"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "contribue / apporte"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "trägt bei / leistet"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "योगदान देता है"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "contribui / acrescenta"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "contribuisce / apporta"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "貢献する / もたらす"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "贡献 / 带来"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "يساهم / يقدم"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "вносит вклад"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "기여하다 / 보태다"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "draagt bij / levert"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "katkıda bulunur"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "অবদান রাখে"
     }
   ],
   "CORONA": [
@@ -2577,6 +2835,92 @@
       "language": "Bengali",
       "nativeName": "বাংলা",
       "meaning": "ডিরেলর (সাইকেল)"
+    }
+  ],
+  "DETONATORS": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "detonadores"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "détonateurs"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Zünder / Detonatoren"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "डेटोनेटर / विस्फोटक प्राइमर"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "detonadores"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "detonatori"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "起爆装置 / デトネーター"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "引爆器"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "مفجرات"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "детонаторы"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "기폭 장치"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "ontstekers / detonators"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "funye / patlatıcı"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "ডেটোনেটর"
     }
   ],
   "DISCUSSING": [
@@ -4385,6 +4729,178 @@
       "meaning": "গুয়ারালডি"
     }
   ],
+  "GUARANTEED": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "garantizado / asegurado"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "garanti / assuré"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "garantiert / gesichert"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "गारंटीड / सुनिश्चित"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "garantido / assegurado"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "garantito / assicurato"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "保証された / 確実な"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "有保证的 / 确定的"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "مضمون / مؤكد"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "гарантированный"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "보장된 / 확실한"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "gegarandeerd / verzekerd"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "garantili / kesin"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "নিশ্চিত / গ্যারান্টিযুক্ত"
+    }
+  ],
+  "GUMPTION": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "iniciativa / empuje"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "initiative / allant"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Unternehmungsgeist / Tatkraft"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "साहस / पहल"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "iniciativa / garra"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "iniziativa / grinta"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "積極性 / やる気"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "进取心 / 魄力"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "مبادرة / همة"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "инициатива / хватка"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "진취성 / 패기"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "initiatief / pit"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "girişimcilik / azim"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "উদ্যোগ / সাহস"
+    }
+  ],
   "HAVISHAM": [
     {
       "code": "es",
@@ -5243,6 +5759,92 @@
       "language": "Bengali",
       "nativeName": "বাংলা",
       "meaning": "ইঙ্গিত / বক্রোক্তি"
+    }
+  ],
+  "KITH": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "amigos / conocidos"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "amis / connaissances"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Freunde / Bekannte"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "मित्र / जान-पहचान वाले"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "amigos / conhecidos"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "amici / conoscenti"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "友人 / 知人"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "朋友 / 熟人"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "أصدقاء / معارف"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "друзья / знакомые"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "친구 / 지인"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "vrienden / kennissen"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "dostlar / tanıdıklar"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "বন্ধু / পরিচিতজন"
     }
   ],
   "LABRADORITE": [
@@ -6449,6 +7051,92 @@
       "meaning": "জলমুরগি"
     }
   ],
+  "MORAINE": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "morrena"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "moraine"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Moräne"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "हिमोढ़ / मोरेन"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "morena / moreia"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "morena"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "モレーン / 氷堆石"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "冰碛"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "ركام جليدي"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "морена"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "빙퇴석"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "morene"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "moren"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "মোরেন / হিমবাহের স্তূপ"
+    }
+  ],
   "NONCHALANT": [
     {
       "code": "es",
@@ -7309,6 +7997,92 @@
       "meaning": "তালবাদ্য / পারকাশন"
     }
   ],
+  "PINNACLE": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "pináculo / cima"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "pinacle / sommet"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Gipfel / Höhepunkt"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "शिखर / चरम"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "pináculo / auge"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "pinnacolo / apice"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "頂点 / 絶頂"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "巅峰 / 顶点"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "قمة / ذروة"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "вершина / пик"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "정점 / 절정"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "top / hoogtepunt"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "zirve / doruk"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "শিখর / চূড়া"
+    }
+  ],
   "PINSTRIPE": [
     {
       "code": "es",
@@ -7909,6 +8683,92 @@
       "language": "Bengali",
       "nativeName": "বাংলা",
       "meaning": "বিশ্রামরত"
+    }
+  ],
+  "SENSITIZED": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "sensibilizado"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "sensibilisé"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "sensibilisiert"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "संवेदनशील बनाया गया / जागरूक किया गया"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "sensibilizado"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "sensibilizzato"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "敏感になった / 気づかされた"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "被敏化的 / 被提高意识的"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "مُحسَّس / جُعل واعياً"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "сенсибилизированный"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "민감해진"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "gesensibiliseerd"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "duyarlı hale getirilmiş"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "সংবেদনশীল করা হয়েছে"
     }
   ],
   "SHOVELS": [
@@ -10061,6 +10921,92 @@
       "meaning": "ভার্সাচে"
     }
   ],
+  "VUVUZELA": [
+    {
+      "code": "es",
+      "language": "Spanish",
+      "nativeName": "Español",
+      "meaning": "vuvuzela (trompeta sudafricana)"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "nativeName": "Français",
+      "meaning": "vuvuzela (corne sud-africaine)"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "nativeName": "Deutsch",
+      "meaning": "Vuvuzela (südafrikanisches Horn)"
+    },
+    {
+      "code": "hi",
+      "language": "Hindi",
+      "nativeName": "हिन्दी",
+      "meaning": "वुवुज़ेला (दक्षिण अफ्रीकी सींग)"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "nativeName": "Português",
+      "meaning": "vuvuzela (corneta sul-africana)"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "nativeName": "Italiano",
+      "meaning": "vuvuzela (tromba sudafricana)"
+    },
+    {
+      "code": "ja",
+      "language": "Japanese",
+      "nativeName": "日本語",
+      "meaning": "ブブゼラ（南アフリカの角笛）"
+    },
+    {
+      "code": "zh",
+      "language": "Chinese",
+      "nativeName": "中文",
+      "meaning": "呜呜祖拉（南非喇叭）"
+    },
+    {
+      "code": "ar",
+      "language": "Arabic",
+      "nativeName": "العربية",
+      "meaning": "فوفوزيلا (بوق جنوب أفريقي)"
+    },
+    {
+      "code": "ru",
+      "language": "Russian",
+      "nativeName": "Русский",
+      "meaning": "вувузела (южноафриканский рожок)"
+    },
+    {
+      "code": "ko",
+      "language": "Korean",
+      "nativeName": "한국어",
+      "meaning": "부부젤라 (남아프리카 나팔)"
+    },
+    {
+      "code": "nl",
+      "language": "Dutch",
+      "nativeName": "Nederlands",
+      "meaning": "vuvuzela (Zuid-Afrikaanse toeter)"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "nativeName": "Türkçe",
+      "meaning": "vuvuzela (Güney Afrika borusu)"
+    },
+    {
+      "code": "bn",
+      "language": "Bengali",
+      "nativeName": "বাংলা",
+      "meaning": "ভুভুজেলা (দক্ষিণ আফ্রিকার শিঙা)"
+    }
+  ],
   "ZEST": [
     {
       "code": "es",
@@ -10231,350 +11177,6 @@
       "language": "Bengali",
       "nativeName": "বাংলা",
       "meaning": "জাইগোট / নিষিক্ত ডিম্বাণু"
-    }
-  ],
-  "VUVUZELA": [
-    {
-      "code": "es",
-      "language": "Spanish",
-      "nativeName": "Español",
-      "meaning": "vuvuzela (trompeta sudafricana)"
-    },
-    {
-      "code": "fr",
-      "language": "French",
-      "nativeName": "Français",
-      "meaning": "vuvuzela (corne sud-africaine)"
-    },
-    {
-      "code": "de",
-      "language": "German",
-      "nativeName": "Deutsch",
-      "meaning": "Vuvuzela (südafrikanisches Horn)"
-    },
-    {
-      "code": "hi",
-      "language": "Hindi",
-      "nativeName": "हिन्दी",
-      "meaning": "वुवुज़ेला (दक्षिण अफ्रीकी सींग)"
-    },
-    {
-      "code": "pt",
-      "language": "Portuguese",
-      "nativeName": "Português",
-      "meaning": "vuvuzela (corneta sul-africana)"
-    },
-    {
-      "code": "it",
-      "language": "Italian",
-      "nativeName": "Italiano",
-      "meaning": "vuvuzela (tromba sudafricana)"
-    },
-    {
-      "code": "ja",
-      "language": "Japanese",
-      "nativeName": "日本語",
-      "meaning": "ブブゼラ（南アフリカの角笛）"
-    },
-    {
-      "code": "zh",
-      "language": "Chinese",
-      "nativeName": "中文",
-      "meaning": "呜呜祖拉（南非喇叭）"
-    },
-    {
-      "code": "ar",
-      "language": "Arabic",
-      "nativeName": "العربية",
-      "meaning": "فوفوزيلا (بوق جنوب أفريقي)"
-    },
-    {
-      "code": "ru",
-      "language": "Russian",
-      "nativeName": "Русский",
-      "meaning": "вувузела (южноафриканский рожок)"
-    },
-    {
-      "code": "ko",
-      "language": "Korean",
-      "nativeName": "한국어",
-      "meaning": "부부젤라 (남아프리카 나팔)"
-    },
-    {
-      "code": "nl",
-      "language": "Dutch",
-      "nativeName": "Nederlands",
-      "meaning": "vuvuzela (Zuid-Afrikaanse toeter)"
-    },
-    {
-      "code": "tr",
-      "language": "Turkish",
-      "nativeName": "Türkçe",
-      "meaning": "vuvuzela (Güney Afrika borusu)"
-    },
-    {
-      "code": "bn",
-      "language": "Bengali",
-      "nativeName": "বাংলা",
-      "meaning": "ভুভুজেলা (দক্ষিণ আফ্রিকার শিঙা)"
-    }
-  ],
-  "DETONATORS": [
-    {
-      "code": "es",
-      "language": "Spanish",
-      "nativeName": "Español",
-      "meaning": "detonadores"
-    },
-    {
-      "code": "fr",
-      "language": "French",
-      "nativeName": "Français",
-      "meaning": "détonateurs"
-    },
-    {
-      "code": "de",
-      "language": "German",
-      "nativeName": "Deutsch",
-      "meaning": "Zünder / Detonatoren"
-    },
-    {
-      "code": "hi",
-      "language": "Hindi",
-      "nativeName": "हिन्दी",
-      "meaning": "डेटोनेटर / विस्फोटक प्राइमर"
-    },
-    {
-      "code": "pt",
-      "language": "Portuguese",
-      "nativeName": "Português",
-      "meaning": "detonadores"
-    },
-    {
-      "code": "it",
-      "language": "Italian",
-      "nativeName": "Italiano",
-      "meaning": "detonatori"
-    },
-    {
-      "code": "ja",
-      "language": "Japanese",
-      "nativeName": "日本語",
-      "meaning": "起爆装置 / デトネーター"
-    },
-    {
-      "code": "zh",
-      "language": "Chinese",
-      "nativeName": "中文",
-      "meaning": "引爆器"
-    },
-    {
-      "code": "ar",
-      "language": "Arabic",
-      "nativeName": "العربية",
-      "meaning": "مفجرات"
-    },
-    {
-      "code": "ru",
-      "language": "Russian",
-      "nativeName": "Русский",
-      "meaning": "детонаторы"
-    },
-    {
-      "code": "ko",
-      "language": "Korean",
-      "nativeName": "한국어",
-      "meaning": "기폭 장치"
-    },
-    {
-      "code": "nl",
-      "language": "Dutch",
-      "nativeName": "Nederlands",
-      "meaning": "ontstekers / detonators"
-    },
-    {
-      "code": "tr",
-      "language": "Turkish",
-      "nativeName": "Türkçe",
-      "meaning": "funye / patlatıcı"
-    },
-    {
-      "code": "bn",
-      "language": "Bengali",
-      "nativeName": "বাংলা",
-      "meaning": "ডেটোনেটর"
-    }
-  ],
-  "ANTIPASTO": [
-    {
-      "code": "es",
-      "language": "Spanish",
-      "nativeName": "Español",
-      "meaning": "antipasto / aperitivo italiano"
-    },
-    {
-      "code": "fr",
-      "language": "French",
-      "nativeName": "Français",
-      "meaning": "antipasto (entrée italienne)"
-    },
-    {
-      "code": "de",
-      "language": "German",
-      "nativeName": "Deutsch",
-      "meaning": "Antipasto / italienische Vorspeise"
-    },
-    {
-      "code": "hi",
-      "language": "Hindi",
-      "nativeName": "हिन्दी",
-      "meaning": "एंटीपास्टो (इतालवी स्टार्टर)"
-    },
-    {
-      "code": "pt",
-      "language": "Portuguese",
-      "nativeName": "Português",
-      "meaning": "antipasto (entrada italiana)"
-    },
-    {
-      "code": "it",
-      "language": "Italian",
-      "nativeName": "Italiano",
-      "meaning": "antipasto"
-    },
-    {
-      "code": "ja",
-      "language": "Japanese",
-      "nativeName": "日本語",
-      "meaning": "アンティパスト（イタリアの前菜）"
-    },
-    {
-      "code": "zh",
-      "language": "Chinese",
-      "nativeName": "中文",
-      "meaning": "意大利开胃菜"
-    },
-    {
-      "code": "ar",
-      "language": "Arabic",
-      "nativeName": "العربية",
-      "meaning": "مقبلات إيطالية (أنتيباستو)"
-    },
-    {
-      "code": "ru",
-      "language": "Russian",
-      "nativeName": "Русский",
-      "meaning": "антипасто (итальянская закуска)"
-    },
-    {
-      "code": "ko",
-      "language": "Korean",
-      "nativeName": "한국어",
-      "meaning": "안티파스토 (이탈리아 전채)"
-    },
-    {
-      "code": "nl",
-      "language": "Dutch",
-      "nativeName": "Nederlands",
-      "meaning": "antipasto (Italiaans voorgerecht)"
-    },
-    {
-      "code": "tr",
-      "language": "Turkish",
-      "nativeName": "Türkçe",
-      "meaning": "antipasto (İtalyan başlangıç)"
-    },
-    {
-      "code": "bn",
-      "language": "Bengali",
-      "nativeName": "বাংলা",
-      "meaning": "অ্যান্টিপাস্তো (ইতালীয় স্টার্টার)"
-    }
-  ],
-  "SENSITIZED": [
-    {
-      "code": "es",
-      "language": "Spanish",
-      "nativeName": "Español",
-      "meaning": "sensibilizado"
-    },
-    {
-      "code": "fr",
-      "language": "French",
-      "nativeName": "Français",
-      "meaning": "sensibilisé"
-    },
-    {
-      "code": "de",
-      "language": "German",
-      "nativeName": "Deutsch",
-      "meaning": "sensibilisiert"
-    },
-    {
-      "code": "hi",
-      "language": "Hindi",
-      "nativeName": "हिन्दी",
-      "meaning": "संवेदनशील बनाया गया / जागरूक किया गया"
-    },
-    {
-      "code": "pt",
-      "language": "Portuguese",
-      "nativeName": "Português",
-      "meaning": "sensibilizado"
-    },
-    {
-      "code": "it",
-      "language": "Italian",
-      "nativeName": "Italiano",
-      "meaning": "sensibilizzato"
-    },
-    {
-      "code": "ja",
-      "language": "Japanese",
-      "nativeName": "日本語",
-      "meaning": "敏感になった / 気づかされた"
-    },
-    {
-      "code": "zh",
-      "language": "Chinese",
-      "nativeName": "中文",
-      "meaning": "被敏化的 / 被提高意识的"
-    },
-    {
-      "code": "ar",
-      "language": "Arabic",
-      "nativeName": "العربية",
-      "meaning": "مُحسَّس / جُعل واعياً"
-    },
-    {
-      "code": "ru",
-      "language": "Russian",
-      "nativeName": "Русский",
-      "meaning": "сенсибилизированный"
-    },
-    {
-      "code": "ko",
-      "language": "Korean",
-      "nativeName": "한국어",
-      "meaning": "민감해진"
-    },
-    {
-      "code": "nl",
-      "language": "Dutch",
-      "nativeName": "Nederlands",
-      "meaning": "gesensibiliseerd"
-    },
-    {
-      "code": "tr",
-      "language": "Turkish",
-      "nativeName": "Türkçe",
-      "meaning": "duyarlı hale getirilmiş"
-    },
-    {
-      "code": "bn",
-      "language": "Bengali",
-      "nativeName": "বাংলা",
-      "meaning": "সংবেদনশীল করা হয়েছে"
     }
   ]
 }
