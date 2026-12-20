@@ -104,6 +104,14 @@ export default function QuizHubPage() {
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         <div className="lg:col-span-8 space-y-10">
+          <HubLinkCard
+            heading="Personality quiz"
+            kicker="Hunger Games · 12 questions · district result"
+            title="What Hunger Games District Am I?"
+            description="A personality quiz that matches you with a Panem district from District 1 through District 12."
+            href="/hunger-games-district-quiz"
+          />
+
           <QuizHubSections groups={groups.filter((group) => group.category === 'Trivia')} />
 
           <section className="space-y-3">

@@ -316,22 +316,142 @@ const nextConfig: NextConfig = {
       },
       {
         source: '/quizzes/hunger-games-district-quiz',
-        destination: '/quizzes/hunger-games-quiz-7-questions',
+        destination: '/hunger-games-district-quiz',
         permanent: true,
       },
       {
         source: '/quizzes/hunger-games-district-quiz/',
-        destination: '/quizzes/hunger-games-quiz-7-questions/',
+        destination: '/hunger-games-district-quiz/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/district-quiz-hunger-games',
+        destination: '/hunger-games-district-quiz',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/district-quiz-hunger-games/',
+        destination: '/hunger-games-district-quiz/',
         permanent: true,
       },
       {
         source: '/quizzes/district-7-hunger-games',
-        destination: '/quizzes/hunger-games-quiz-7-questions',
+        destination: '/hunger-games-district-quiz',
         permanent: true,
       },
       {
         source: '/quizzes/district-7-hunger-games/',
-        destination: '/quizzes/hunger-games-quiz-7-questions/',
+        destination: '/hunger-games-district-quiz/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/district-5',
+        destination: '/hunger-games-district-quiz',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/district-5/',
+        destination: '/hunger-games-district-quiz/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/district-9',
+        destination: '/hunger-games-district-quiz',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/district-9/',
+        destination: '/hunger-games-district-quiz/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/district-13',
+        destination: '/hunger-games-district-quiz',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/district-13/',
+        destination: '/hunger-games-district-quiz/',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/hunger-games-district-quiz-7-questions',
+        destination: '/hunger-games-district-quiz',
+        permanent: true,
+      },
+      {
+        source: '/quizzes/hunger-games-district-quiz-7-questions/',
+        destination: '/hunger-games-district-quiz/',
+        permanent: true,
+      },
+      {
+        source: '/what-district-am-i-in-hunger-games-quiz',
+        destination: '/hunger-games-district-quiz',
+        permanent: true,
+      },
+      {
+        source: '/what-district-am-i-in-hunger-games-quiz/',
+        destination: '/hunger-games-district-quiz/',
+        permanent: true,
+      },
+      {
+        source: '/what-hunger-games-district-am-i',
+        destination: '/hunger-games-district-quiz',
+        permanent: true,
+      },
+      {
+        source: '/what-hunger-games-district-am-i/',
+        destination: '/hunger-games-district-quiz/',
+        permanent: true,
+      },
+      {
+        source: '/district-quiz-hunger-games',
+        destination: '/hunger-games-district-quiz',
+        permanent: true,
+      },
+      {
+        source: '/district-quiz-hunger-games/',
+        destination: '/hunger-games-district-quiz/',
+        permanent: true,
+      },
+      {
+        source: '/district-7-hunger-games',
+        destination: '/hunger-games-district-quiz',
+        permanent: true,
+      },
+      {
+        source: '/district-7-hunger-games/',
+        destination: '/hunger-games-district-quiz/',
+        permanent: true,
+      },
+      {
+        source: '/district-5',
+        destination: '/hunger-games-district-quiz',
+        permanent: true,
+      },
+      {
+        source: '/district-5/',
+        destination: '/hunger-games-district-quiz/',
+        permanent: true,
+      },
+      {
+        source: '/district-9',
+        destination: '/hunger-games-district-quiz',
+        permanent: true,
+      },
+      {
+        source: '/district-9/',
+        destination: '/hunger-games-district-quiz/',
+        permanent: true,
+      },
+      {
+        source: '/district-13',
+        destination: '/hunger-games-district-quiz',
+        permanent: true,
+      },
+      {
+        source: '/district-13/',
+        destination: '/hunger-games-district-quiz/',
         permanent: true,
       },
       {

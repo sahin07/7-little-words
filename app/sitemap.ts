@@ -119,6 +119,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.84,
     },
     {
+      path: '/hunger-games-district-quiz',
+      changeFrequency: 'weekly',
+      priority: 0.86,
+    },
+    {
       path: '/categories',
       lastModified: latestClueDate,
       changeFrequency: 'weekly',

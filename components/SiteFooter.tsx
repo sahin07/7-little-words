@@ -12,6 +12,7 @@ const FOOTER_COLUMNS = [
       { label: 'Vocabulary Builder', href: '/play/vocabulary-builder' },
       { label: 'Classroom', href: '/play/classroom-word-puzzles' },
       { label: 'District Quiz', href: '/play/district-quiz' },
+      { label: 'Hunger Games District Quiz', href: '/hunger-games-district-quiz' },
       { label: 'Math Riddles', href: '/play/math-riddles' },
       { label: 'Number Puzzles', href: '/play/number-puzzles' },
       { label: 'Sudoku', href: '/play/sudoku' },

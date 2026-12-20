@@ -123,7 +123,7 @@ export default function ExtrasGameBoard({
                 ? 'Decoys · fit no category'
                 : group.kind === 'pattern'
                   ? 'Shared pairing'
-                  : `${group.answers.length} answers`}
+                  : `${group.answers.length} ${group.answers.length === 1 ? 'answer' : 'answers'}`}
             </p>
           </div>
           <div className="px-5 sm:px-6 py-4 flex flex-wrap gap-2">

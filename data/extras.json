@@ -1,6 +1,84 @@
 [
   {
     "game": "monkey-wrench",
+    "slug": "december-20-2026",
+    "date": "2026-12-20",
+    "displayDate": "Sunday, December 20, 2026",
+    "verificationStatus": "verified",
+    "summary": "Verified Monkey Wrench answers for Sunday, December 20, 2026: five groups covering farm crops, country singers, ins and outs, photo landmarks, and pantry staples.",
+    "lastVerifiedAt": "2026-12-20T12:00:00.000Z",
+    "groups": [
+      {
+        "title": "Farm Crops",
+        "kind": "category",
+        "answers": ["LEMONS"]
+      },
+      {
+        "title": "Men of Country Music",
+        "kind": "category",
+        "answers": ["CHET ATKINS", "CONWAY TWITTY"]
+      },
+      {
+        "title": "Ins & Outs",
+        "kind": "category",
+        "answers": ["IN SPADES", "OUT OF COURT"]
+      },
+      {
+        "title": "Most Instagrammed Places",
+        "kind": "category",
+        "answers": ["LAS VEGAS STRIP", "WRIGLEY FIELD"]
+      },
+      {
+        "title": "Pantry Staples",
+        "kind": "category",
+        "answers": ["SALSA", "SOY SAUCE", "BALSAMIC VINEGAR"]
+      }
+    ],
+    "notes": [
+      {
+        "answer": "LEMONS",
+        "note": "Tart yellow citrus grown on orchard trees. This puzzle lists only one farm crop."
+      },
+      {
+        "answer": "CHET ATKINS",
+        "note": "The American guitarist nicknamed Mr. Guitar, known for fingerpicking and the Nashville sound."
+      },
+      {
+        "answer": "CONWAY TWITTY",
+        "note": "The country singer behind hits such as Hello Darlin and many duets with Loretta Lynn."
+      },
+      {
+        "answer": "IN SPADES",
+        "note": "An idiom meaning in abundance, as in having talent in spades."
+      },
+      {
+        "answer": "OUT OF COURT",
+        "note": "Settled privately, without a trial, as in an out-of-court agreement."
+      },
+      {
+        "answer": "LAS VEGAS STRIP",
+        "note": "The casino-lined stretch of Las Vegas Boulevard, a frequent backdrop for photos."
+      },
+      {
+        "answer": "WRIGLEY FIELD",
+        "note": "The Chicago Cubs ballpark, famous for its ivy-covered outfield walls."
+      },
+      {
+        "answer": "SALSA",
+        "note": "A chunky sauce of tomatoes, peppers, onions, and chiles, kept as a pantry staple."
+      },
+      {
+        "answer": "SOY SAUCE",
+        "note": "A salty fermented sauce used across East Asian cooking."
+      },
+      {
+        "answer": "BALSAMIC VINEGAR",
+        "note": "A dark Italian vinegar used in dressings, glazes, and marinades."
+      }
+    ]
+  },
+  {
+    "game": "monkey-wrench",
     "slug": "december-18-2026",
     "date": "2026-12-18",
     "displayDate": "Friday, December 18, 2026",
